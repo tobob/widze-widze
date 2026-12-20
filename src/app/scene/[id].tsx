@@ -1,5 +1,5 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import Animated, { ZoomIn, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -15,6 +15,7 @@ import { EyeIcon, GridIcon, HomeIcon, ReplayIcon } from '@/components/icons';
 import { ModeButton } from '@/components/mode-button';
 import { BigNumber, NumberBadge, type CountShow } from '@/components/count-number';
 import { WorldLife } from '@/components/world-life';
+import { LIBRARY } from '@/art/library/svgs';
 import { ItemView } from '@/components/item-view';
 import { RoundButton } from '@/components/round-button';
 import { Sparkle, type Burst } from '@/components/sparkle';
@@ -81,6 +82,27 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   /** set the moment a riddle is answered, so a double tap in the same frame cannot answer twice */
   const busy = useRef(false);
   const [bigNum, setBigNum] = useState<CountShow>(null);
+  // one picture at a time is awake (blinks, looks around, wags its tail); it changes every ~6 s, and a tapped one wakes up too
+  const [awake, setAwake] = useState<string | null>(null);
+  const [pokes, setPokes] = useState<Record<string, number>>({});
+  const livable = useMemo(
+    () => scene.items.map((p) => p.item).filter((id) => ((LIBRARY as Record<string, { svg: string }>)[ITEMS[id].slug]?.svg ?? '').includes('id="pk-eye')),
+    [scene],
+  );
+  useEffect(() => {
+    if (!livable.length) return;
+    let i = Math.floor(Math.random() * livable.length);
+    const next = () => {
+      i = (i + 1 + Math.floor(Math.random() * (livable.length - 1 || 1))) % livable.length;
+      setAwake(livable[i]);
+    };
+    const first = setTimeout(next, 1500);
+    const every = setInterval(next, 6500);
+    return () => {
+      clearTimeout(first);
+      clearInterval(every);
+    };
+  }, [livable]);
   const countedRef = useRef<string[]>([]);
   const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const night = useSharedValue(0);
@@ -179,6 +201,8 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   }, [idx, round.length, night, moves, sceneId]);
 
   const tapItem = (pl: (typeof scene.items)[number], px: number, cx: number, cy: number) => {
+    setAwake(pl.item);
+    setPokes((p) => ({ ...p, [pl.item]: (p[pl.item] ?? 0) + 1 }));
     if (phase === 'found' || busy.current || (mode === 'hidden' && stage < 2)) return;
     const item = ITEMS[pl.item];
     setReacts((r) => ({ ...r, [pl.item]: (r[pl.item] ?? 0) + 1 }));
@@ -303,6 +327,8 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
                       reaction={item.reaction}
                       react={reacts[pl.item] ?? 0}
                       hint={hintItem === pl.item}
+                      awake={awake === pl.item}
+                      poke={pokes[pl.item] ?? 0}
                       label={itemName(namesOf(item.slug), lang)}
                       onTap={() => tapItem(pl, px, cx, cy)}
                     />

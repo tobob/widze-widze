@@ -9,7 +9,9 @@ import Animated, { Easing, ReduceMotion, useAnimatedStyle, useSharedValue, withD
 import { scheduleOnRN } from 'react-native-worklets';
 
 import { Art } from '@/art/art';
+import { LIBRARY } from '@/art/library/svgs';
 import { partsOf } from '@/art/parted';
+import { LivePuppet } from '@/art/puppet/puppet';
 import { BreathingArt } from '@/components/breathing-art';
 import { Glow } from '@/components/glow';
 import { MOTION } from '@/constants/ui';
@@ -18,7 +20,7 @@ import type { ReactionId } from '@/game/types';
 const E = Easing.inOut(Easing.sin);
 const t = (to: number, ms = MOTION.react / 4) => withTiming(to, { duration: ms, easing: E, reduceMotion: ReduceMotion.System });
 
-export function ItemView({ slug, size, reaction, react, hint, onTap, label }: { slug: string; size: number; reaction: ReactionId; react: number; hint: boolean; onTap: () => void; label: string }) {
+export function ItemView({ slug, size, reaction, react, hint, onTap, label, awake, poke }: { slug: string; size: number; reaction: ReactionId; react: number; hint: boolean; onTap: () => void; label: string; /** this picture is the one that is awake: it blinks, looks around and wags */ awake?: boolean; poke?: number }) {
   const rot = useSharedValue(0);
   const ty = useSharedValue(0);
   const tx = useSharedValue(0);
@@ -81,7 +83,13 @@ export function ItemView({ slug, size, reaction, react, hint, onTap, label }: { 
       <Animated.View accessibilityRole="button" accessibilityLabel={label} style={[styles.box, { width: size, height: size, left: 0, top: 0 }, style]} collapsable={false}>
         {hint ? <Glow size={size} /> : null}
         <View pointerEvents="none">
-          {layers ? <BreathingArt layers={layers} size={size} breath={breath} sway={sway} /> : <Art slug={slug} size={size} />}
+          {awake && (LIBRARY as Record<string, { svg: string }>)[slug] ? (
+            <LivePuppet xml={(LIBRARY as Record<string, { svg: string }>)[slug].svg} size={size} poke={poke ?? 0} />
+          ) : layers ? (
+            <BreathingArt layers={layers} size={size} breath={breath} sway={sway} />
+          ) : (
+            <Art slug={slug} size={size} />
+          )}
         </View>
       </Animated.View>
     </GestureDetector>
