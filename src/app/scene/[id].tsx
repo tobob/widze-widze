@@ -5,6 +5,7 @@ import Animated, { ZoomIn, useAnimatedStyle, useSharedValue, withTiming } from '
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { namesOf } from '@/art/art';
+import type { SfxId } from '@/audio';
 import { playSfx } from '@/audio/sound';
 import { Backdrop } from '@/components/backdrop';
 import { Cover, OUTDOOR_COVERS, ROOM_COVERS, type CoverKind } from '@/components/covers';
@@ -264,7 +265,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
       else celebrate(t(`praise.${(serial.current + 1) % 3}`), `praise.${(serial.current + 1) % 3}`);
       return;
     }
-    playSfx('pop');
+    playSfx(`r_${item.reaction}` as SfxId);
     say(`item.${item.slug}`);
     showText(itemName(namesOf(item.slug), lang));
     if (prompt && phase === 'ask') setMisses((m) => m + 1);
