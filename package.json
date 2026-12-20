@@ -52,7 +52,8 @@
     "build-i18n": "npx tsx tools/i18n/build.ts",
     "check-game": "npx tsx scripts/check-game.ts",
     "voice-manifest": "npx tsx scripts/voice-manifest.ts",
-    "check": "npm run lint && npm run typecheck && npm run check-i18n && npm run check-game"
+    "check": "npm run lint && npm run typecheck && npm run check-i18n && npm run check-game && npm test",
+    "test": "npx tsx --test tests/*.test.ts"
   },
   "private": true
 }

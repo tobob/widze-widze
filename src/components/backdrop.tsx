@@ -17,28 +17,15 @@ import {
   Skia,
   useClock,
   vec,
-} from "@shopify/react-native-skia";
-import { useEffect, useMemo, useState } from "react";
-import { StyleSheet, View } from "react-native";
-import {
-  Easing,
-  ReduceMotion,
-  useDerivedValue,
-  useSharedValue,
-  withRepeat,
-  withTiming,
-  type SharedValue,
-} from "react-native-reanimated";
+} from '@shopify/react-native-skia';
+import { useEffect, useMemo, useState } from 'react';
+import { StyleSheet, View } from 'react-native';
+import { Easing, ReduceMotion, useDerivedValue, useSharedValue, withRepeat, withTiming, type SharedValue } from 'react-native-reanimated';
 
-import {
-  DEPTH,
-  TILT_MARGIN,
-  tiltShift,
-  type Depth,
-  type Tilt,
-} from "@/hooks/use-tilt";
+import { DEPTH, TILT_MARGIN, tiltShift, type Depth, type Tilt } from '@/hooks/use-tilt';
 
-import type { Scene } from "@/game/types";
+import { isDark, isGrey } from '@/game/colour';
+import type { Scene } from '@/game/types';
 
 /** A smooth hill line across the width (sine-ish, cubic segments) closed down to the bottom. */
 function hillPath(w: number, h: number, y: number, amp: number, phase: number) {
@@ -66,18 +53,10 @@ const rnd = (i: number) => {
   return x - Math.floor(x);
 };
 
-const FLOWERS = ["#FFFFFF", "#F9C79A", "#F29BB8", "#FBE59E", "#C9B2E8"];
+const FLOWERS = ['#FFFFFF', '#F9C79A', '#F29BB8', '#FBE59E', '#C9B2E8'];
 
 /** A group of Skia shapes that slides with the tilt (its depth decides how much and which way). */
-function Layer({
-  tilt,
-  depth,
-  children,
-}: {
-  tilt: SharedValue<Tilt>;
-  depth: Depth;
-  children: React.ReactNode;
-}) {
+function Layer({ tilt, depth, children }: { tilt: SharedValue<Tilt>; depth: Depth; children: React.ReactNode }) {
   const transform = useDerivedValue(() => {
     const o = tiltShift(tilt.get(), depth);
     return [{ translateX: o.x }, { translateY: o.y }];
@@ -116,15 +95,7 @@ half4 main(float2 p) {
 }`);
 
 /** Cloud banks from an fbm shader (soft, puffy, lit from the sun, drifting at ~1 % of the width per second). */
-function CloudBank({
-  w,
-  h,
-  t,
-}: {
-  w: number;
-  h: number;
-  t: SharedValue<number>;
-}) {
+function CloudBank({ w, h, t }: { w: number; h: number; t: SharedValue<number> }) {
   const clock = useClock();
   const ch = h * 0.5;
   const uniforms = useDerivedValue(() => ({
@@ -173,28 +144,8 @@ function Caustics({ w, h }: { w: number; h: number }) {
   );
 }
 
-/** A grey sky (rain, fog): no sun rays. */
-function isGrey(hex: string): boolean {
-  const n = parseInt(hex.slice(1), 16);
-  const c = [(n >> 16) & 255, (n >> 8) & 255, n & 255];
-  return Math.max(...c) - Math.min(...c) < 40;
-}
-
-function isDark(hex: string): boolean {
-  const n = parseInt(hex.slice(1), 16);
-  return ((n >> 16) & 255) + ((n >> 8) & 255) + (n & 255) < 330;
-}
-
 /** Soft sun rays: a fan of long pale wedges from the sun that sways a few degrees about once a minute (0.02 Hz). */
-function SunRays({
-  w,
-  h,
-  t,
-}: {
-  w: number;
-  h: number;
-  t: SharedValue<number>;
-}) {
+function SunRays({ w, h, t }: { w: number; h: number; t: SharedValue<number> }) {
   const cx = w * 0.82;
   const cy = h * 0.1;
   const rays = useMemo(() => {
@@ -211,37 +162,24 @@ function SunRays({
     }
     return b.build();
   }, [cx, cy, h]);
-  const transform = useDerivedValue(() => [
-    { rotate: Math.sin(t.get() * Math.PI * 2 * 2) * 0.05 },
-  ]);
+  const transform = useDerivedValue(() => [{ rotate: Math.sin(t.get() * Math.PI * 2 * 2) * 0.05 }]);
   return (
     <Group transform={transform} origin={{ x: cx, y: cy }}>
       <Path path={rays}>
-        <LinearGradient
-          start={vec(cx, cy)}
-          end={vec(cx - w * 0.2, cy + h * 0.9)}
-          colors={["rgba(255,244,204,0.34)", "rgba(255,244,204,0)"]}
-        />
+        <LinearGradient start={vec(cx, cy)} end={vec(cx - w * 0.2, cy + h * 0.9)} colors={['rgba(255,244,204,0.34)', 'rgba(255,244,204,0)']} />
       </Path>
     </Group>
   );
 }
 
 /** A child's room: striped wallpaper with dots, a window with a bit of sky, a baseboard, wooden floor planks and a round rug. */
-function RoomBackdrop({
-  palette,
-  tilt,
-}: {
-  palette: Scene["palette"];
-  tilt: SharedValue<Tilt>;
-}) {
+function RoomBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: SharedValue<Tilt> }) {
   const [{ w, h }, setSize] = useState({ w: 0, h: 0 });
   const floorY = h * 0.42;
   const stripes = useMemo(() => {
     const b = Skia.PathBuilder.Make();
     const n = 9;
-    for (let i = 0; i < n; i += 2)
-      b.addRect({ x: (i / n) * w, y: 0, width: w / n, height: floorY });
+    for (let i = 0; i < n; i += 2) b.addRect({ x: (i / n) * w, y: 0, width: w / n, height: floorY });
     return b.build();
   }, [w, floorY]);
   const planks = useMemo(() => {
@@ -270,17 +208,8 @@ function RoomBackdrop({
       {w > 0 ? (
         <Canvas style={StyleSheet.absoluteFill}>
           <Layer tilt={tilt} depth={DEPTH.sky}>
-            <Rect
-              x={-TILT_MARGIN}
-              y={-TILT_MARGIN}
-              width={w + 2 * TILT_MARGIN}
-              height={floorY + TILT_MARGIN}
-            >
-              <LinearGradient
-                start={vec(0, 0)}
-                end={vec(0, floorY)}
-                colors={[palette.skyTop, palette.skyBottom]}
-              />
+            <Rect x={-TILT_MARGIN} y={-TILT_MARGIN} width={w + 2 * TILT_MARGIN} height={floorY + TILT_MARGIN}>
+              <LinearGradient start={vec(0, 0)} end={vec(0, floorY)} colors={[palette.skyTop, palette.skyBottom]} />
             </Rect>
             <Path path={stripes} color="rgba(255,255,255,0.45)" />
             {Array.from({ length: 24 }, (_, i) => (
@@ -295,74 +224,27 @@ function RoomBackdrop({
           </Layer>
           <Rect x={0} y={floorY - 10} width={w} height={22} color="#FFFFFF" />
           <Rect x={0} y={floorY + 10} width={w} height={h - floorY - 10}>
-            <LinearGradient
-              start={vec(0, floorY)}
-              end={vec(0, h)}
-              colors={["#F3CB93", "#E8B677"]}
-            />
+            <LinearGradient start={vec(0, floorY)} end={vec(0, h)} colors={['#F3CB93', '#E8B677']} />
           </Rect>
-          <Path
-            path={planks}
-            style="stroke"
-            strokeWidth={2}
-            color="rgba(150,96,52,0.3)"
-          />
-          <Rect
-            x={0}
-            y={floorY - 10}
-            width={w}
-            height={4}
-            color="rgba(0,0,0,0.06)"
-          />
+          <Path path={planks} style="stroke" strokeWidth={2} color="rgba(150,96,52,0.3)" />
+          <Rect x={0} y={floorY - 10} width={w} height={4} color="rgba(0,0,0,0.06)" />
           <Oval x={w * 0.06} y={h * 0.6} width={w * 0.88} height={h * 0.34}>
-            <LinearGradient
-              start={vec(0, h * 0.6)}
-              end={vec(0, h * 0.94)}
-              colors={["#B9DDF3", "#9CCBEA"]}
-            />
+            <LinearGradient start={vec(0, h * 0.6)} end={vec(0, h * 0.94)} colors={['#B9DDF3', '#9CCBEA']} />
           </Oval>
-          <Oval
-            x={w * 0.12}
-            y={h * 0.64}
-            width={w * 0.76}
-            height={h * 0.26}
-            color="#FFFFFF"
-            style="stroke"
-            strokeWidth={5}
-          />
-          <Oval
-            x={w * 0.18}
-            y={h * 0.68}
-            width={w * 0.64}
-            height={h * 0.18}
-            color="#F6B8CB"
-            style="stroke"
-            strokeWidth={4}
-          />
+          <Oval x={w * 0.12} y={h * 0.64} width={w * 0.76} height={h * 0.26} color="#FFFFFF" style="stroke" strokeWidth={5} />
+          <Oval x={w * 0.18} y={h * 0.68} width={w * 0.64} height={h * 0.18} color="#F6B8CB" style="stroke" strokeWidth={4} />
         </Canvas>
       ) : null}
     </View>
   );
 }
 
-export function Backdrop({
-  palette,
-  tilt,
-}: {
-  palette: Scene["palette"];
-  tilt: SharedValue<Tilt>;
-}) {
+export function Backdrop({ palette, tilt }: { palette: Scene['palette']; tilt: SharedValue<Tilt> }) {
   if (palette.room) return <RoomBackdrop palette={palette} tilt={tilt} />;
   return <OutdoorBackdrop palette={palette} tilt={tilt} />;
 }
 
-function OutdoorBackdrop({
-  palette,
-  tilt,
-}: {
-  palette: Scene["palette"];
-  tilt: SharedValue<Tilt>;
-}) {
+function OutdoorBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: SharedValue<Tilt> }) {
   const [{ w, h }, setSize] = useState({ w: 0, h: 0 });
   const drift = useSharedValue(0);
   useEffect(() => {
@@ -423,29 +305,14 @@ function OutdoorBackdrop({
       {w > 0 && shapes ? (
         <Canvas style={StyleSheet.absoluteFill}>
           <Layer tilt={tilt} depth={DEPTH.sky}>
-            <Rect
-              x={-TILT_MARGIN}
-              y={-TILT_MARGIN}
-              width={w + 2 * TILT_MARGIN}
-              height={h * 0.7}
-            >
-              <LinearGradient
-                start={vec(0, 0)}
-                end={vec(0, h * 0.62)}
-                colors={[palette.skyTop, palette.skyBottom]}
-              />
+            <Rect x={-TILT_MARGIN} y={-TILT_MARGIN} width={w + 2 * TILT_MARGIN} height={h * 0.7}>
+              <LinearGradient start={vec(0, 0)} end={vec(0, h * 0.62)} colors={[palette.skyTop, palette.skyBottom]} />
             </Rect>
             <Circle cx={w * 0.82} cy={h * 0.1} r={w * 0.55}>
-              <RadialGradient
-                c={vec(w * 0.82, h * 0.1)}
-                r={w * 0.55}
-                colors={["rgba(255,244,204,0.75)", "rgba(255,244,204,0)"]}
-              />
+              <RadialGradient c={vec(w * 0.82, h * 0.1)} r={w * 0.55} colors={['rgba(255,244,204,0.75)', 'rgba(255,244,204,0)']} />
             </Circle>
           </Layer>
-          {isGrey(palette.skyTop) ||
-          isDark(palette.skyTop) ||
-          palette.water ? null : (
+          {isGrey(palette.skyTop) || isDark(palette.skyTop) || palette.water ? null : (
             <Layer tilt={tilt} depth={DEPTH.sky}>
               <SunRays w={w} h={h} t={drift} />
             </Layer>
@@ -460,44 +327,19 @@ function OutdoorBackdrop({
           </Layer>
           <Layer tilt={tilt} depth={DEPTH.midHill}>
             <Path path={shapes.mid}>
-              <LinearGradient
-                start={vec(0, h * 0.5)}
-                end={vec(0, h * 0.75)}
-                colors={[palette.hillFar, palette.hillNear]}
-              />
+              <LinearGradient start={vec(0, h * 0.5)} end={vec(0, h * 0.75)} colors={[palette.hillFar, palette.hillNear]} />
             </Path>
           </Layer>
           <Layer tilt={tilt} depth={DEPTH.nearHill}>
             <Path path={shapes.near}>
-              <LinearGradient
-                start={vec(0, h * 0.6)}
-                end={vec(0, h * 0.85)}
-                colors={[palette.hillNear, palette.ground]}
-              />
+              <LinearGradient start={vec(0, h * 0.6)} end={vec(0, h * 0.85)} colors={[palette.hillNear, palette.ground]} />
             </Path>
           </Layer>
           <Layer tilt={tilt} depth={DEPTH.meadow}>
-            <Rect
-              x={-TILT_MARGIN}
-              y={h * 0.72}
-              width={w + 2 * TILT_MARGIN}
-              height={h * 0.28 + TILT_MARGIN}
-            >
-              <LinearGradient
-                start={vec(0, h * 0.72)}
-                end={vec(0, h)}
-                colors={[palette.ground, palette.hillNear]}
-              />
+            <Rect x={-TILT_MARGIN} y={h * 0.72} width={w + 2 * TILT_MARGIN} height={h * 0.28 + TILT_MARGIN}>
+              <LinearGradient start={vec(0, h * 0.72)} end={vec(0, h)} colors={[palette.ground, palette.hillNear]} />
             </Rect>
-            {palette.bare ? null : (
-              <Path
-                path={shapes.tufts}
-                style="stroke"
-                strokeWidth={2.4}
-                strokeCap="round"
-                color="rgba(54,120,66,0.45)"
-              />
-            )}
+            {palette.bare ? null : <Path path={shapes.tufts} style="stroke" strokeWidth={2.4} strokeCap="round" color="rgba(54,120,66,0.45)" />}
             {(palette.bare ? [] : shapes.flowers).map((f, i) => (
               <Group key={i}>
                 <Circle cx={f.x} cy={f.y} r={f.r} color={f.c} />
