@@ -528,3 +528,15 @@ Rzeczy: 14, ukryte: 2. Kolory (blue×3, brown×2, pink×7, red×4, yellow×6); d
 - Nowe odgłosy (9): mee, iha, ia, kukuryku, gru gru, ćwir, hu hu, kra, pi pi.
 - Wszystkie slugi „istniejące” sprawdzone na żywo w `https://pastelki.club/api/library` (813 pozycji) dnia 2026-12-20.
 - W kodzie dziś: `farm` (grywalna, = Podwórko), `playroom` i `garden` (szkielety). `garden` w kodzie ma być łąką (`meadow`) albo ogrodem warzywnym (`veggarden`): do ustalenia przy etapie 3.
+
+## Stan wdrożenia (2026-12-20): 36 scen w kodzie
+
+W `src/game/scenes.ts` jest 36 grywalnych scen (7 wcześniejszych + 29 nowych). Kolejność w tablicy = kolejność odblokowywania, od najprostszych (zwierzęta, zabawki, jedzenie) do trudniejszych (miejsca, pojazdy, święta, kosmos):
+farm, playroom, pets, garden, babies, pond, market, kitchen, bakery, bedroom, bathroom, zoo, barn, forest, meadow, orchard, veggarden, spring, dinosaurs, beach, underwater, harbour, street, construction, playground, park, rainy, autumn, winter, arctic, birthday, christmas, space, music, clothes, mountains.
+
+Odstępstwa od planu wyżej:
+- Nowe sceny ponad plan: pets (zwierzątka domowe), babies (maluszki), market (stragan), bakery, zoo, dinosaurs, arctic, construction, christmas, space, music, clothes. Plan miał jeszcze `fruitshop` i `meadow` jako osobne sceny: `fruitshop` stał się `market` (owoce + warzywa + pieczywo), `meadow` jest łąką z kwiatami i owadami (garden zostaje ogrodem).
+- Tylko istniejące obrazki Pastelek. Brakujące (nowe) są w `art-order-v4.json` (43 pozycje, `_scenes` mówi, do której sceny pasują); nic nie wysłane. Plan z `art-order*.json` (okno, garnek, drabina, taczka, bojka, kałuża, parasol plażowy itd.) nadal czeka, a sceny działają bez nich.
+- Odgłosy tylko z istniejącego `SoundId` (muu, be, miau, hau, kwa, ko ko, chrum, bzz, kum kum). Nowych odgłosów (kogut, osioł, koń, mewa...) nie dopisywano, więc rzeczy takie jak kogut, osiołek czy koń mają tylko kolor i grupę.
+- Grupy do liczenia są wąskie (np. `bigcat`, `safari`, `strings`) i każda scena ma najwyżej 5 rzeczy w grupie; rzeczy tej samej kategorii bez grupy zdarzają się tylko tam, gdzie wszystkie byłyby >5.
+- Poprawione błędne tagi z wcześniejszych scen: parasol i rękawiczka są fioletowe (nie czerwone), latawiec pomarańczowy bez kształtu trójkąta (to romb), wiewiórka pomarańczowa.

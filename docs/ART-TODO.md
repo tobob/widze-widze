@@ -4,6 +4,8 @@ Zasada: obrazki tylko z Pastelek (`npm run sync-art`), brakujące zamawiamy w Pa
 Stan na 2026-12-20, sprawdzony na żywo w `https://pastelki.club/api/library` (813 pozycji). Plan scen i lista rzeczy na
 scenę: `SCENES-PLAN.md`.
 
+Zamówienie v4 (2026-12-20, braki z 29 nowych scen: szafa, umywalka, kuchenka, akwarium, leżak, skrzynia ze skarbem, znak drogowy, kozica, świerk, paproć, planety, kwiaty łąkowe itd., 43 pozycje, pole `_scenes` = do której sceny pasują): `art-order-v4.json`. Nie wysłane, czeka na zatwierdzenie Boba.
+
 ## Jak zamawiać (jak to przewidują Pastelki)
 
 - Zlecenie rysunku = `POST /api/admin/generate` (panel admina, zakładka „Generuj”) z listą `{name, name_en, category, brief}`;

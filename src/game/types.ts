@@ -2,7 +2,47 @@ export type ColourId = 'red' | 'yellow' | 'blue' | 'green' | 'orange' | 'purple'
 export type ShapeId = 'round' | 'square' | 'triangle' | 'heart' | 'star';
 export type SizeId = 'big' | 'small';
 export type SoundId = 'moo' | 'baa' | 'meow' | 'woof' | 'quack' | 'cluck' | 'oink' | 'bzz' | 'ribbit';
-export type GroupId = 'pet' | 'farm' | 'bug' | 'toy' | 'plant' | 'sky' | 'party' | 'home' | 'wild' | 'nut' | 'warm';
+export type GroupId =
+  | 'pet'
+  | 'farm'
+  | 'bug'
+  | 'toy'
+  | 'plant'
+  | 'sky'
+  | 'party'
+  | 'home'
+  | 'wild'
+  | 'nut'
+  | 'warm'
+  | 'dish'
+  | 'sweet'
+  | 'food'
+  | 'fruit'
+  | 'veg'
+  | 'sleep'
+  | 'wash'
+  | 'safari'
+  | 'bigcat'
+  | 'bird'
+  | 'dino'
+  | 'polar'
+  | 'sand'
+  | 'sea'
+  | 'fish'
+  | 'boat'
+  | 'bus'
+  | 'rescue'
+  | 'machine'
+  | 'ride'
+  | 'rain'
+  | 'deco'
+  | 'santa'
+  | 'planet'
+  | 'strings'
+  | 'wind'
+  | 'drums'
+  | 'summer'
+  | 'shoe';
 export type Mode = 'spy' | 'where' | 'count' | 'hidden' | 'swap';
 /** The small funny move an item makes when touched (sound/animation names, see components/item-view.tsx). */
 export type ReactionId = 'wiggle' | 'hop' | 'sway' | 'squish' | 'spin';

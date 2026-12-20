@@ -1,0 +1,405 @@
+{
+ "_note": "Zamówienie v4 (2026-12-20): braki z nowych scen (docs/scenes: pets ... mountains). NIE wysłane, czeka na zatwierdzenie Boba; wysyłka tylko legalnie (panel admina albo silnik w limicie), partiami po 10 przy limicie kuratora. Bez duplikatów z art-order.json, art-order-v2.json i art-order-v3.json. Sceny działają bez tych obrazków; po zatwierdzeniu i sync-art można je dołożyć do scen (pole _scenes: do której sceny pasują). Sluggi nadaje serwer.",
+ "_scenes": {
+  "wardrobe": [
+   "clothes",
+   "bedroom"
+  ],
+  "coat hanger with a t-shirt": [
+   "clothes"
+  ],
+  "sink with a tap": [
+   "bathroom"
+  ],
+  "stove with an oven": [
+   "kitchen",
+   "bakery"
+  ],
+  "frying pan": [
+   "kitchen"
+  ],
+  "baguette": [
+   "bakery",
+   "market"
+  ],
+  "pretzel": [
+   "bakery"
+  ],
+  "iced doughnut": [
+   "bakery",
+   "birthday"
+  ],
+  "dog bed": [
+   "pets"
+  ],
+  "leash with a collar": [
+   "pets"
+  ],
+  "aquarium with fish": [
+   "pets"
+  ],
+  "deckchair": [
+   "beach"
+  ],
+  "beach towel": [
+   "beach"
+  ],
+  "treasure chest": [
+   "underwater"
+  ],
+  "wooden jetty": [
+   "harbour",
+   "beach"
+  ],
+  "road sign": [
+   "street"
+  ],
+  "bus stop": [
+   "street"
+  ],
+  "litter bin": [
+   "street",
+   "park"
+  ],
+  "hiking backpack": [
+   "mountains"
+  ],
+  "chamois": [
+   "mountains"
+  ],
+  "spruce tree": [
+   "mountains",
+   "forest",
+   "christmas"
+  ],
+  "fern": [
+   "dinosaurs"
+  ],
+  "ammonite fossil": [
+   "dinosaurs"
+  ],
+  "Neptune": [
+   "space"
+  ],
+  "Venus": [
+   "space"
+  ],
+  "poppy": [
+   "meadow"
+  ],
+  "cornflower": [
+   "meadow"
+  ],
+  "water lily": [
+   "pond"
+  ],
+  "crate of apples": [
+   "orchard",
+   "market"
+  ],
+  "market scales": [
+   "market"
+  ],
+  "shopping bag": [
+   "market"
+  ],
+  "vegetable bed": [
+   "veggarden"
+  ],
+  "radish": [
+   "veggarden",
+   "market"
+  ],
+  "milk churn": [
+   "barn"
+  ],
+  "number three balloon": [
+   "birthday"
+  ],
+  "string lights": [
+   "christmas"
+  ],
+  "music stand": [
+   "music"
+  ],
+  "bedside table": [
+   "bedroom"
+  ],
+  "baby mobile": [
+   "bedroom"
+  ],
+  "zoo gate": [
+   "zoo"
+  ],
+  "playground roundabout": [
+   "playground"
+  ],
+  "seesaw": [
+   "playground"
+  ],
+  "traffic cone": [
+   "construction",
+   "street"
+  ]
+ },
+ "subjects": [
+  {
+   "name": "Szafa na ubrania",
+   "name_en": "wardrobe",
+   "category": "dom",
+   "brief": "dwudrzwiowa drewniana szafa, jedne drzwi lekko uchylone, widać kolorowe ubranka na wieszakach, brązowe drewno z jasnymi uchwytami. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Wieszak z koszulką",
+   "name_en": "coat hanger with a t-shirt",
+   "category": "ubrania",
+   "brief": "drewniany wieszak z niebieską koszulką, prosty kształt. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Umywalka z kranem",
+   "name_en": "sink with a tap",
+   "category": "dom",
+   "brief": "biała okrągła umywalka z błękitnym kranem i kroplą wody, na małej szafce. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Kuchenka z piekarnikiem",
+   "name_en": "stove with an oven",
+   "category": "dom",
+   "brief": "kremowa kuchenka z dwiema płytkami na górze, okrągłym okienkiem piekarnika i czerwonymi pokrętłami, bez ognia. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Patelnia",
+   "name_en": "frying pan",
+   "category": "dom",
+   "brief": "okrągła szara patelnia z długim brązowym uchwytem, na niej uśmiechnięte jajko sadzone. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Bagietka",
+   "name_en": "baguette",
+   "category": "jedzenie",
+   "brief": "długa złocista bagietka z ukośnymi nacięciami. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Precel",
+   "name_en": "pretzel",
+   "category": "jedzenie",
+   "brief": "brązowy precel z kilkoma kryształkami soli. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Pączek z lukrem",
+   "name_en": "iced doughnut",
+   "category": "jedzenie",
+   "brief": "okrągły pączek z różowym lukrem i kolorowymi posypkami, dziurka w środku. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Legowisko dla psa",
+   "name_en": "dog bed",
+   "category": "dom",
+   "brief": "owalne czerwone legowisko z miękkim kremowym brzegiem i małą poduszką. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Smycz z obrożą",
+   "name_en": "leash with a collar",
+   "category": "dom",
+   "brief": "niebieska obroża ze złotą zawieszką w kształcie serca i zwinięta smycz. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Akwarium z rybkami",
+   "name_en": "aquarium with fish",
+   "category": "dom",
+   "brief": "prostokątne szklane akwarium z błękitną wodą, dwiema rybkami, bąbelkami i zieloną roślinką, piasek na dnie. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Leżak plażowy",
+   "name_en": "deckchair",
+   "category": "dom",
+   "brief": "leżak w czerwono-białe paski z drewnianą ramą. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Ręcznik plażowy",
+   "name_en": "beach towel",
+   "category": "dom",
+   "brief": "prostokątny ręcznik w pastelowe paski (żółty, różowy, błękitny), lekko zwinięty brzeg. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Skrzynia ze skarbem",
+   "name_en": "treasure chest",
+   "category": "dom",
+   "brief": "brązowa drewniana skrzynia z żółtymi okuciami, otwarta, w środku złote monety i perły, bez groźnych elementów. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Molo",
+   "name_en": "wooden jetty",
+   "category": "domki",
+   "brief": "krótkie drewniane molo na palikach z linową poręczą i zacumowanym kołem ratunkowym. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Znak drogowy",
+   "name_en": "road sign",
+   "category": "dom",
+   "brief": "okrągły niebieski znak z białą ludzką sylwetką prowadzącą dziecko za rękę, na szarym słupku. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Przystanek autobusowy",
+   "name_en": "bus stop",
+   "category": "domki",
+   "brief": "mała wiata z ławeczką i żółtym znakiem z autobusem. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Kosz na śmieci",
+   "name_en": "litter bin",
+   "category": "dom",
+   "brief": "zielony kosz z otwartą klapką, mały listek obok, uśmiech na boku. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Plecak turystyczny",
+   "name_en": "hiking backpack",
+   "category": "ubrania",
+   "brief": "czerwony plecak z żółtą kieszenią, paskami i zwiniętą karimatą na wierzchu. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Kozica",
+   "name_en": "chamois",
+   "category": "zwierzeta",
+   "brief": "młoda kozica górska stojąca na skale, brązowa z jasnym pyszczkiem i małymi rożkami, przyjazny uśmiech. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Świerk",
+   "name_en": "spruce tree",
+   "category": "natura",
+   "brief": "wysoki zielony świerk z kilkoma piętrami gałęzi, czapka śniegu na czubku, brązowy pień. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Paproć",
+   "name_en": "fern",
+   "category": "natura",
+   "brief": "duża zielona paproć z wachlarzem liści w środku jasnych, w małej kępie ziemi. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Amonit",
+   "name_en": "ammonite fossil",
+   "category": "natura",
+   "brief": "spiralna beżowa skamieniałość z żeberkami, na małym szarym kamieniu, spokojny uśmiech. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Neptun",
+   "name_en": "Neptune",
+   "category": "natura",
+   "brief": "niebieska planeta z jasnymi pasami i drobnym uśmiechem, bez pierścieni. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Wenus",
+   "name_en": "Venus",
+   "category": "natura",
+   "brief": "żółtobeżowa kulista planeta z delikatnymi wirami i uśmiechem. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Mak polny",
+   "name_en": "poppy",
+   "category": "natura",
+   "brief": "czerwony kwiat maku z czarnym środkiem, zielona łodyżka z dwoma liśćmi. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Chaber",
+   "name_en": "cornflower",
+   "category": "natura",
+   "brief": "niebieski kwiat chabru z postrzępionymi płatkami, zielona łodyżka. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Grążel",
+   "name_en": "water lily",
+   "category": "natura",
+   "brief": "duży zielony liść na wodzie z jednym różowym kwiatem lilii wodnej i małymi kółkami fal. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Skrzynka z jabłkami",
+   "name_en": "crate of apples",
+   "category": "dom",
+   "brief": "drewniana skrzynka pełna czerwonych jabłek. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Waga sklepowa",
+   "name_en": "market scales",
+   "category": "dom",
+   "brief": "mała waga z dwiema szalkami, na jednej jabłko, kolorowa i prosta. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Torba na zakupy",
+   "name_en": "shopping bag",
+   "category": "dom",
+   "brief": "płócienna beżowa torba z dwoma uchwytami i wystającym porem oraz bagietką. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Grządka z warzywami",
+   "name_en": "vegetable bed",
+   "category": "natura",
+   "brief": "podłużna grządka brązowej ziemi z rzędami zielonych listków marchewki i sałaty. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Rzodkiewka",
+   "name_en": "radish",
+   "category": "jedzenie",
+   "brief": "różowo-czerwona okrągła rzodkiewka z zielonymi liśćmi. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Bańka na mleko",
+   "name_en": "milk churn",
+   "category": "dom",
+   "brief": "duża srebrzysta bańka na mleko z dwoma uchwytami i niebieską nalepką. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Balon z cyfrą trzy",
+   "name_en": "number three balloon",
+   "category": "zabawki",
+   "brief": "duży różowy foliowy balon w kształcie cyfry 3 ze sznureczkiem. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Lampki choinkowe",
+   "name_en": "string lights",
+   "category": "dom",
+   "brief": "girlanda kolorowych świecących żarówek na zielonym przewodzie, miękki blask, bez migania. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Pulpit z nutami",
+   "name_en": "music stand",
+   "category": "dom",
+   "brief": "drewniany pulpit z kartką nut i uśmiechniętą nutką. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Szafka nocna",
+   "name_en": "bedside table",
+   "category": "dom",
+   "brief": "mała drewniana szafka z szufladką, na niej księżycowa lampka nocna. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Karuzelka nad łóżeczko",
+   "name_en": "baby mobile",
+   "category": "zabawki",
+   "brief": "kółko z zawieszonymi pastelowymi gwiazdkami, księżycem i chmurką. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Wejście do zoo",
+   "name_en": "zoo gate",
+   "category": "domki",
+   "brief": "kolorowa brama z napisem w kształcie łapki i dwiema rzeźbami żyrafy i słonia po bokach, bez tekstu. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Karuzela na placu zabaw",
+   "name_en": "playground roundabout",
+   "category": "zabawki",
+   "brief": "okrągła obrotowa platforma z czerwonymi poręczami i żółtym środkiem. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Huśtawka równoważna",
+   "name_en": "seesaw",
+   "category": "zabawki",
+   "brief": "deska na niebieskim podporze, dwa żółte uchwyty, lekko przechylona. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Pachołek drogowy",
+   "name_en": "traffic cone",
+   "category": "dom",
+   "brief": "pomarańczowy stożek z białym paskiem, szeroka podstawa. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  }
+ ]
+}

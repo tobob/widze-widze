@@ -9,6 +9,22 @@
       "version": 3,
       "sha256": "9631f7857c77abbc46c9e2fbe4e924a9454fbc43677af78aba3da22405ca4ba1"
     },
+    "astronauta": {
+      "version": 1,
+      "sha256": "e1655da245d60dbf5c85a5d9dcdf1ab5893d3412ff6eeff2ef3f3ca2b398c0db"
+    },
+    "autobus": {
+      "version": 3,
+      "sha256": "6138e789273b74de893a79de2b27832b8eb50323165271a39fdebaac544aed61"
+    },
+    "babeczka-z-truskawka": {
+      "version": 1,
+      "sha256": "305351af9b5d597a54cc30d4e21cf22fd2bd225f5b35456d9c42df62ab1eec38"
+    },
+    "bacowka": {
+      "version": 1,
+      "sha256": "6e8ddab96a6bd89df0249275ec806f91a8d59e85fb88892947f26950e02db507"
+    },
     "ball": {
       "version": 3,
       "sha256": "ec7cb426b6e858180ca8792bc33e45167301076e901f69fed63065065fce9d01"
@@ -16,6 +32,10 @@
     "balloon": {
       "version": 3,
       "sha256": "4229e09b700db18361ce3aa5e4251c3300b2aec9185f8cec5331342e130d95b4"
+    },
+    "balony": {
+      "version": 3,
+      "sha256": "03a43d033f8d371bd8ecf0649b1a281b4d6333cac65af387f7a6755b85613613"
     },
     "balwanek-z-miotla": {
       "version": 1,
@@ -25,21 +45,57 @@
       "version": 3,
       "sha256": "985428bad05623873e5198a9e4772c1b466346b936fbb4c1a99ac921e3583e66"
     },
+    "banki-mydlane": {
+      "version": 3,
+      "sha256": "355cc5fbee15efaf39bc94b2211c501b4cf33dff1d3a77b5cb33aed28be694bb"
+    },
     "barn": {
       "version": 1,
       "sha256": "6c0984868c15a2f96ea812bc1d8713cbb4144f539115b32c5a30b7864e0ba618"
+    },
+    "bebenek-tamburyn": {
+      "version": 1,
+      "sha256": "596d57e42c89018b0628e825b785246b61ca5cd3aaf1d1d521487c6181ab8108"
+    },
+    "bebenek-z-kokarda": {
+      "version": 1,
+      "sha256": "f6b886039308bdc9c99c7791f105a840ffce3b75e5a2951f4c0e7d62377aec8f"
+    },
+    "bed": {
+      "version": 1,
+      "sha256": "c473456a0072a9ee2cb7ea9f9898dc4ffb7f74e71b2f84a65bc08be4d57029b1"
     },
     "bee": {
       "version": 4,
       "sha256": "25625d04313d504baaec6b031b908492546e18c2e498f06221b16dedb7479810"
     },
+    "betoniarka": {
+      "version": 1,
+      "sha256": "ef04989b497c022f88c6c26973695474190d03e418f7e211eb15d0036408749c"
+    },
+    "bicycle": {
+      "version": 1,
+      "sha256": "5bc045304ce28587ceea416b5a644859130f262204a6040dbff60fbaf5ac1e70"
+    },
     "block": {
       "version": 1,
       "sha256": "0ca54d4224564233034061c361a6bfdb84153b3ae60afe8790b350ec78a23c23"
     },
+    "blok": {
+      "version": 1,
+      "sha256": "574bc989a7a2b95bebfffa98d57bb6420eb744340a22f68098a16e38074c0218"
+    },
+    "boat": {
+      "version": 1,
+      "sha256": "58492f5fe05bbb0187e0c663345774085d67e17548e651f6f8b4e1cfbb53fb3a"
+    },
     "bocian": {
       "version": 2,
       "sha256": "84580bbec6ac329d9f234d9a969e40981fe72308adcc2bf684b6ba7d074d7668"
+    },
+    "bone": {
+      "version": 1,
+      "sha256": "bd054e96db79f79c663ed2307d547bb3eb075ee4399a4271d039e7c468cc5bde"
     },
     "book": {
       "version": 1,
@@ -49,17 +105,45 @@
       "version": 1,
       "sha256": "0d2175fe74eb73ee994a727d4ff318413bb94814340029589c93e63745f10c50"
     },
+    "bread": {
+      "version": 3,
+      "sha256": "8740be1bc9da0b96807c296384eb4f608fae0269c482ad289551e5bae93ddada"
+    },
+    "brokul": {
+      "version": 1,
+      "sha256": "ff3e992f60c23ccacffdb9aa707dec9153ca6006bd5985316083d5fdd3591cc2"
+    },
+    "bucket": {
+      "version": 1,
+      "sha256": "76236b80f15e9f8efbef6cdf0373e7bb8b664939e27349a8c001889e18a44d67"
+    },
     "butterfly": {
       "version": 3,
       "sha256": "695f260b469c8598e4d5aaa0cae9709bfc35aa7a708ab966fe529f264791edc1"
+    },
+    "cake": {
+      "version": 3,
+      "sha256": "28b0b2b2cf32545d51ffd6b18ca89c0c1d848b0a3e494c2e9af300d0fd54d20f"
     },
     "car": {
       "version": 1,
       "sha256": "85dd56c42385e5496c2adf56bcb305564ce75053f3c9dd665d7f96beef53f065"
     },
+    "carrot": {
+      "version": 1,
+      "sha256": "1c3d4d2b9895453eb8447319f5153f07567389e20a87007cc522b4d30dc2bbc4"
+    },
     "cat": {
       "version": 6,
       "sha256": "0b2abf4fbc4400df4b2ff0e45caf47abb0e4d219daa76556352b03faeba19211"
+    },
+    "cheese": {
+      "version": 1,
+      "sha256": "fb4f50b60f40700675b7a41a6508cb39e7ef56909d304dbda3bd5c6df0a98752"
+    },
+    "cherry": {
+      "version": 3,
+      "sha256": "79aa0ea43d7dd5adeda3a9e2128805ce3ebc5432a6e3f4f6e44a95001bae055d"
     },
     "chick": {
       "version": 5,
@@ -68,6 +152,26 @@
     "choinka": {
       "version": 1,
       "sha256": "5fb81a61d93ff58a78912a19fe90bf6b8c2374b7717e6531f467b43045e3ab8f"
+    },
+    "choinkowa-bombka": {
+      "version": 3,
+      "sha256": "72b46cbdd7c79677c9ef6e81a929353eb3b200e0dc4a002402cd3446aa899130"
+    },
+    "chomik": {
+      "version": 2,
+      "sha256": "3ba373cf6aab1491f217927a9e17bcb6618ac534bfb3b055ffcaade5745d8142"
+    },
+    "ciastko": {
+      "version": 1,
+      "sha256": "87415096fe2ba581468e8e8d61d106ae4102912c1fe72841e665dddfcc12e2f0"
+    },
+    "ciastko-z-lukrem": {
+      "version": 1,
+      "sha256": "ea944ee7d7479f558cd111897db99b49fc46f181a8c9bab1bd70a176a5adddd9"
+    },
+    "cielatko": {
+      "version": 2,
+      "sha256": "3922079e7efcac1033dfe318d20b11290b28bfb3f0e5ee0d0d0689d8f49875c0"
     },
     "clock": {
       "version": 1,
@@ -81,25 +185,105 @@
       "version": 5,
       "sha256": "212c44426a301133e7967b05cbc17f9be3a1274e1bc7735eafc71166a26c1cbf"
     },
+    "cup": {
+      "version": 1,
+      "sha256": "9c30077f537e1fd20b9ba1a0ed9b4b7779a3ac28023ce7936674722daf2bba09"
+    },
     "czapka-z-pomponem": {
       "version": 1,
       "sha256": "dab7441b702ff27ac09e25271a64d1df5e74ad23768677cd53745cb5554abd1f"
+    },
+    "czerwony-autobus-pietrowy": {
+      "version": 2,
+      "sha256": "70e4c41174c929fd815d505839308a3dfdb0f6266600a3b7c185bbdcceb1a17f"
+    },
+    "delfinek-skaczacy": {
+      "version": 1,
+      "sha256": "34b6ae3c982daff0f9ffd9d8303549dfaa32a43fe778958dac0ea7ef9b4eb0ca"
+    },
+    "deskorolka": {
+      "version": 1,
+      "sha256": "9a085fe8931416fd69f15712912e4a0f8f5afbd30310dcfa63c19f946e47ded6"
+    },
+    "diplodok": {
+      "version": 1,
+      "sha256": "1ae4f8e0206209cf724884e9e23f3492f094d4d86adc446c1f7b8698c4a19797"
+    },
+    "dmuchawiec": {
+      "version": 1,
+      "sha256": "562fef3cc94d3cbe13280c49244b4e4db45ad5d465f433f18f809ae371ddc097"
     },
     "dog": {
       "version": 8,
       "sha256": "90918a373427d77ac22e181d49e15b6269802e82e2a3f77095daccdff65704bb"
     },
+    "doghouse": {
+      "version": 3,
+      "sha256": "f5d40b3d05707d096310eb7b3ef5ab498133376dbbd774a7e19178e949fb90fb"
+    },
+    "domek-w-laponii": {
+      "version": 1,
+      "sha256": "fdfbaf666c3552187fc0ff9e677fe68fdd137ced081db413d62af2b4d91392da"
+    },
+    "domek-z-kominem": {
+      "version": 1,
+      "sha256": "e674e9a5c1beb4d9aeb397cd4649b968e6656b3a07662034f9dfc4cf73aa4a7f"
+    },
+    "drum": {
+      "version": 1,
+      "sha256": "9fec28a7be97d97bad5688a3029ccd508dab9b3b8c50161b82f5ee0522bc03dd"
+    },
     "duck": {
       "version": 5,
       "sha256": "af9cb3a36eaed139707ad53bd3e51e206ca1ce9ea30c7f6b22e5df93d690f4bc"
+    },
+    "duckling": {
+      "version": 5,
+      "sha256": "c07d3d38e2fba376159bf289db1056546fb7a79e5ea67dbcfeadce7357b48cfe"
+    },
+    "dzieciecy-wozek": {
+      "version": 1,
+      "sha256": "9eb449e5cbaae485ed3e4abf88d891d0cf422c27a3a33b908c64befc0da26e3d"
     },
     "dzieciol": {
       "version": 2,
       "sha256": "5cc0ff6a8826e66c3c7f8a646988b9ffe23e9a5b157e73e946cac3874168c123"
     },
+    "dzwig": {
+      "version": 1,
+      "sha256": "196fcc15f2758b553627a8ac2cce4f80ccb286b471e42e36d8ca5d8909636e46"
+    },
+    "egg": {
+      "version": 3,
+      "sha256": "4443062dddc84904e0c874d8a5a3d328fbb1f6d67b83b059f493b003e2d95d15"
+    },
+    "elephant": {
+      "version": 5,
+      "sha256": "ada20bc2ed236696f1891334ae8d78639780d21ed425bc4771b511fcd18106fc"
+    },
+    "elf": {
+      "version": 1,
+      "sha256": "4f8c43809e470dc04a85b9db1464cecb234a96f18248523dcc5a5daafeec11a3"
+    },
+    "fish": {
+      "version": 4,
+      "sha256": "b9dc3d5c51d78cd0642ff6e09fb164369f3cebeee7732103ef97e470e116bee6"
+    },
+    "flamingo": {
+      "version": 5,
+      "sha256": "2ed2ba3dd50130769378f819154ad1e841100d2844cd1730141acdad2b2fceba"
+    },
+    "flet": {
+      "version": 1,
+      "sha256": "40bd512d1143080893672e16851cbbe539934f5b4e3e31ffe75e310caf9df67e"
+    },
     "flower": {
       "version": 1,
       "sha256": "55412cbb6d4a98b21d0623b6249323ca0cc5b1ab1085eda4a008e28c12f227e8"
+    },
+    "foka": {
+      "version": 2,
+      "sha256": "7d483d70947bc9c3b3a4ce3d1a8a0ca9ad14c106a201b6cf5977a2f8bbb75859"
     },
     "fox": {
       "version": 7,
@@ -113,6 +297,46 @@
       "version": 1,
       "sha256": "323276a2ae0f7e0af38f9a9cc6587d599b1f2937ac94cde66442458892f8e9ec"
     },
+    "gift": {
+      "version": 1,
+      "sha256": "b5f1f7c82386c8bd0562be3ff2625307ce204c1eae7efe300dc601a0e470e312"
+    },
+    "giraffe": {
+      "version": 6,
+      "sha256": "71bc862a60783045fcf798e656e86cb4c11e81ea70fcebd9b9d511f33a178ee9"
+    },
+    "gitara": {
+      "version": 3,
+      "sha256": "5dc78561b27fd3a7d25c077448d19a92686d505b8aadc39940165f5020371997"
+    },
+    "golab": {
+      "version": 2,
+      "sha256": "8c82b4320e81303855e2a5b6974ce8bbf058ec07ab591a6dbda38da7fc4e5efb"
+    },
+    "grabie": {
+      "version": 1,
+      "sha256": "ddea01c9c1d3bcf538e430b77c9d5699a505b57bdad8456f5e95177a08d9576a"
+    },
+    "gumowa-kaczuszka": {
+      "version": 1,
+      "sha256": "80c941c534714e803ce3089c12c57bc5f6ebe6e9533b5dd3dc4be38d34144998"
+    },
+    "gwiazda-polarna": {
+      "version": 1,
+      "sha256": "e6b39b0f3a67ef4faeb02421fbb9159980bad4ae3a1052e3c7f676ce84ce382e"
+    },
+    "gwiazda-wigilijna": {
+      "version": 2,
+      "sha256": "a237b229a7b71c27f0940d3ed40f59db2ecd039537c276ea81694afd5d334e63"
+    },
+    "harfa": {
+      "version": 1,
+      "sha256": "8ad7b4f9459708897dce527a5e27a55b625b3cab79d478478cd509218966e787"
+    },
+    "hay": {
+      "version": 3,
+      "sha256": "287c5ad25e7b3796fff62b2433b3417ad4e9b51b5acc1d0706ffd11690d818a6"
+    },
     "heart-toy": {
       "version": 3,
       "sha256": "937cb75f6697c30b8e03a1bcf22b000e0861ab9d53bbb61a2b8acbe59af0893e"
@@ -125,6 +349,38 @@
       "version": 5,
       "sha256": "693d4f3f2922131ca066b36ddf2fe207cb5466546a486252f97815afb4fa9a1e"
     },
+    "hipopotam": {
+      "version": 3,
+      "sha256": "e9a313919538ca5832fb9efe33b1b7a6ff372281a56ae38f32c4597eb8ab9d43"
+    },
+    "honey": {
+      "version": 3,
+      "sha256": "b32a69f9832cca293641540708ffe00d12b2fbc9dfe3c81d620fe9de59ed3c85"
+    },
+    "horse": {
+      "version": 5,
+      "sha256": "8819fb4c4f96caeab80f2479371887556e8a74248ba859aea371824e9e597ab5"
+    },
+    "hula-hop": {
+      "version": 1,
+      "sha256": "07c1e89ae04779df4ffda72448005a59913f71896a67ac0c1b8436ff18978533"
+    },
+    "hulajnoga": {
+      "version": 1,
+      "sha256": "003c00e40b41d813a6374e2a345bfa795275af21ac1bd23ba6c314d35df7370f"
+    },
+    "hustawka": {
+      "version": 1,
+      "sha256": "274b9572ff018b05f6e1803754ab0a5010ea8d3f48e7476aff608a41a5da517a"
+    },
+    "hutch": {
+      "version": 1,
+      "sha256": "4ea951e41ec3aec01e04104864fd944854b47de08cbedd2dbabfdf6c85a1e8ca"
+    },
+    "iceberg": {
+      "version": 1,
+      "sha256": "9d0870ce486623037f5ed5fda32fec1b725c81316f5082a2fc64d4eeef0319e8"
+    },
     "iglo": {
       "version": 1,
       "sha256": "bd7eeb320fa9ce4b11e5086f34b71d3d2ff1e34596ca4f2c819be6215535f3cd"
@@ -133,9 +389,21 @@
       "version": 1,
       "sha256": "63a09b5c874f6907881cd8e066657819e7feb9330e124b77d619668d09d129b2"
     },
+    "jablon-jesien-jablka": {
+      "version": 2,
+      "sha256": "b7dc634e185643ffaa560dea72a9037418d1cfeef1b38974d45aec5a0019b3db"
+    },
+    "jablon-latem": {
+      "version": 1,
+      "sha256": "cfe653f173195de764c3a1331d141df5fc27d1004a3fd29ee898854b790c5d34"
+    },
     "jablon-wiosna": {
       "version": 1,
       "sha256": "6e74930bf8e69caf50b6a80e149e6f352a149ff32301c0f0a46c33a0770f912b"
+    },
+    "jajko-dinozaura": {
+      "version": 5,
+      "sha256": "d3dd48c298a4558236794f15424c738543b07011642ce88b199b8fec2a0ebd4b"
     },
     "jaskolka-dymowka": {
       "version": 2,
@@ -145,25 +413,161 @@
       "version": 1,
       "sha256": "d6b141b0630313fdf6da7a73f93870e8ff41ac34f8558530600e826b7557a45d"
     },
+    "jez-z-jablkiem": {
+      "version": 2,
+      "sha256": "9c92f0222a3faeeff12711a8d274f1a8e67709510794adb3620cb7e87b5cd274"
+    },
+    "jowisz": {
+      "version": 1,
+      "sha256": "e2e87179838af6b8fbdacfd1373a29357edac4b991baddcce2a44926e38cb1fe"
+    },
+    "kaczka-krzyzowka": {
+      "version": 2,
+      "sha256": "99df81a4ba2e516a9e5b44dbac18a618c8dd3602ed7b9f3859e8c023dcddb08c"
+    },
+    "kaczka-na-stawie": {
+      "version": 1,
+      "sha256": "37272432cf649b2bb3277dbfeec0fc60aff3bf82c5308c3dfbfafa6b1474039d"
+    },
+    "kajak": {
+      "version": 1,
+      "sha256": "05b3d0b2a1ea58b11a4ce3b27fa50c61be7db5e0ad4b068e807c3aced3d5e203"
+    },
+    "kamien": {
+      "version": 1,
+      "sha256": "12b625c3a7800f99b6fb1853472e57f22f02601e07b55693bc6e294baf0fcb33"
+    },
+    "kapcie": {
+      "version": 5,
+      "sha256": "b7e7e44980c0bfa9351161756003d30d3821a0d03f02dbf9c33ec31d50031d00"
+    },
+    "kapelusz-kucharza": {
+      "version": 1,
+      "sha256": "4e4a75bb67ceb4e014a28eb9873bc8ecdf7ff00483e1db5d14c6f7601810f062"
+    },
+    "kapelusz-przeciwsloneczny": {
+      "version": 1,
+      "sha256": "8d0b1e33964dcc8fa9e029e19150b2367fe8bf575d4a68a0ef81f4ae5efa986a"
+    },
+    "kapibara-w-kapieli": {
+      "version": 3,
+      "sha256": "0f44726beb20ade6e61c507f6c56ed92643af0ec68000c5980e03b5a2dec4df0"
+    },
+    "karetka": {
+      "version": 1,
+      "sha256": "fb15d0a0dd47b2872cb0f29531c38295dc19dae049b42f0440d004f05f00e8dd"
+    },
     "karmnik": {
       "version": 1,
       "sha256": "fe5191d66120efada6d9d2a6472a568ced557ebb3de44f17fb2b4f7d1277b71f"
+    },
+    "kask-rowerowy": {
+      "version": 1,
+      "sha256": "eda53c94629465aeac3abb2b2802dcc4a44f391195697b8a9703160b048afdc1"
     },
     "kasztan": {
       "version": 1,
       "sha256": "db71b0ce92e8b82ee7bed04201a6bbfbdc7460743d1ae48770070fcba8537bb0"
     },
+    "kennel-bowl": {
+      "version": 5,
+      "sha256": "e1d99ecc8d8897b934dba2680ef097dac08d0a0f4f8224177ae8bce04caa91d1"
+    },
+    "kepka-trawy": {
+      "version": 1,
+      "sha256": "7b1dff1b1a4f543fe78f0c746f581a5ad6500d23c2a8003f6a5dfb9306d2ce63"
+    },
     "kielek": {
       "version": 1,
       "sha256": "bc4aad2c8db3f5c74f6272866c9619079deac6afb22a03846c5fc1425bea8b05"
+    },
+    "kijanka": {
+      "version": 1,
+      "sha256": "616a47ac1a2237db59e5785a913faa938c3d4e799edd8b0224103538ca7be687"
     },
     "kite": {
       "version": 1,
       "sha256": "0b9680948abc440e295cc8cc51ec37ee0de7529c69f34b38c4b5e3564c28c50c"
     },
+    "kitten": {
+      "version": 5,
+      "sha256": "735213208912115313530f7a3913f8b0dc19fad7fbcb715ec0434cdd0a660a3b"
+    },
+    "klebek-welny": {
+      "version": 1,
+      "sha256": "68eba5f4a41071c8b6e35cf0c52ee0a2a224c4831e6812e379ee82cc9d80fcf6"
+    },
+    "koc-piknikowy": {
+      "version": 1,
+      "sha256": "88c43913332e2d862ab71b1c4fdfc81d429883095ca49bf64918d40611c03c8e"
+    },
+    "kogut": {
+      "version": 6,
+      "sha256": "04f694d0996f442d598e7fa0299c17d36b9ef67f6fdd3b0c9c8125a0ebed9d5f"
+    },
+    "kolejka-linowa": {
+      "version": 1,
+      "sha256": "5280c109e8866e9ccc845a844451fb857703321bffdc3d5ed565619c8888a73f"
+    },
+    "kolorowy-baner-z-choragiewkami": {
+      "version": 1,
+      "sha256": "c7ea869568f9c0f62595cd764829ed890471e62e6a62ba0374b65d587269d670"
+    },
+    "kolyska": {
+      "version": 1,
+      "sha256": "78c7b2e09617ec1b60487e1bc0437eabe027373f64b03ea42424ca39e9b997d6"
+    },
+    "kombinezon-przeciwdeszczowy": {
+      "version": 1,
+      "sha256": "f8c778cd6fde53bd8aefbeff912fa764ed25ce2a1966a9ffba2d2762dc9f1491"
+    },
+    "kometa": {
+      "version": 3,
+      "sha256": "6b502fead472862900a300a19ea338e439a64debde99d66d07eb6ceeb43903c8"
+    },
+    "konik-morski": {
+      "version": 5,
+      "sha256": "df0ec715a938dda08a821694edf8907a956f6fa00ba0741de2107202b94aa89e"
+    },
+    "koparka": {
+      "version": 1,
+      "sha256": "b7e567b3ca3e4e632f34eaa8f45d63f6330150fb2a4df62d80e8f68ecbcadf81"
+    },
+    "koralowiec": {
+      "version": 1,
+      "sha256": "87e8b0f1ae1802ed3134a405142d174779de0f2db6f56477e6329f4c4642506b"
+    },
+    "kosmiczna-rakieta-z-oknem": {
+      "version": 1,
+      "sha256": "4b802a4bd1183d1578951f7a810995e6cf7a0fdff5ee5722d30402ad1516cb06"
+    },
+    "koszulka": {
+      "version": 1,
+      "sha256": "5e3e9255dce4eec7ca02e9fa0aafc1397d03824eabca3dce136dfa88eadc6b1c"
+    },
+    "koszyk": {
+      "version": 1,
+      "sha256": "3ca72b3e6a3732f49fc80b27b5296645462a161b17eaa587eb0e3c5b7481a981"
+    },
     "koszyk-z-jajkami": {
       "version": 1,
       "sha256": "cb2918e241c7fb25786415d3fe4525791e3705e58e3faa88171e79f67b292dd2"
+    },
+    "kot-drzemie": {
+      "version": 2,
+      "sha256": "5a2b335e17794f31324f52e8776371dad816551e8ea9551b04cdf00b8bd5f143"
+    },
+    "kotwica": {
+      "version": 2,
+      "sha256": "abb3a6c7981f2e08d9749c95bce8958a89a12a906c01de086667885ebad4ae20"
+    },
+    "kozlatko": {
+      "version": 3,
+      "sha256": "6a06f22fd997a36a61fca06609ff9519d144f47664584989662e979bc0eb9f00"
+    },
+    "krab": {
+      "version": 2,
+      "sha256": "d4f6cade2b3237ebe7af372e844a0da0ffe9f5c3572fd908dc34429038e468ee"
     },
     "kret": {
       "version": 1,
@@ -173,9 +577,25 @@
       "version": 1,
       "sha256": "98da299e35eeb1b5eeb05574ea17be2af60723104b70c7c712e3841b31c5b2ea"
     },
+    "kroliczek": {
+      "version": 2,
+      "sha256": "42d7a0bef9b3dff157316f0f03a194b8d1b3bff7528d976c03676bd6cbfd9b2b"
+    },
     "krowa": {
       "version": 2,
       "sha256": "47a0c25951e311160b951b0cf7499e15b3b3a3cd451d63291d37ecfb699c1a60"
+    },
+    "krzeslo": {
+      "version": 1,
+      "sha256": "497a1b4d05fa9e521aecbf858164095ff7d9a53a70e5de1b81001ac3bac4ae41"
+    },
+    "ksiezycowy-lazik": {
+      "version": 1,
+      "sha256": "1aff49687d27effb8a66805c24b3a25d9b1fabd06e6dcca7712c953a91ebe0be"
+    },
+    "kubek-kakao": {
+      "version": 1,
+      "sha256": "7ee9fd1771c4a4f1a1599d0844542a734f5a7f9926fe55a64fdfaa0b045840b8"
     },
     "kupka-lisci": {
       "version": 1,
@@ -185,13 +605,37 @@
       "version": 2,
       "sha256": "3e1913a2357c286e8a8261b319a943f285064a329bebfd690219bde9081c5cc9"
     },
+    "kurnik": {
+      "version": 1,
+      "sha256": "1cdb5cebf5fc9232abbda65e8469dbf435770e2f59f3c3f7e003641b80508c1e"
+    },
+    "kuter-rybacki": {
+      "version": 1,
+      "sha256": "20c7faaf35e934812fd1b4fac8128f996af8914a3ee1351dc1e8c2d102a59850"
+    },
     "kwiat-jabloni": {
       "version": 1,
       "sha256": "bd5b2655d558f5d3a8964e3a41712982b66c0c5b89fb0892963059eb96a7b478"
     },
+    "labedz": {
+      "version": 1,
+      "sha256": "718f014f75ef6153efc2e5b0830ab475545540d1c3ff962a63345f759401f0d9"
+    },
+    "labedziatko": {
+      "version": 1,
+      "sha256": "ae36330c84e1c466e94d4be4aaa88ed1aa4a3c80fbcca90ada4a3ac3ff62f9c1"
+    },
+    "ladownik-ksiezycowy": {
+      "version": 1,
+      "sha256": "56805f2251ce0872b4a212eb1b32a3c7ef0abcf124f3a926edcef5393bd38dc8"
+    },
     "ladybug": {
       "version": 5,
       "sha256": "06a8add2f3e86f159627514fecd6e26ec6ddf6b5941d7e0b6756d893fbdf678d"
+    },
+    "lama": {
+      "version": 1,
+      "sha256": "fe0b67e288edcbada39567a08871033bffc1c19ea45d35f4077d49fe0367e1bf"
     },
     "lamb": {
       "version": 3,
@@ -201,6 +645,18 @@
       "version": 1,
       "sha256": "88cb2b5cd0cda63e0e4e3238964cee03dcc2e055206aa2969ce228a223c52722"
     },
+    "latarnia-morska": {
+      "version": 1,
+      "sha256": "2281749fbb45197bd9538ed05f5b9c385772b58fe0658465d18d8810e8cb60bf"
+    },
+    "lawka": {
+      "version": 1,
+      "sha256": "eac758f171559ea2bbddef6ba22a91ff7f2d915959c907c39611d7a407fea961"
+    },
+    "lion": {
+      "version": 5,
+      "sha256": "7c8f41df6567b52a2a4d7765372369e6f63ac0df5f4670e57e473f0449d61067"
+    },
     "lis-polarny-zima": {
       "version": 3,
       "sha256": "b9e4f88b24df3df7fab79bb69c901d784222f9c82a0a779273e13556ec090ef0"
@@ -209,37 +665,241 @@
       "version": 2,
       "sha256": "a8b4259ceaa6a73714024e271a13b2b6206e5cb6d1f6563bbef106bffd514ead"
     },
+    "lodowka": {
+      "version": 1,
+      "sha256": "9e7f15570582e5bbc1fff58557865c943e6dcc81f6adfdde8277935622534eba"
+    },
+    "lody-w-rozku": {
+      "version": 1,
+      "sha256": "ca46b63a9b58bbf8a05c54a33a067349c3f133495a704afec5e7c5552f137014"
+    },
     "lyzwa": {
       "version": 1,
       "sha256": "1764227c428629a951b593c62f22e3c9c8cf15243aa00a3b4424ece0d15ed71d"
+    },
+    "maly-kosmita": {
+      "version": 3,
+      "sha256": "87b7cf77e4e48b71e37cae9fe63adb18e508663380f5711c5729d39191d62045"
+    },
+    "maly-pterodaktyl": {
+      "version": 4,
+      "sha256": "5cc6d558d142bfb85eeccb2f8689857f35617c47a83ef851b9e44c6ae8e454c5"
+    },
+    "maly-wieloryb": {
+      "version": 1,
+      "sha256": "e16c168568d09052c0abb1a98313f9dadd6a9dc77f5880500ba805848e0cde10"
+    },
+    "maly-wulkan": {
+      "version": 1,
+      "sha256": "d9044bea5c356b03f8f9ee64178ec80c48c8954259ecbaaab3f5d211af69d204"
+    },
+    "malz-z-perla": {
+      "version": 1,
+      "sha256": "66be0b083846a4dc2c437dacee34a98d74241ad2ca26326f1bd0edf0d80d696f"
+    },
+    "marakasy": {
+      "version": 3,
+      "sha256": "33473ed4a85ec6e66c663f9469e046c20d33b0f46d8bd11766d6d9bbb5d3a5d6"
+    },
+    "mars": {
+      "version": 1,
+      "sha256": "364c7d721bc09a291621d55390f24c5dd486ec692c532b4a8c2654e60fd8db19"
+    },
+    "meduza": {
+      "version": 4,
+      "sha256": "b9cf478cec38d71f8f2406cefc03af7f3199c34736f121f1dbf05bfa7101a5ae"
+    },
+    "meteoryt": {
+      "version": 1,
+      "sha256": "ab39be2e99856cec715dbcf0ea7ab1225184c93e7d3a5c31036a178dcb8354e7"
+    },
+    "mewa": {
+      "version": 2,
+      "sha256": "c2682094b4d4fd16bdee4faab18d1d74b6456f3f150476a9406fa11588557cca"
+    },
+    "mikolaj": {
+      "version": 1,
+      "sha256": "162253b4f47a080d52991dc041d6900d239d91f1047fd6c36e68e00eb79b08f6"
     },
     "mitten": {
       "version": 1,
       "sha256": "7b8c426a21f3f4285407ff863604d77413669af3299dd6fa40988d14b4a9f34e"
     },
+    "mleko-w-butelce": {
+      "version": 1,
+      "sha256": "a618f33cb6916292ff6b71a9845eb3d9d843da546ab3ca14ab28afb517389ad1"
+    },
+    "mlode-lisiatko": {
+      "version": 2,
+      "sha256": "831f37c1d1b0c965f2c28860227285795073a5b81bd7f98ab30ae9c7e7c87150"
+    },
+    "monkey": {
+      "version": 5,
+      "sha256": "0fa22de64e412d3c6914bef962839657a0802ca49d4c40bae28ea6fa7477ed72"
+    },
+    "mors": {
+      "version": 3,
+      "sha256": "f5a5046ad48b252090da217f982834a38c738e3abd965646de7d002b3e74ec53"
+    },
+    "mouse": {
+      "version": 5,
+      "sha256": "22bc33f6dbba2c2f5183707a704c198702c5ea98146d84b090d596787f9ae66c"
+    },
     "muchomor": {
       "version": 1,
       "sha256": "92e73884e65d53654e865fd577324877c5b9873649559d89984d25ba67e80e38"
+    },
+    "muffinka-z-wisienka": {
+      "version": 1,
+      "sha256": "d3c0671698eb12073c949a4f0d404252a3953fea30ab71c402ef1c03508ec3d0"
     },
     "mushroom": {
       "version": 3,
       "sha256": "0f8b0c5744e1a05860032a2e78e7dfc9cabb17ae17d7ad033021c452798583b6"
     },
+    "muszelka": {
+      "version": 1,
+      "sha256": "1bd5b8028ace09003d48b8aa10a8f57e16ca56431b82afc81a39b5e9cf166c44"
+    },
+    "namiot": {
+      "version": 1,
+      "sha256": "8ea83fe7aa0e13843c0caaacaba1bfc137590bf05381436580e68a3e8d2d11da"
+    },
     "narty": {
       "version": 1,
       "sha256": "271c17242a5fe9303a1f1e4219bab4a2116d737239c935465e1e8e27622fa1b3"
+    },
+    "niedzwiedzica-polarna-z-maluszkiem": {
+      "version": 1,
+      "sha256": "1c173da36042b05ede7d5804e9c7d5aee19311472d84278b88b89b2efd7326e4"
+    },
+    "nocnik": {
+      "version": 3,
+      "sha256": "49f8e797dc6304e9812acfce620bb1e32e03f2fe28159b57580618543007b6d0"
+    },
+    "nutka": {
+      "version": 1,
+      "sha256": "db6a627cc98c4fb38aa219f015cbba7ef697b735266b9713c38ba516c7d3c9d0"
+    },
+    "octopus": {
+      "version": 5,
+      "sha256": "6b4b65ed153a9f2929d28d6b3bbba8a35c3362c64140dd89d51eee0995cc383b"
+    },
+    "ogorek": {
+      "version": 1,
+      "sha256": "c61f3c3902377ebda82c85a84eb3e4fc17417988a716f1ce75d264d8b35d261d"
+    },
+    "orange": {
+      "version": 3,
+      "sha256": "4a9c52d33fc1b7b3e7e7502591511027463fc7f2fe13e776b0aa43e6f50dcc1e"
+    },
+    "osiolek": {
+      "version": 7,
+      "sha256": "dadd3492171adb5d8bfc443e57d400a0e89a9bcf72fd6192077d0131a28777b2"
+    },
+    "osniezony-szczyt": {
+      "version": 1,
+      "sha256": "1161217e11803a0c39b61f4b79d615dee549d0dd011310d1dc43d4aa32048c2d"
     },
     "owl": {
       "version": 6,
       "sha256": "0e64a654b5537096b13209e188592f38af2a0651d963a6add37fd0ebef548659"
     },
+    "papierowa-korona": {
+      "version": 1,
+      "sha256": "e99b4abda92684331627117fe0c16b9c15880c9c35bd4cd4c44798ed3b4cab8b"
+    },
+    "parrot": {
+      "version": 5,
+      "sha256": "692957051978e3b1217d41c1629cfa0bc724883879c6855b1f5d61722b2bbe4a"
+    },
     "party-hat": {
       "version": 2,
       "sha256": "2cf7bace4281739812bfe2fd9d65961bae6c89024633c64194bfd8a0042dc193"
     },
+    "pear": {
+      "version": 3,
+      "sha256": "40291e5ea6cbc95a3512fe331bf1a53bda86b8bec2d601197a08cb0ddbd0866f"
+    },
+    "pelikan": {
+      "version": 2,
+      "sha256": "4cad83cd86f6ec10da0b42f6599ecbf0c9f2beb484844650c062546e6eba282a"
+    },
+    "penguin": {
+      "version": 3,
+      "sha256": "cc9351a107f05ffd95304f04601349685e4ebc0aa4d1356368d4dce113017ceb"
+    },
+    "pianino": {
+      "version": 1,
+      "sha256": "94d2fbe90a8098d4ae68a92b311d4f76be87ed98b5c6ccd010d4e49f153730da"
+    },
+    "piaskownica": {
+      "version": 4,
+      "sha256": "f8c3e6b9ee65a6835c3622c13a7b935e2baeae2e832ad32e04c23b27651b4f51"
+    },
+    "pierniczek": {
+      "version": 1,
+      "sha256": "aeddd2df0784e077c71e266b7e8865821c1cecf8d6cb15ccc797d3f7f640d7e5"
+    },
     "pig": {
       "version": 5,
       "sha256": "8d1de9c7e88d5d2206ea46e8a09812db5fd688a1369e246239cf7ebef09842ff"
+    },
+    "pilka-nozna": {
+      "version": 1,
+      "sha256": "fb82b42473427bb5e9f95ed86ccebff92bfedc715f3a84ebdc027b8d1d71bf8d"
+    },
+    "pilka-plazowa": {
+      "version": 4,
+      "sha256": "0c498d37f2294d3bb29a558c615387aacb89ea0af838203491b08d870b1b4731"
+    },
+    "pillow": {
+      "version": 3,
+      "sha256": "a354068727e88f4138223fa25814a58532c502d910d59675c9a5f92abcfcc1a6"
+    },
+    "pingwinek-na-lodzie": {
+      "version": 8,
+      "sha256": "3901334ab1546868d3217db40749fe79e287546c4189e89c23e6f8f23c78563e"
+    },
+    "pizama": {
+      "version": 1,
+      "sha256": "4862077d7102085a9b0ffaf8117ad758dd729a7434031ff4d0cf887614fe6cb9"
+    },
+    "pizza": {
+      "version": 1,
+      "sha256": "716f4a91db916c9334d994c7d009de9b1aa1011d9b39a9f35994172255104875"
+    },
+    "plaszcz": {
+      "version": 1,
+      "sha256": "ca481ab7f07388891f5733f9889deb62d0a67661a86d78d5e433ed641e0d3883"
+    },
+    "plaszczyk-przeciwdeszczowy": {
+      "version": 1,
+      "sha256": "6df4757e7e9782ada23b6a514c7752b89f9e8b2fd549f2ddc0dd2b41f0fe4d01"
+    },
+    "plum": {
+      "version": 3,
+      "sha256": "6089b9f042ba1098707be0f88629ce11c782987721e0efd3cedbe47e4b03d429"
+    },
+    "pluszowy-kotek": {
+      "version": 1,
+      "sha256": "20f7df355d59ad95e21e08c39362c263b7243ed33c1f311da4c1210ec97b4d5d"
+    },
+    "pond": {
+      "version": 1,
+      "sha256": "0fa4ebf8bd898614cc88735d6deaea80159ae8ff43d3e66e37ff36150f6f7be6"
+    },
+    "pozytywka-z-misiem": {
+      "version": 1,
+      "sha256": "d6adea4e2418402e8186808408788a6f27e5fb49f2c70382dd307542ea6955ae"
+    },
+    "pralka": {
+      "version": 3,
+      "sha256": "70e562e2779e406848fd0eb4a1485c6164168babbd034378d55b41624864138a"
+    },
+    "pranie-na-sznurku": {
+      "version": 1,
+      "sha256": "396d0d1f788f7756de9af6a2560ca4e5fdab2de4a50d7823e228bc318f61e3fc"
     },
     "prosiaczek": {
       "version": 3,
@@ -249,9 +909,73 @@
       "version": 3,
       "sha256": "abe37ca54508be59455005d50aaefb3f35bb6a2219ac5179661dfb7afc264cb4"
     },
+    "puppy": {
+      "version": 8,
+      "sha256": "a80f11b36377b8dab8d5eff4ec1f5177b39b7595b4e2c3395ed39b8c79ac216b"
+    },
+    "rabbit": {
+      "version": 5,
+      "sha256": "3912c82df6c6668ee22d0f282e8358c5210e5ee6da48021d49b85e4686915427"
+    },
+    "radio": {
+      "version": 1,
+      "sha256": "067bf0cf366af480ee7f65a6cdd010ed2063bc958beaad55fbb52186c15d403c"
+    },
     "rainbow": {
       "version": 1,
       "sha256": "2d04ebb40942898a76ff75ed488da245822a21c5ab09fd5ffc371cba3e13b21a"
+    },
+    "raindrop": {
+      "version": 3,
+      "sha256": "4205dc2e19e04125e3c0cdf0df9ed20f0fda4f04ba4cd7ded0ea935a3ea9e2af"
+    },
+    "renifer": {
+      "version": 2,
+      "sha256": "f9b3e03d8400d0deaaa1b8c00344b8bc99c635f9f73712ce1104a00f576699d9"
+    },
+    "rodzinka-kaczek": {
+      "version": 2,
+      "sha256": "95ff5071495424ea25dc61875fd46c164feabcb496c5dd45325532e50cc19652"
+    },
+    "rogalik": {
+      "version": 1,
+      "sha256": "c64885491f73c93d088c457ceef80d020470faf253a2df06452093b4d4e6aa04"
+    },
+    "rolka-papieru-toaletowego": {
+      "version": 1,
+      "sha256": "1cd2f69cea0134f1594f1364df813155b0a293aace14a208c76ec8cbf4adf900"
+    },
+    "ropucha": {
+      "version": 1,
+      "sha256": "910cf40b202ec767d35f280acedeeb72aa1660d7b62299511f38ee45d9c7543e"
+    },
+    "rower-biegowy": {
+      "version": 1,
+      "sha256": "9fbd43b4800b1ee4cb6b89f4287268ad57e40e311ddc254f4339c81866ff26f0"
+    },
+    "rowerek-trojkolowy": {
+      "version": 1,
+      "sha256": "d489387e490319db3a26488d4c904f4177f401d5f4cd29b9669740b9ccbbed0f"
+    },
+    "rozgwiazda": {
+      "version": 4,
+      "sha256": "3ad523c7ba12b4d1261f86a5bac4dba178c6d6863a128bab3eababb927ce68cd"
+    },
+    "ryba-morska": {
+      "version": 1,
+      "sha256": "d71abc398f7090839310398a9a5c3dda926ad29bb0800f0661007be55300da3b"
+    },
+    "rybka-blazenek": {
+      "version": 1,
+      "sha256": "e4cd3cdc18debf0ff92b9cf3ef0a5a67c8c812ade45685017d04bf975e3a6fb0"
+    },
+    "sandwich": {
+      "version": 7,
+      "sha256": "1a9e097f66aef91db8788c7857f95cb905849be6e0634520ed702898e07a8265"
+    },
+    "sanie-mikolaja": {
+      "version": 1,
+      "sha256": "1656687f8cc57d42910b8b07508e53b4383b28f5c030b4361da9912c7fc5afb2"
     },
     "sanki": {
       "version": 1,
@@ -261,13 +985,69 @@
       "version": 2,
       "sha256": "2ba07704d56b102e5003fba18f8d0e373deed702ab791a2d34d7755896947555"
     },
+    "satelita": {
+      "version": 3,
+      "sha256": "5fc73d33fc4c3579c30d9a6d6b5519a0752ad2dcec92a0fdfcf51dd6b5883635"
+    },
+    "saturn": {
+      "version": 1,
+      "sha256": "437d0d5fc619274698bc59988ac58eafb788810025f55622ebe832f897610904"
+    },
     "scarf": {
       "version": 1,
       "sha256": "959b7aff451ce7fb6a96e3f02579b618c844df163b4b282a6a4bf0fa3ceb6f2a"
     },
+    "sea": {
+      "version": 3,
+      "sha256": "041883dbcfe846e1b9a04de358fd619bae624cea07ae76394ee5fd8775171ad7"
+    },
+    "sheep": {
+      "version": 3,
+      "sha256": "d58397950a1e4abd2b854cf3eec25f7dac38c96c413bc40123fb6a77a693c916"
+    },
+    "shoe": {
+      "version": 1,
+      "sha256": "effa6eca2a4f6d4c89a38ed4ca69c5798eeb7a391cefd95cab6901086a36babb"
+    },
+    "shovel": {
+      "version": 3,
+      "sha256": "023bba628740a0b4c2f0f7cfd89d02da56b750bb72096f38423d4ad07a6f7f27"
+    },
     "sikora-bogatka": {
       "version": 2,
       "sha256": "130074f31ab7c0eb8700686d98747f17a54e09a05ead01df4554abc8921207b1"
+    },
+    "skakanka": {
+      "version": 1,
+      "sha256": "6694d8b689677b0916c19d21dba23c2fdeee5be43681995a54981d1e979abd3b"
+    },
+    "skarpeta-swiateczna": {
+      "version": 1,
+      "sha256": "4bf12da0cb37ea81bda68fe0d9d5f3780e216951be718be82e67f9a0b6d191f1"
+    },
+    "sklep": {
+      "version": 1,
+      "sha256": "de64fb21130bb6dceec0284fb8e1b11358a017bd976f49b84806b3fe34792a23"
+    },
+    "skrzypce": {
+      "version": 3,
+      "sha256": "5065f8d3b48d7d1e3a8098995be1b6e264a0b0815a86a223121308648a645fb5"
+    },
+    "slad-dinozaura": {
+      "version": 1,
+      "sha256": "bda40e28e730d520de6bf3aed53736801dbaf7f70e4418b2e8f50b173423d7df"
+    },
+    "slady-lisa": {
+      "version": 1,
+      "sha256": "44396710ab2cd0a176e492a324a776c9cf2675d29310cf8c66b31bf30b6f0bb0"
+    },
+    "slonecznik": {
+      "version": 3,
+      "sha256": "314e4dd40b2eba928ccce65d99822f36c3e628634181002ab6fb1d681e65edb4"
+    },
+    "smutny-deszczowy-obloczek": {
+      "version": 1,
+      "sha256": "6a5b32ad89fc29c0c905bd27a0d107bc14ed8a9fe72b96f2f1063c9863db223d"
     },
     "snail": {
       "version": 4,
@@ -277,6 +1057,10 @@
       "version": 1,
       "sha256": "e3e5d2d9267b1515ab8ad46e640120f3a424ac0551ec627d42be92edadb5c42c"
     },
+    "soap": {
+      "version": 3,
+      "sha256": "d4d67c1e4ffa6e8352b47f589a1ecfc4dd67f3cff8d9d3cabba00fee6206a17b"
+    },
     "sople": {
       "version": 1,
       "sha256": "c8b6d6262b683f9093ef0130af78ae867a25658b5594b163c19e696b4cfa7e94"
@@ -284,6 +1068,14 @@
     "sowa-sniezna": {
       "version": 1,
       "sha256": "1da0ea69e0a0a42f51411cfa5bdeba8453d2a491f207460a8ecc85858f5c0726"
+    },
+    "spodenki": {
+      "version": 3,
+      "sha256": "8be67deb45c71d916355e3e806bca9ae927e39062d1ca54a16f6bdfe0a414d87"
+    },
+    "spoon": {
+      "version": 1,
+      "sha256": "26d421f2eec7524e0f39d20dae5ac4fc9dc1dd601baf0fd657654adc0046c15d"
     },
     "squirrel": {
       "version": 5,
@@ -293,33 +1085,225 @@
       "version": 1,
       "sha256": "5f6f8a0ff62d6b3ea915cdc3163646cc7eda4495e047c5b334f108ad80c252d2"
     },
+    "statek-wycieczkowy": {
+      "version": 1,
+      "sha256": "9a59aee3698282c26adab92fa941ee18954aed0a855c472b15a0fcc26a6640b3"
+    },
+    "stegozaur": {
+      "version": 2,
+      "sha256": "f7621584709f874f56f540e9b50d98bdcb957d49ef8a761f3c881a27a33c2009"
+    },
     "stokrotka": {
       "version": 3,
       "sha256": "54545046712eeabe5e1ad2a689f01be110cceefbc6bba9c34674aa7d5f3d2c41"
+    },
+    "stol": {
+      "version": 1,
+      "sha256": "d65ea789a6e4a4fc70f40a4f4877245093b3e79a1075fa4030ab82c80e547932"
+    },
+    "stragan": {
+      "version": 1,
+      "sha256": "fab08b966ba94e755fa6bb8b3ea679d9d76157c8895a77bd53d2043338d3409c"
     },
     "sun": {
       "version": 3,
       "sha256": "c0ffe40b5a760b687a4d61a768b6513369adf58e36a9a8fb725b7eae4bdad03e"
     },
+    "sunglasses": {
+      "version": 1,
+      "sha256": "1ff271786d7de1562373d3bde16328aa1165bc7c244bd2a3ac0ecaf6676bd42e"
+    },
+    "sweter": {
+      "version": 3,
+      "sha256": "383ea853db64285a8dfc0cb9b531771843b714e27f61dc31ba3b6be15b3dcc02"
+    },
+    "swistak": {
+      "version": 1,
+      "sha256": "d4492fd4ad992ba63c89b1e8ff0d99c24f98f4fff9ea35c77b93bd239f0492fb"
+    },
+    "szczeniak-w-lodce": {
+      "version": 1,
+      "sha256": "b20545a4bd5983d65d75194d8759fad41735a6f0297c505d2fbeba788e6897f5"
+    },
+    "szczoteczka-do-wlosow": {
+      "version": 4,
+      "sha256": "51bf1b25063e508bab4ae71359d53c73d5cc5694254a175e760f2573ce463624"
+    },
+    "szklanka": {
+      "version": 1,
+      "sha256": "55ff1f7689472e2104ee37ba00e197eb32043b774aca2386db4d0ae42972c351"
+    },
+    "szklarnia": {
+      "version": 1,
+      "sha256": "851f46f9930b658ab57d425141630104f3bd6c28f9688282dec3a58d1f470d9a"
+    },
+    "talerz": {
+      "version": 1,
+      "sha256": "19b3398872996a874364497d7f18c4d5701c4e79a3f44e67c6a3c5e3e2b1c718"
+    },
     "teddy": {
       "version": 3,
       "sha256": "d7c75068b3d6513208fcfc5c1c985f41d9affb73bfc9d4ae09f503fa2bdf09e2"
+    },
+    "teleskop": {
+      "version": 1,
+      "sha256": "7ee67562a1972851cfec0b5c4de94bbc0405fdb137b04f844b70d3711b57fafb"
+    },
+    "tiger": {
+      "version": 5,
+      "sha256": "5074648d707998de5902964835d4cefdd66778ad4c49f8ccf5a0f1a1b115d30c"
+    },
+    "tomato": {
+      "version": 3,
+      "sha256": "9a3a497fd2f9c73e347aefe75059f234f4223dfb600669b61b57c35bd337af71"
+    },
+    "toothbrush": {
+      "version": 2,
+      "sha256": "ad0ef53e84c8a5802ac33f6517d38408be52f3828207eff3d38f48884b6f5d0d"
+    },
+    "trabka": {
+      "version": 3,
+      "sha256": "9ec567b8ba55141647398c8ddd2151721750a8dab5dbe32e0dacb5a1a31e88e7"
     },
     "traktor": {
       "version": 1,
       "sha256": "790583e12f87a9da44f84de1f0ca953f1b88b4c4c41507dbd88026fd0edee644"
     },
+    "trampolina": {
+      "version": 1,
+      "sha256": "86f910ea758ad2120f6f95d392dbb28110e60adb5da3925fc4721c6c311108e8"
+    },
+    "tramwaj": {
+      "version": 1,
+      "sha256": "63cb731868fb16009e31d184f86c3bc03fe1a2492caa9a35c62136006a81cdb8"
+    },
     "tree": {
       "version": 3,
       "sha256": "53d684857311831aabf2edeb70c5a9b778a2bcf807e841aeec28326345b5ef2e"
+    },
+    "triceratops": {
+      "version": 4,
+      "sha256": "70eab05de36a013bb5648927a6927c715023718b417305bf164010b686bfa48a"
+    },
+    "trzmiel": {
+      "version": 4,
+      "sha256": "0726caf2c044e996d7ca96c67ed031987e73c170fe38caf3cc4880495be870fc"
+    },
+    "tubka-pasty-do-zebow": {
+      "version": 3,
+      "sha256": "f84b759617c08e6620eb4c2740a12dd3c529327b537e2309612889c84d40b768"
     },
     "tulipan": {
       "version": 1,
       "sha256": "061ac179bd121c44e0e38804e4a7c4eba023b12abf80fa0c7c95b475a3116af9"
     },
+    "tyranozaur": {
+      "version": 4,
+      "sha256": "0e05167813510bdb4c5073b5a1b0eff529d1b6eb5394a3e9cff68ec2a15a289d"
+    },
+    "ufo": {
+      "version": 3,
+      "sha256": "20de5684ea50c9602777f3480545fea9d4fb39f4de4eaa9732c2cd8cc84d8daa"
+    },
     "umbrella": {
       "version": 3,
       "sha256": "12b12722b5006ec90c6d15ca0d3288263054d39cfa9ecd9667f44a7ddc1a954e"
+    },
+    "walec-drogowy": {
+      "version": 1,
+      "sha256": "f6e29612f56a9fc4e219d777b84484e9d3ca26c95772bfd6cdb732849a59e726"
+    },
+    "walizka": {
+      "version": 1,
+      "sha256": "d67afa7d9fcaa7ce982453cd777df45e898f8d91aae54a12737dc75ab35c7eb0"
+    },
+    "watermelon": {
+      "version": 1,
+      "sha256": "0b987d95a2714544669894a86d5e99f15038d887ed6e6661237e4c5ee28815b1"
+    },
+    "wazka": {
+      "version": 3,
+      "sha256": "579b5d0700e0f976875aa8d6baf9dd9ba765ad2a8c7fe07d14bcdb3cf48a6602"
+    },
+    "wodorosty": {
+      "version": 1,
+      "sha256": "e5746732e89f36efb00d3691e77f3c66447447bed96ec25c8e98010dabe43c1f"
+    },
+    "worek-maki": {
+      "version": 1,
+      "sha256": "6070a1d1f6d9612d4410975293defe7f5e5507110874389d145864858f63fab8"
+    },
+    "worek-z-prezentami": {
+      "version": 1,
+      "sha256": "98f7e48ebc35693f4871df11095cfe0909abd0cfac932fbe58df2d393323773f"
+    },
+    "worm": {
+      "version": 4,
+      "sha256": "cea80b121156826f490ce62814faadb7e6f284eba0617e5b4381b1e395890478"
+    },
+    "woz-policyjny": {
+      "version": 3,
+      "sha256": "aeca8697b2c50816e8489ba2d05b56a890f89b53cbe51700a1f1dcf6839c5f85"
+    },
+    "woz-strazacki": {
+      "version": 1,
+      "sha256": "123dcda67b3c248a6e5a9a98021a51f73c80052c214d232fbea0e07376592c8f"
+    },
+    "woz-z-sianem": {
+      "version": 1,
+      "sha256": "9b7cd4cc4e72e4901f266164172645e6befcae1f73ddb6bdf16833ad0956d21f"
+    },
+    "wrobel": {
+      "version": 2,
+      "sha256": "64b31887241f4ca764c094fb4a24699e55ab9eafa14e3c8695eaf2a31c42e866"
+    },
+    "zaba-na-lisciu-lilii": {
+      "version": 1,
+      "sha256": "212be7dbb635941b54974a76a26e04a3d0935e4a301441149bda6e6c710bf96c"
+    },
+    "zaba-z-parasolka": {
+      "version": 1,
+      "sha256": "d5e09fbb8fdc7a03f124d56be5de67b0fce96ce2132c1a39e4269ee6851f1e8f"
+    },
+    "zajac": {
+      "version": 4,
+      "sha256": "9cf633bb14153fff728cc714c8d24be658c2f0258b8ea09d0d93288bb2784509"
+    },
+    "zamarzniety-staw": {
+      "version": 1,
+      "sha256": "775b9ff108a6a1354063fe3c932dc7407ee99f116ceb6050f9f3f583a63aaf2f"
+    },
+    "zamek-z-piasku": {
+      "version": 1,
+      "sha256": "1f08ca74d7939c475bce325af2c0309c49c87ef725202200f57ca19e50938c42"
+    },
+    "zebra": {
+      "version": 3,
+      "sha256": "a557d1c96429d0118569e62dfab3e017ff307ea59bd0b1412afabc19ec15b55d"
+    },
+    "ziemia": {
+      "version": 3,
+      "sha256": "92b7fa868642fccf9d7caa9f2eef66267d7514aaa2251cd03b07a286b91ad3e8"
+    },
+    "zjezdzalnia": {
+      "version": 1,
+      "sha256": "ac3e08e86a775b10b2d0cfa6bd1f50b089326fb83fb59c6a47807270171235f7"
+    },
+    "zolta-ciezarowka": {
+      "version": 1,
+      "sha256": "13dabbd949752914fef80ae1364da5a2adad7dc7f71ccdd61481e416c0d54e19"
+    },
+    "zolty-recznik": {
+      "version": 1,
+      "sha256": "18c2e8f8242260df8db1c3073f456aa257d72564a42da88cca2c798e7c4536db"
+    },
+    "zolw-morski": {
+      "version": 5,
+      "sha256": "e872383f7d5561a93b231bf87108fee0e8c36b1964ddb5d8cacb19dbaf74f763"
+    },
+    "zrebaczek": {
+      "version": 6,
+      "sha256": "f1b72189fa16eb507518d8706d92800d82ba0323ab53048436b8ec4df6618096"
     }
   }
 }
