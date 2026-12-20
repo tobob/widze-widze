@@ -10,6 +10,9 @@ Zagadka = klip `lead` + klip cechy (np. `colour.red`), więc cecha jest nagrana 
 | id | pl | en |
 |---|---|---|
 | `lead` | Widzę, widzę coś… | I spy with my little eye something… |
+| `lead.sound` | Widzę, widzę coś, co mówi… | I spy something that says… |
+
+(Decyzja Boba 2026-12-20: zagadki o odgłosy używają `lead.sound` + klip odgłosu, np. „co mówi… muu”.)
 
 ## Cechy: kolory
 

@@ -12,6 +12,7 @@ const out: Record<string, Record<string, string>> = { pl: {}, en: {} };
 for (const lang of ['pl', 'en']) {
   const t = S[lang];
   out[lang].lead = lang === 'pl' ? 'Widzę, widzę coś…' : 'I spy with my little eye something…';
+  out[lang]['lead.sound'] = lang === 'pl' ? 'Widzę, widzę coś, co mówi…' : 'I spy something that says…';
   for (const k of Object.keys(t)) if (/^(colour|shape|size|sound)\./.test(k)) out[lang][k] = t[k];
   for (const k of ['praise.0', 'praise.1', 'praise.2', 'guide.hello', 'guide.ask', 'guide.found', 'guide.parent', 'end.text']) out[lang][k] = t[k];
   const slugs = new Set(SCENES.flatMap((s) => s.items.map((p) => ITEMS[p.item].slug)));

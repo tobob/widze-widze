@@ -64,6 +64,6 @@ export function say(id: string) {
 /** Speak a riddle: the opening "I spy something..." clip, then the trait clip. */
 export function sayPrompt(p: Prompt) {
   if (!voiceEnabled()) return;
-  playClip('lead');
+  playClip(p.kind === 'sound' ? 'lead.sound' : 'lead');
   timer = setTimeout(() => playClip(p.id), LEAD_GAP_MS);
 }
