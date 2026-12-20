@@ -1,0 +1,32 @@
+I Spy with Edyta (Polish name "Widzę, widzę") is a calm, fully offline "I spy" game for children aged 2-5 and a grown-up (Made for Kids, 5 and under). No ads, no accounts, no purchases, no network requests, no data collection, no permission prompts.
+
+NO LOGIN NEEDED
+Launch the app. On first launch a short interactive guide with Edyta the sheep runs (3 steps; "Skip" is always available). Afterwards the home screen has a large play button (starts the next scene), cards for the scenes, and cards for "In your room", "A walk" and "My album".
+
+HOW TO PLAY
+- A scene is a picture full of friendly objects. Edyta's speech bubble asks a riddle ("I spy with my little eye something red"). The child taps the right object and it makes its own small, funny move. A wrong tap is not a failure: the tapped object makes its reaction and Edyta says what it is. After 3 misses the right object glows softly. No timers, scores, stars or streaks.
+- A round is 5 riddles; then the scene calmly falls asleep with two buttons (play again / back to scenes). Nothing starts by itself.
+- 5 modes in every scene (mode buttons on the scene screen): I spy, Where is...?, Counting, Hide and seek, Edyta guesses. Plus "No riddles" (free tapping) in the grown-ups' area.
+- Outside the scenes: "In your room" (Edyta asks to find something of a colour in your real room; the parent taps "We found it!"; no camera), "A walk" (a list of things to spot outside) and "My album" (a quiet book of found objects).
+- 36 scenes. Scenes open one after another after each round. TIP: in the grown-ups' area the switch "Open all scenes" opens every scene at once.
+
+PARENTAL GATE / GROWN-UPS' AREA
+- On the home screen tap the people icon in the top corner.
+- Press and hold the button for 3 seconds, then answer a multiplication written in words (e.g. "What is seven times four?") by tapping one of 4 numbers. The question is random each time. A wrong answer quietly returns to the home screen.
+- UI follows the device language (17 languages, else English), including the gate's question.
+- Inside: Edyta reads aloud (on/off), No riddles mode, Music, Open all scenes, Clear the album, Show the guide again, Language, About, Privacy and safety text, version, and a Pastelki website section with links to Support, Privacy policy, Terms, Feedback form and the Pastelki site.
+
+VOICE AND AUDIO
+Edyta's voice is recorded inside the app (Polish and English only; offline). In the other 15 languages there is only the speech bubble. Sound follows the silent switch and stops in the background. No microphone, no background audio. On simulators the app is silent by design.
+
+LINKS (grown-ups' area only, behind the gate)
+The only links are in the grown-ups' area: our support, privacy policy and terms pages and a feedback web form, all on pastelki.club, and the Pastelki site. Each link first shows a notice that it opens in the browser (Cancel / Open) and then opens Safari. No in-app web views. The child area has no links, prompts, purchases or social features.
+
+OFFLINE / PRIVACY
+The app works in airplane mode and makes no network requests itself. Settings, the album and progress stay on the device (local key-value storage). App Privacy: Data Not Collected.
+
+KIDS CATEGORY (GUIDELINE 1.3)
+- Third-party analytics: none (no analytics of any kind).
+- Third-party advertising: none.
+- Data shared with third parties: none; the app itself sends nothing (links open Safari only after the parental gate).
+- Other user/device data: none. Progress and settings stay on the device; no accounts, IDs or IDFA.
