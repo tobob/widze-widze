@@ -1,0 +1,881 @@
+{
+ "_note": "Zamówienie v3 (2026-12-20, scenariusze: docs/SCENARIOS.md). NIE wysłane. Kolejka: najpierw v2 (batch1, batch2), potem v3 batch po batchu, gdy kolejka do oceny < 15 (limit 40) i limit kuratora dziennie (10) na to pozwala; wysyłka tylko legalnie (admin panel Boba albo /api/engine/generate z tokenem silnika, w limicie). Kategoria 'emocje' dla części ciała to tymczasowo, jeśli Pastelki nie mają osobnej 'cialo'. Sluggi nadaje serwer, sprawdzić po wysłaniu (pole _index to przewidywanie).",
+ "_index": [
+  {
+   "slug": "oko",
+   "name": "Oko",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "nos",
+   "name": "Nos",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "ucho",
+   "name": "Ucho",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "usta",
+   "name": "Usta",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "dlon",
+   "name": "Dłoń",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "stopa",
+   "name": "Stopa",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "paleta-malarska",
+   "name": "Paleta malarska",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "pedzel",
+   "name": "Pędzel",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "pudelko-kredek",
+   "name": "Pudełko kredek",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "palma",
+   "name": "Palma",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "baobab",
+   "name": "Baobab",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "drzwi",
+   "name": "Drzwi",
+   "batch": 1,
+   "priority": 1
+  },
+  {
+   "slug": "brzuszek",
+   "name": "Brzuszek",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "kolano",
+   "name": "Kolano",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "kucyk",
+   "name": "Kucyk",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "drewniana-deska",
+   "name": "Drewniana deska",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "gabka",
+   "name": "Gąbka",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "klebek-waty",
+   "name": "Kłębek waty",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "papierowy-samolocik",
+   "name": "Papierowy samolocik",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "pusta-szklanka",
+   "name": "Pusta szklanka",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "spodnie",
+   "name": "Spodnie",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "sukienka",
+   "name": "Sukienka",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "kurtka",
+   "name": "Kurtka",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "owalne-lustro",
+   "name": "Owalne lustro",
+   "batch": 2,
+   "priority": 2
+  },
+  {
+   "slug": "doktor-mis",
+   "name": "Doktor Miś",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "pies-strazak",
+   "name": "Pies strażak",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "kot-policjant",
+   "name": "Kot policjant",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "krolik-piekarz",
+   "name": "Królik piekarz",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "slon-listonosz",
+   "name": "Słoń listonosz",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "lis-nauczyciel",
+   "name": "Lis nauczyciel",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "owieczka-rolnik",
+   "name": "Owieczka rolnik",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "niedzwiedz-budowniczy",
+   "name": "Niedźwiedź budowniczy",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "pingwin-pilot",
+   "name": "Pingwin pilot",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "zaba-malarz",
+   "name": "Żaba malarz",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "wydra-kapitan",
+   "name": "Wydra kapitan",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "mysz-weterynarz",
+   "name": "Mysz weterynarz",
+   "batch": 3,
+   "priority": 2
+  },
+  {
+   "slug": "ziemniak",
+   "name": "Ziemniak",
+   "batch": 4,
+   "priority": 2
+  },
+  {
+   "slug": "papryka",
+   "name": "Papryka",
+   "batch": 4,
+   "priority": 2
+  },
+  {
+   "slug": "malina",
+   "name": "Malina",
+   "batch": 4,
+   "priority": 2
+  },
+  {
+   "slug": "brzoskwinia",
+   "name": "Brzoskwinia",
+   "batch": 4,
+   "priority": 2
+  },
+  {
+   "slug": "makaron",
+   "name": "Makaron",
+   "batch": 4,
+   "priority": 2
+  },
+  {
+   "slug": "zupa-w-misce",
+   "name": "Zupa w misce",
+   "batch": 4,
+   "priority": 2
+  },
+  {
+   "slug": "jogurt",
+   "name": "Jogurt",
+   "batch": 4,
+   "priority": 2
+  },
+  {
+   "slug": "sok-w-kartoniku",
+   "name": "Sok w kartoniku",
+   "batch": 4,
+   "priority": 2
+  },
+  {
+   "slug": "buzia-z-serduszkami",
+   "name": "Buzia z serduszkami",
+   "batch": 4,
+   "priority": 2
+  },
+  {
+   "slug": "glodna-buzia",
+   "name": "Głodna buzia",
+   "batch": 4,
+   "priority": 2
+  },
+  {
+   "slug": "wstydliwa-buzia",
+   "name": "Wstydliwa buzia",
+   "batch": 4,
+   "priority": 3
+  },
+  {
+   "slug": "dumna-buzia",
+   "name": "Dumna buzia",
+   "batch": 4,
+   "priority": 3
+  },
+  {
+   "slug": "dlon-z-jednym-palcem",
+   "name": "Dłoń z jednym palcem",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "dlon-z-dwoma-palcami",
+   "name": "Dłoń z dwoma palcami",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "dlon-z-trzema-palcami",
+   "name": "Dłoń z trzema palcami",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "dlon-z-czterema-palcami",
+   "name": "Dłoń z czterema palcami",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "dlon-z-piecioma-palcami",
+   "name": "Dłoń z pięcioma palcami",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "wschod-slonca",
+   "name": "Wschód słońca",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "zachod-slonca",
+   "name": "Zachód słońca",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "brudny-prosiaczek",
+   "name": "Brudny prosiaczek",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "czysty-prosiaczek",
+   "name": "Czysty prosiaczek",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "mokry-piesek",
+   "name": "Mokry piesek",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "latarka",
+   "name": "Latarka",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "blotna-kaluza",
+   "name": "Błotna kałuża",
+   "batch": 5,
+   "priority": 3
+  },
+  {
+   "slug": "plot",
+   "name": "Płot",
+   "batch": 6,
+   "priority": 3
+  },
+  {
+   "slug": "skrzynka-pocztowa",
+   "name": "Skrzynka pocztowa",
+   "batch": 6,
+   "priority": 3
+  },
+  {
+   "slug": "ognisko",
+   "name": "Ognisko",
+   "batch": 6,
+   "priority": 3
+  },
+  {
+   "slug": "hamak",
+   "name": "Hamak",
+   "batch": 6,
+   "priority": 3
+  },
+  {
+   "slug": "helm-budowlany",
+   "name": "Hełm budowlany",
+   "batch": 6,
+   "priority": 3
+  },
+  {
+   "slug": "stos-cegiel",
+   "name": "Stos cegieł",
+   "batch": 6,
+   "priority": 3
+  },
+  {
+   "slug": "mlotek",
+   "name": "Młotek",
+   "batch": 6,
+   "priority": 3
+  },
+  {
+   "slug": "mis-rycerz",
+   "name": "Miś rycerz",
+   "batch": 6,
+   "priority": 3
+  },
+  {
+   "slug": "dobra-wrozka",
+   "name": "Dobra wróżka",
+   "batch": 6,
+   "priority": 3
+  },
+  {
+   "slug": "lemur",
+   "name": "Lemur",
+   "batch": 6,
+   "priority": 3
+  },
+  {
+   "slug": "lampa-uliczna",
+   "name": "Lampa uliczna",
+   "batch": 6,
+   "priority": 3
+  },
+  {
+   "slug": "puchaty-koc",
+   "name": "Puchaty koc",
+   "batch": 6,
+   "priority": 3
+  }
+ ],
+ "batch1": [
+  {
+   "name": "Oko",
+   "name_en": "eye",
+   "category": "emocje",
+   "brief": "duże przyjazne oko samo w sobie: biała gałka, kolorowa tęczówka, czarna źrenica z odblaskiem, rzęsy i brew, mrugnięcie jako część pk-lid. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Nos",
+   "name_en": "nose",
+   "category": "emocje",
+   "brief": "mały zaokrąglony nosek z dwiema dziurkami i piegami, skóra ciepły beż, do dotykania, część pk-nostril. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Ucho",
+   "name_en": "ear",
+   "category": "emocje",
+   "brief": "duże dziecięce uszko z zawiniętym brzegiem i małym kolczykiem-kropką, ciepły beż. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Usta",
+   "name_en": "mouth",
+   "category": "emocje",
+   "brief": "uśmiechnięte usta z odrobiną języczka, różowo-czerwone, bez zębów drapieżnika, część pk-tongue. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Dłoń",
+   "name_en": "hand",
+   "category": "emocje",
+   "brief": "dziecięca otwarta dłoń z pięcioma palcami, widok od wewnątrz, ciepły beż, wyraźne palce do liczenia, bez rękawa. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Stopa",
+   "name_en": "foot",
+   "category": "emocje",
+   "brief": "dziecięca bosa stopa z pięcioma paluszkami, ciepły beż, paluszki osobno, część pk-toes. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Paleta malarska",
+   "name_en": "paint palette",
+   "category": "dom",
+   "brief": "drewniana paleta z dziurką na kciuk i sześcioma kroplami farby: czerwoną, żółtą, niebieską, zieloną, pomarańczową, fioletową. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Pędzel",
+   "name_en": "paintbrush",
+   "category": "dom",
+   "brief": "gruby pędzel z drewnianą rączką i miękkim włosiem umoczonym w farbie, lekko pochylony. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Pudełko kredek",
+   "name_en": "box of crayons",
+   "category": "dom",
+   "brief": "otwarte pudełko z dziesięcioma kolorowymi kredkami świecowymi o różnych kolorach, wyraźne kolory. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Palma",
+   "name_en": "palm tree",
+   "category": "natura",
+   "brief": "palma z krzywym pniem i dużymi liśćmi, dwa kokosy, tropikalna, do plaży i zoo. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Baobab",
+   "name_en": "baobab tree",
+   "category": "natura",
+   "brief": "gruby baobab z szeroką koroną i kilkoma owocami, szeroki pień jako kryjówka, sawanna. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Drzwi",
+   "name_en": "door",
+   "category": "dom",
+   "brief": "prostokątne drewniane drzwi z klamką i okrągłym okienkiem, brąz, widok na wprost; wariant uchylone w pk-door. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  }
+ ],
+ "batch2": [
+  {
+   "name": "Brzuszek",
+   "name_en": "tummy",
+   "category": "emocje",
+   "brief": "okrągły dziecięcy brzuszek z pępkiem w kształcie kropki, w pasiastej koszulce podciągniętej do góry, ciepły beż. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Kolano",
+   "name_en": "knee",
+   "category": "emocje",
+   "brief": "zgięte dziecięce kolano z plasterkiem w gwiazdki, ciepły beż, wyraźny kształt, spokojne. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Kucyk",
+   "name_en": "hair and ponytail",
+   "category": "emocje",
+   "brief": "głowa z tyłu z kolorowym kucykiem i gumką, miękkie brązowe włosy, widok z boku. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Drewniana deska",
+   "name_en": "wooden plank",
+   "category": "dom",
+   "brief": "deska z widocznymi słojami i dwoma sękami, jasny brąz, prosta, kryjówka tylko w kodzie. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Gąbka",
+   "name_en": "sponge",
+   "category": "dom",
+   "brief": "żółta gąbka kuchenna z dziurkami i zieloną szorstką stroną, kilka baniek mydlanych. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Kłębek waty",
+   "name_en": "ball of cotton wool",
+   "category": "dom",
+   "brief": "puszysty biały kłębek waty, bardzo miękki, kontur falisty, drobne wypustki. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Papierowy samolocik",
+   "name_en": "paper plane",
+   "category": "zabawki",
+   "brief": "złożony z kartki papierowy samolocik w kolorze jasnoniebieskim z zagięciami i cieniem pod skrzydłem. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Pusta szklanka",
+   "name_en": "empty glass",
+   "category": "dom",
+   "brief": "przezroczysta pusta szklanka z lekkim błyskiem, brak wody, w parze z pełną szklanką z biblioteki. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Spodnie",
+   "name_en": "trousers",
+   "category": "ubrania",
+   "brief": "dziecięce spodnie z szelkami, niebieskie, dwie nogawki i kieszonka. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Sukienka",
+   "name_en": "dress",
+   "category": "ubrania",
+   "brief": "kolorowa sukienka w kropki z szeroką spódnicą i kokardką, żółta. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Kurtka",
+   "name_en": "jacket",
+   "category": "ubrania",
+   "brief": "ciepła kurtka z kapturem i zamkiem, pomarańczowa, dwie kieszenie. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Owalne lustro",
+   "name_en": "oval mirror",
+   "category": "dom",
+   "brief": "owalne lustro w drewnianej ramce z odbiciem uśmiechniętej buźki i błyskiem. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  }
+ ],
+ "batch3": [
+  {
+   "name": "Doktor Miś",
+   "name_en": "doctor bear",
+   "category": "maluchy",
+   "brief": "miś w białym kitlu ze słuchawkami lekarskimi na szyi i walizeczką z czerwonym krzyżykiem, przyjazny. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Pies strażak",
+   "name_en": "firefighter dog",
+   "category": "maluchy",
+   "brief": "pies w czerwonym hełmie strażackim z wężem strażackim, przyjazny, bez ognia. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Kot policjant",
+   "name_en": "police cat",
+   "category": "maluchy",
+   "brief": "kot w granatowej czapce policyjnej z gwizdkiem, uśmiechnięty, pomocny. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Królik piekarz",
+   "name_en": "baker rabbit",
+   "category": "maluchy",
+   "brief": "królik w białej czapce piekarza z tacą świeżych bułek, mąka na nosku. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Słoń listonosz",
+   "name_en": "postman elephant",
+   "category": "maluchy",
+   "brief": "słoń w czapce listonosza z torbą pełną listów i kopertą w trąbie. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Lis nauczyciel",
+   "name_en": "teacher fox",
+   "category": "maluchy",
+   "brief": "lis w okularach przy tablicy z kredą i książką pod ramieniem. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Owieczka rolnik",
+   "name_en": "farmer sheep",
+   "category": "maluchy",
+   "brief": "owieczka w kapeluszu słomkowym i ogrodniczkach z widłami i marchewką. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Niedźwiedź budowniczy",
+   "name_en": "builder bear",
+   "category": "maluchy",
+   "brief": "niedźwiedź w żółtym hełmie budowlanym z młotkiem i linijką. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Pingwin pilot",
+   "name_en": "pilot penguin",
+   "category": "maluchy",
+   "brief": "pingwin w czapce pilota i goglach przy małym samolociku. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Żaba malarz",
+   "name_en": "painter frog",
+   "category": "maluchy",
+   "brief": "żaba w beretce z paletą i pędzlem, plamka farby na nosie. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Wydra kapitan",
+   "name_en": "captain otter",
+   "category": "maluchy",
+   "brief": "wydra w granatowej czapce kapitańskiej przy sterze statku. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Mysz weterynarz",
+   "name_en": "vet mouse",
+   "category": "maluchy",
+   "brief": "mała mysz w kitlu z opaską na łapkę pluszowego misia i stetoskopem. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  }
+ ],
+ "batch4": [
+  {
+   "name": "Ziemniak",
+   "name_en": "potato",
+   "category": "jedzenie",
+   "brief": "brązowy ziemniak z oczkami-kropkami i ziemią na sobie, wesoły. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Papryka",
+   "name_en": "pepper",
+   "category": "jedzenie",
+   "brief": "duża czerwona papryka z zieloną szypułką, błyszcząca. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Malina",
+   "name_en": "raspberry",
+   "category": "jedzenie",
+   "brief": "różowo-czerwona malina z drobnych kuleczek i zielonym kielichem. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Brzoskwinia",
+   "name_en": "peach",
+   "category": "jedzenie",
+   "brief": "pomarańczowo-różowa brzoskwinia z listkiem i rowkiem, aksamitna. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Makaron",
+   "name_en": "pasta",
+   "category": "jedzenie",
+   "brief": "miska makaronu spaghetti z sosem pomidorowym i listkiem bazylii. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Zupa w misce",
+   "name_en": "bowl of soup",
+   "category": "jedzenie",
+   "brief": "parująca miska zupy z marchewką i groszkiem oraz łyżką, para w kształcie serduszka. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Jogurt",
+   "name_en": "yogurt",
+   "category": "jedzenie",
+   "brief": "białe opakowanie jogurtu z truskawką na etykiecie i łyżeczką, biały i różowy. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Sok w kartoniku",
+   "name_en": "juice box",
+   "category": "jedzenie",
+   "brief": "pomarańczowy kartonik soku ze słomką i pomarańczą na boku. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Buzia z serduszkami",
+   "name_en": "heart eyes face",
+   "category": "emocje",
+   "brief": "żółta buzia z oczami w kształcie serduszek i rumieńcami, zakochana w misiu. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Głodna buzia",
+   "name_en": "hungry face",
+   "category": "emocje",
+   "brief": "żółta buzia z łyżką i widelcem, otwarte usta, ślinka w kształcie kropli. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Wstydliwa buzia",
+   "name_en": "shy face",
+   "category": "emocje",
+   "brief": "żółta buzia z rumieńcami, oczy spuszczone, palec przy buzi. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Dumna buzia",
+   "name_en": "proud face",
+   "category": "emocje",
+   "brief": "żółta buzia z uniesioną brodą i medalem na szyi, szeroki uśmiech. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  }
+ ],
+ "batch5": [
+  {
+   "name": "Dłoń z jednym palcem",
+   "name_en": "hand with one finger",
+   "category": "emocje",
+   "brief": "ta sama dłoń co Dłoń, ale uniesiony tylko jeden palec wskazujący, reszta zwinięta. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Dłoń z dwoma palcami",
+   "name_en": "hand with two fingers",
+   "category": "emocje",
+   "brief": "ta sama dłoń, uniesione dwa palce w kształcie V, reszta zwinięta. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Dłoń z trzema palcami",
+   "name_en": "hand with three fingers",
+   "category": "emocje",
+   "brief": "ta sama dłoń, uniesione trzy palce, reszta zwinięta. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Dłoń z czterema palcami",
+   "name_en": "hand with four fingers",
+   "category": "emocje",
+   "brief": "ta sama dłoń, uniesione cztery palce, kciuk zgięty. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Dłoń z pięcioma palcami",
+   "name_en": "hand with five fingers",
+   "category": "emocje",
+   "brief": "ta sama dłoń, wszystkie pięć palców szeroko rozłożone, macha. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Wschód słońca",
+   "name_en": "sunrise",
+   "category": "natura",
+   "brief": "pomarańczowe słońce wyłaniające się zza zielonego wzgórza, różowe i żółte niebo, kogut w oddali. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Zachód słońca",
+   "name_en": "sunset",
+   "category": "natura",
+   "brief": "duże czerwonopomarańczowe słońce nisko nad morzem, fioletowe niebo, pierwsza gwiazdka. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Brudny prosiaczek",
+   "name_en": "muddy piglet",
+   "category": "maluchy",
+   "brief": "różowy prosiaczek cały w brązowym błocie, wesoły, błotne kropki. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Czysty prosiaczek",
+   "name_en": "clean piglet",
+   "category": "maluchy",
+   "brief": "ten sam prosiaczek umyty, jasnoróżowy, w pianie z kaczuszką, świeci. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Mokry piesek",
+   "name_en": "wet puppy",
+   "category": "maluchy",
+   "brief": "piesek po kąpieli z mokrą sierścią w strąkach i kroplami wody, otrząsa się. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Latarka",
+   "name_en": "flashlight",
+   "category": "dom",
+   "brief": "żółta latarka z miękkim stożkiem światła, włączona. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Błotna kałuża",
+   "name_en": "muddy puddle",
+   "category": "natura",
+   "brief": "brązowa kałuża błota z bąblami i śladami łapek. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  }
+ ],
+ "batch6": [
+  {
+   "name": "Płot",
+   "name_en": "fence",
+   "category": "dom",
+   "brief": "niski drewniany płot z białych sztachet z jedną uchyloną furtką, kryjówka. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Skrzynka pocztowa",
+   "name_en": "mailbox",
+   "category": "dom",
+   "brief": "czerwona skrzynka pocztowa na słupku z kopertą i uniesioną chorągiewką. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Ognisko",
+   "name_en": "campfire",
+   "category": "natura",
+   "brief": "mały bezpieczny ogień z pomarańczowych płomyków w kręgu kamieni i kijkiem z piankami, spokojny. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Hamak",
+   "name_en": "hammock",
+   "category": "dom",
+   "brief": "kolorowy hamak w paski rozpięty między dwoma drzewami, z poduszką. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Hełm budowlany",
+   "name_en": "hard hat",
+   "category": "ubrania",
+   "brief": "żółty hełm budowlany z paskiem i małym wizjerem, błyszczący. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Stos cegieł",
+   "name_en": "pile of bricks",
+   "category": "dom",
+   "brief": "czerwone cegły ułożone w niski stos, kryjówka, kontur gruby. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Młotek",
+   "name_en": "hammer",
+   "category": "dom",
+   "brief": "drewniany młotek z czerwoną główką, zabawkowy, bezpieczny. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Miś rycerz",
+   "name_en": "knight bear",
+   "category": "maluchy",
+   "brief": "miś w srebrnym hełmie z piórkiem i papierową tarczą, bajkowy i miły. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Dobra wróżka",
+   "name_en": "friendly fairy",
+   "category": "maluchy",
+   "brief": "mała wróżka ze skrzydełkami i gwiazdkową różdżką w różowej sukience, uśmiechnięta. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Lemur",
+   "name_en": "lemur",
+   "category": "zwierzeta",
+   "brief": "lemur z długim prążkowanym ogonem i dużymi oczami, siedzi, szary z białym. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Lampa uliczna",
+   "name_en": "street lamp",
+   "category": "dom",
+   "brief": "stara lampa uliczna z ciepłym światłem w szklanym kloszu, czarny słupek. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  },
+  {
+   "name": "Puchaty koc",
+   "name_en": "fluffy blanket",
+   "category": "dom",
+   "brief": "złożony miękki koc z frędzlami, bordowy, do kryjówek pod kocykiem. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka tam gdzie to zwierzę lub postać, części pk-* do animacji."
+  }
+ ]
+}
