@@ -85,29 +85,59 @@ function Layer({
   return <Group transform={transform}>{children}</Group>;
 }
 
-function Cloud({
-  x,
-  y,
-  s,
-  t,
+const CLOUDS = Skia.RuntimeEffect.Make(`
+uniform float t;
+uniform float2 res;
+uniform float3 shade;
+float h21(float2 p) { return fract(sin(dot(p, float2(127.1, 311.7))) * 43758.5453); }
+float vn(float2 p) {
+  float2 i = floor(p); float2 f = fract(p); f = f * f * (3.0 - 2.0 * f);
+  return mix(mix(h21(i), h21(i + float2(1, 0)), f.x), mix(h21(i + float2(0, 1)), h21(i + float2(1, 1)), f.x), f.y);
+}
+float fbm(float2 p) {
+  float v = 0.0; float a = 0.5;
+  for (int i = 0; i < 4; i++) { v += a * vn(p); p = p * 2.03 + float2(13.7, 4.1); a *= 0.5; }
+  return v;
+}
+// puffy cumulus: fbm density squashed into flat-bottomed banks, lit from the upper right
+float dens(float2 uv) {
+  float band = smoothstep(0.05, 0.3, uv.y) * (1.0 - smoothstep(0.45, 0.8, uv.y));
+  float n = fbm(float2(uv.x * 3.0 + t * 0.012, uv.y * 3.6));
+  return smoothstep(0.61, 0.66, n + band * 0.3 - 0.12);
+}
+half4 main(float2 p) {
+  float2 uv = float2(p.x / res.x, p.y / res.y);
+  float d = dens(uv);
+  float lit = dens(uv + float2(0.012, -0.03));          // density towards the sun
+  float edge = clamp((d - lit) * 5.0 + 0.5, 0.0, 1.0);  // 1 = lit rim, 0 = shaded side
+  float3 col = mix(shade, float3(1.0), edge * 0.8 + 0.2 * (1.0 - uv.y));
+  float a = d * 0.92;
+  return half4(half3(col * a), half(a));
+}`);
+
+/** Cloud banks from an fbm shader (soft, puffy, lit from the sun, drifting at ~1 % of the width per second). */
+function CloudBank({
   w,
+  h,
+  t,
 }: {
-  x: number;
-  y: number;
-  s: number;
-  t: ReturnType<typeof useSharedValue<number>>;
   w: number;
+  h: number;
+  t: SharedValue<number>;
 }) {
-  const transform = useDerivedValue(() => [
-    { translateX: ((x + t.value * (w + 260 * s)) % (w + 260 * s)) - 130 * s },
-    { translateY: y },
-  ]);
+  const clock = useClock();
+  const ch = h * 0.5;
+  const uniforms = useDerivedValue(() => ({
+    t: clock.get() / 1000,
+    res: vec(w, ch),
+    shade: [0.85, 0.89, 0.98],
+  }));
+  if (!CLOUDS) return null;
   return (
-    <Group transform={transform} opacity={0.72}>
-      <Circle cx={0} cy={0} r={26 * s} color="#FFFFFF" />
-      <Circle cx={30 * s} cy={-10 * s} r={32 * s} color="#FFFFFF" />
-      <Circle cx={64 * s} cy={0} r={24 * s} color="#FFFFFF" />
-      <Circle cx={30 * s} cy={8 * s} r={26 * s} color="#FFFFFF" />
+    <Group>
+      <Rect x={-TILT_MARGIN} y={0} width={w + 2 * TILT_MARGIN} height={ch}>
+        <Shader source={CLOUDS} uniforms={uniforms} />
+      </Rect>
     </Group>
   );
 }
@@ -422,9 +452,7 @@ function OutdoorBackdrop({
           )}
           {palette.water || isDark(palette.skyTop) ? null : (
             <Layer tilt={tilt} depth={DEPTH.farClouds}>
-              <Cloud x={w * 0.1} y={h * 0.16} s={1.1} t={drift} w={w} />
-              <Cloud x={w * 0.55} y={h * 0.27} s={0.8} t={drift} w={w} />
-              <Cloud x={w * 0.85} y={h * 0.08} s={0.65} t={drift} w={w} />
+              <CloudBank w={w} h={h} t={drift} />
             </Layer>
           )}
           <Layer tilt={tilt} depth={DEPTH.farHill}>
