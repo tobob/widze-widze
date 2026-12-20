@@ -403,7 +403,7 @@ export const SCENES: Scene[] = [
     id: 'underwater',
     aspect: 0.8,
     ready: true,
-    palette: { skyTop: '#7CC6E8', skyBottom: '#B9E6F5', hillFar: '#5BA8D4', hillNear: '#D9D8B0', ground: '#E3D29E', bare: true },
+    palette: { skyTop: '#7CC6E8', skyBottom: '#B9E6F5', hillFar: '#5BA8D4', hillNear: '#D9D8B0', ground: '#E3D29E', bare: true, water: true },
     items: [
       { item: 'rybka-blazenek', x: 0.49, y: 0.17, size: 0.21 },
       { item: 'zolw-morski', x: 0.82, y: 0.45, size: 0.32 },

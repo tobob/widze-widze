@@ -72,7 +72,7 @@ export type Scene = {
   aspect: number;
   /** false = data skeleton only (not shown as playable). */
   ready: boolean;
-  palette: { skyTop: string; skyBottom: string; hillFar: string; hillNear: string; ground: string; sun?: boolean; room?: boolean; /** no grass tufts and flowers (snow) */ bare?: boolean };
+  palette: { skyTop: string; skyBottom: string; hillFar: string; hillNear: string; ground: string; sun?: boolean; room?: boolean; /** no grass tufts and flowers (snow) */ bare?: boolean; /** underwater light: slow caustic ripples over the whole scene */ water?: boolean };
   items: Placement[];
 };
 

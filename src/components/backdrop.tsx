@@ -3,7 +3,7 @@
  * clouds, and a meadow with grass tufts and tiny flowers. The only motion is the clouds (a drift of ~2 minutes across),
  * far below the 2 Hz limit. Fills its parent.
  */
-import { Canvas, Circle, Group, LinearGradient, Oval, Path, RadialGradient, Rect, Skia, vec } from '@shopify/react-native-skia';
+import { Canvas, Circle, Fill, Group, LinearGradient, Oval, Path, RadialGradient, Rect, Shader, Skia, useClock, vec } from '@shopify/react-native-skia';
 import { useEffect, useMemo, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { Easing, ReduceMotion, useDerivedValue, useSharedValue, withRepeat, withTiming, type SharedValue } from 'react-native-reanimated';
@@ -58,6 +58,34 @@ function Cloud({ x, y, s, t, w }: { x: number; y: number; s: number; t: ReturnTy
       <Circle cx={64 * s} cy={0} r={24 * s} color="#FFFFFF" />
       <Circle cx={30 * s} cy={8 * s} r={26 * s} color="#FFFFFF" />
     </Group>
+  );
+}
+
+const CAUSTICS = Skia.RuntimeEffect.Make(`
+uniform float t;
+uniform float2 res;
+half4 main(float2 p) {
+  float2 q = p / res.y * 5.0;
+  float v = 0.0;
+  for (int i = 0; i < 3; i++) {
+    float f = float(i) + 1.0;
+    q += float2(sin(q.y * 0.9 * f + t * 0.35 * f), cos(q.x * 0.9 * f - t * 0.3 * f)) * 0.55 / f;
+    v += abs(sin(q.x * 1.3) + sin(q.y * 1.1)) / f;
+  }
+  float c = pow(clamp(1.0 - v * 0.55, 0.0, 1.0), 3.0);
+  float fade = 1.0 - p.y / res.y * 0.6;
+  return half4(1.0, 1.0, 1.0, 1.0) * half(c * 0.32 * fade);
+}`);
+
+/** Underwater light: soft caustic ripples that drift very slowly (time runs at ~0.05 Hz of the pattern). */
+function Caustics({ w, h }: { w: number; h: number }) {
+  const clock = useClock();
+  const uniforms = useDerivedValue(() => ({ t: clock.get() / 1000, res: vec(w, h) }));
+  if (!CAUSTICS) return null;
+  return (
+    <Fill>
+      <Shader source={CAUSTICS} uniforms={uniforms} />
+    </Fill>
   );
 }
 
@@ -195,7 +223,8 @@ function OutdoorBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: S
               <RadialGradient c={vec(w * 0.82, h * 0.1)} r={w * 0.55} colors={['rgba(255,244,204,0.75)', 'rgba(255,244,204,0)']} />
             </Circle>
           </Layer>
-          {isGrey(palette.skyTop) ? null : (
+          {palette.water ? <Caustics w={w} h={h} /> : null}
+          {isGrey(palette.skyTop) || palette.water ? null : (
             <Layer tilt={tilt} depth={DEPTH.sky}>
               <SunRays w={w} h={h} t={drift} />
             </Layer>
