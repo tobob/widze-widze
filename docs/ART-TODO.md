@@ -76,3 +76,28 @@ Kolejność, gdy Bob zwolni zamówienie: najpierw Edyta + rączka (ikona, splash
 
 24 sceny po 10–14 rzeczy: `SCENES-PLAN.md`. Z 229 różnych obrazków użytych w planie brakuje tylko pozycji z tabeli wyżej.
 Zanim scena dostanie `ready: true`, `npm run check-game` musi być zielony.
+
+## Aktualizacja 2026-12-20: feedback Boba (całe zwierzęta, krzaki do chowania)
+
+Stan sprawdzony na żywo w `/api/library` (813 pozycji). **Zamówienie NIE wysłane**: `POST /api/engine/generate` zwraca limit
+(kurator dziś 10/10, pozostało 0), a `POST /api/admin/generate` wymaga sesji admina Boba (ciasteczko). Gotowa lista:
+**`art-order-v2.json`** (batch1 = 12 pozycji, batch2 = 18). Wysłać w panelu „Generuj” (wkleić `batch1`) albo od jutra
+`POST /api/engine/generate` z tokenem silnika; potem batch2, gdy kolejka do oceny spadnie poniżej 40.
+
+| zwierzę z `items.ts` | w bibliotece dziś | pełne ciało? | co użyć |
+|---|---|---|---|
+| cow | `cow` (buzki) | tylko głowa | **podmienić na `krowa`** (zwierzeta, cała, jest) |
+| lamb | `lamb` (maluchy) | głowa + kępa wełny | zamówione: Owieczka cała (slug `owieczka-cala`) |
+| pig | `pig` (zwierzeta) | tylko buźka | **`prosiaczek`** (cały, jest) albo zamówiona Świnka cała (`swinka-cala`) |
+| dog, horse, duck, hen, frog, hedgehog, teddy, bee, butterfly, ladybug, snail, cat | jest | tak (cat: siedzi, całe) | bez zmian |
+| kogut, osiolek | jest | tak | bez zmian |
+| koza dorosła | tylko `kozlatko`, `buzka-kozki` | koźlę całe | zamówiona: Koza (`koza`) |
+| sheep | `sheep` | głowa + wełna | Edyta (zamówiona), tymczasem `owieczka-po-strzyzeniu` |
+
+Kryjówki: są `kepka-trawy` (cienka), `krzak-z-czerwonymi-owocami` (goły), `kamien`. Zamówione: `krzak-do-chowania`, `zywoplot`,
+`wysoka-trawa`, `pien-drzewa` (półprzezroczystość robi kod: wnętrza jasne, kontur zostaje). Stan: **zamówione w pliku, czeka na
+wysłanie**; po swipe'ie Boba: `studio sync-art widze-widze`.
+
+Sluggi do podmiany w `items.ts` po publikacji: `cow`→`krowa` (od razu), `pig`→`prosiaczek` (od razu), `lamb`→`owieczka-cala`,
+`sheep`→Edyta (`edyta-*`), nowe: `koza`, `swinka-cala`, `krzak-do-chowania`, `zywoplot`, `wysoka-trawa`, `pien-drzewa`.
+Sluggi nadaje serwer z polskiej nazwy, sprawdzić po wysłaniu.

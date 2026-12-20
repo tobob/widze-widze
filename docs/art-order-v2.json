@@ -1,0 +1,187 @@
+{
+ "_note": "Zamówienie v2 (2026-12-20, po feedbacku Boba: całe zwierzęta, krzaki do chowania). NIE wysłane: dzienny limit kuratora 10/10, a /api/admin/generate wymaga sesji admina Boba. batch1 najpierw (12), potem batch2 (18). Limit kolejki do oceny: 40.",
+ "batch1": [
+  {
+   "name": "Krzak do chowania",
+   "name_en": "hiding bush",
+   "category": "natura",
+   "brief": "gęsty, puszysty zielony krzak z kilkoma jaśniejszymi listkami i paroma małymi kwiatkami; kształt kopuły szeroki u dołu (zasłania zwierzątko za nim), kontur jak reszta biblioteki, wnętrze lekko jaśniejsze, żeby dało się użyć półprzezroczyście. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  },
+  {
+   "name": "Żywopłot",
+   "name_en": "hedge",
+   "category": "natura",
+   "brief": "niski długi żywopłot jak zielony wałek z listkami i drobnymi białymi kwiatkami, poziomy, równa górna krawędź lekko falista. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  },
+  {
+   "name": "Wysoka trawa",
+   "name_en": "tall grass patch",
+   "category": "natura",
+   "brief": "gęsta kępa wysokiej trawy: wiele szerokich źdźbeł w dwóch odcieniach zieleni i kilka kłosków, szeroka u dołu, nie zwykła cienka kępka. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  },
+  {
+   "name": "Pień drzewa",
+   "name_en": "tree stump",
+   "category": "natura",
+   "brief": "gruby pień ściętego drzewa z słojami na górze i małym zielonym mchem z boku, brąz, kryjówka za nim. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  },
+  {
+   "name": "Owieczka cała",
+   "name_en": "whole lamb",
+   "category": "maluchy",
+   "brief": "CAŁA owieczka stojąca na czterech nóżkach (nie sama głowa): kremowa kędzierzawa wełna, jasna buźka, uszka, cztery krótkie nóżki z kopytkami, widok z boku lub z trzech czwartych, pk-head, pk-ear, pk-leg. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  },
+  {
+   "name": "Świnka cała",
+   "name_en": "whole pig",
+   "category": "zwierzeta",
+   "brief": "CAŁA różowa świnka stojąca na czterech nóżkach (nie sama buźka): zakręcony ogonek, zwisające uszka, rylec, widok z trzech czwartych, jak krowa z biblioteki. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  },
+  {
+   "name": "Koza",
+   "name_en": "goat",
+   "category": "zwierzeta",
+   "brief": "dorosła koza cała, stojąca: biała z kremowymi łatkami, małe rożki, bródka, kopytka, widok z boku, jak krowa z biblioteki. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  },
+  {
+   "name": "Edyta z lupą",
+   "name_en": "Edyta the sheep with a magnifying glass",
+   "category": "zwierzeta",
+   "brief": "CAŁA owieczka Edyta (biała kędzierzawa, kremowa buźka) stoi i patrzy przez dużą lupę, uśmiech, pk-* części na lupę, głowę i uszy. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  },
+  {
+   "name": "Edyta macha",
+   "name_en": "Edyta the sheep waving",
+   "category": "zwierzeta",
+   "brief": "ta sama CAŁA owieczka Edyta stoi na tylnych nóżkach i macha kopytkiem na pożegnanie, uśmiech. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  },
+  {
+   "name": "Edyta ziewa",
+   "name_en": "Edyta the sheep yawning",
+   "category": "zwierzeta",
+   "brief": "ta sama CAŁA owieczka Edyta ziewa, oczy przymknięte, mała chmurka snu. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  },
+  {
+   "name": "Edyta śpi",
+   "name_en": "Edyta the sheep asleep",
+   "category": "zwierzeta",
+   "brief": "ta sama owieczka Edyta śpi zwinięta w kłębek, oczy zamknięte, spokojna. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  },
+  {
+   "name": "Rączka wskazująca",
+   "name_en": "pointing hand",
+   "category": "dom",
+   "brief": "dziecięca rączka z wyciągniętym palcem wskazującym, ciepły beż, bez rękawa. Styl biblioteki: grubszy ciemny kontur, pastelowe kolory, płaskie wypełnienia z lekkim połyskiem, 100x100, przyjazna buźka, części pk-* do animacji."
+  }
+ ],
+ "batch2": [
+  {
+   "name": "Kwadratowe okno",
+   "name_en": "square window",
+   "category": "dom",
+   "brief": "kwadratowe okno z firanką i parapetem, widać błękitne niebo, drewniana brązowa ramka"
+  },
+  {
+   "name": "Kawałek pizzy",
+   "name_en": "slice of pizza",
+   "category": "jedzenie",
+   "brief": "trójkątny kawałek pizzy z serem i jedną oliwką, żółty, wyraźny trójkąt"
+  },
+  {
+   "name": "Kawałek arbuza",
+   "name_en": "slice of watermelon",
+   "category": "jedzenie",
+   "brief": "trójkątny klin arbuza: czerwony miąższ, zielona skórka, czarne pestki"
+  },
+  {
+   "name": "Garnek",
+   "name_en": "cooking pot",
+   "category": "dom",
+   "brief": "garnek z pokrywką i dwoma uszkami, niebieski, para w kształcie serduszka"
+  },
+  {
+   "name": "Czajnik",
+   "name_en": "kettle",
+   "category": "dom",
+   "brief": "czajnik z dzióbkiem i gwizdkiem, czerwony, lekka para"
+  },
+  {
+   "name": "Wanna z pianą",
+   "name_en": "bathtub with bubbles",
+   "category": "dom",
+   "brief": "biała wanna na łapkach z pianą i bańkami mydlanymi, bez dziecka"
+  },
+  {
+   "name": "Kołderka w kratkę",
+   "name_en": "patchwork blanket",
+   "category": "dom",
+   "brief": "złożona kołderka w kolorowe kwadraty, do chowania rzeczy pod spodem (scena: ukryte)"
+  },
+  {
+   "name": "Drabina",
+   "name_en": "ladder",
+   "category": "dom",
+   "brief": "drewniana drabina z kilkoma szczeblami, brązowa"
+  },
+  {
+   "name": "Taczka",
+   "name_en": "wheelbarrow",
+   "category": "dom",
+   "brief": "mała czerwona taczka z jedną kolorową kupką siana albo jabłek"
+  },
+  {
+   "name": "Konewka",
+   "name_en": "watering can",
+   "category": "dom",
+   "brief": "zielona konewka z kropelkami wody"
+  },
+  {
+   "name": "Strach na wróble",
+   "name_en": "friendly scarecrow",
+   "category": "dom",
+   "brief": "przyjazny strach na wróble w kapeluszu z łatką, uśmiechnięty, wcale nie straszny, wróbelek na ramieniu"
+  },
+  {
+   "name": "Orzeł",
+   "name_en": "eagle",
+   "category": "zwierzeta",
+   "brief": "przyjazny orzeł z rozpostartymi skrzydłami, brązowy z białą głową"
+  },
+  {
+   "name": "Parasol plażowy",
+   "name_en": "beach umbrella",
+   "category": "dom",
+   "brief": "duży parasol plażowy w czerwono-białe paski wbity w piasek"
+  },
+  {
+   "name": "Boja",
+   "name_en": "buoy",
+   "category": "domki",
+   "brief": "czerwono-biała boja na falach, pływa"
+  },
+  {
+   "name": "Kałuża",
+   "name_en": "puddle",
+   "category": "natura",
+   "brief": "błękitna kałuża z kółkami na wodzie i odbiciem chmurki, kropla spada"
+  },
+  {
+   "name": "Sygnalizacja świetlna",
+   "name_en": "traffic light",
+   "category": "pojazdy",
+   "brief": "pionowa sygnalizacja z trzema kolorowymi światłami: czerwone, żółte, zielone, na szarym słupku"
+  },
+  {
+   "name": "Fontanna",
+   "name_en": "fountain",
+   "category": "domki",
+   "brief": "niska parkowa fontanna z tryskającą wodą i kropelkami, jasnoniebieska"
+  },
+  {
+   "name": "Trzcina",
+   "name_en": "reeds",
+   "category": "natura",
+   "brief": "kępa trzcin z brązowymi kolbami, nad wodą"
+  }
+ ]
+}
