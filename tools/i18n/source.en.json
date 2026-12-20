@@ -79,5 +79,12 @@
  "ui.unlockAll": "Open all scenes",
  "ui.unlockAllDetail": "For grown-ups: also opens scenes that are still being built, so you can look around.",
  "group.party": "party things",
- "group.home": "things at home"
+ "group.home": "things at home",
+ "group.wild": "forest animals",
+ "group.nut": "nuts",
+ "group.warm": "warm clothes",
+ "scene.forest": "Forest",
+ "scene.spring": "Spring",
+ "scene.autumn": "Autumn",
+ "scene.winter": "Winter"
 }

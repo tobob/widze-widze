@@ -4,6 +4,29 @@ export type LibraryEntry = { svg: string; version: number; names: Record<string,
 export const LIBRARY: Record<string, LibraryEntry> = (
 // DATA
 {
+ "acorn": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M26 44 C24 66 36 86 50 92 C64 86 76 66 74 44 Z\" fill=\"#B39077\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse id=\"pk-shine-1\" cx=\"38\" cy=\"60\" rx=\"4\" ry=\"9\" fill=\"#CDB5A5\" /><path d=\"M16 46 C16 28 32 18 50 18 C68 18 84 28 84 46 C84 50 80 52 76 52 L24 52 C20 52 16 50 16 46 Z\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M28 32 L36 40 M42 26 L48 34 M56 26 L62 34 M70 32 L74 38 M24 42 L28 46 M50 38 L54 44\" stroke=\"#745038\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M50 18 C50 12 52 8 56 6\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></svg>",
+  "version": 3,
+  "names": {
+   "pl": "żołądź",
+   "en": "acorn",
+   "de": "Eichel",
+   "fr": "gland",
+   "es": "bellota",
+   "it": "ghianda",
+   "pt": "bolota",
+   "nl": "eikel",
+   "uk": "жолудь",
+   "cs": "žalud",
+   "sk": "žalaď",
+   "sv": "ekollon",
+   "ro": "ghindă",
+   "hu": "makk",
+   "tr": "meşe palamudu",
+   "ja": "どんぐり",
+   "zh": "橡果"
+  }
+ },
  "apple": {
   "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 30 C40 22 16 22 14 46 C12 68 28 92 42 90 C46 90 48 88 50 88 C52 88 54 90 58 90 C72 92 88 68 86 46 C84 22 60 22 50 30 Z\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse id=\"pk-shine-1\" cx=\"30\" cy=\"46\" rx=\"6\" ry=\"10\" fill=\"#EE8F8A\" transform=\"rotate(20 30 46)\" /><path d=\"M50 30 C50 22 52 16 56 10\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M54 20 C60 10 72 10 78 14 C72 22 62 24 54 20 Z\" fill=\"#5BB36A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></svg>",
   "version": 3,
@@ -71,6 +94,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "tr": "balon",
    "ja": "ふうせん",
    "zh": "气球"
+  }
+ },
+ "balwanek-z-miotla": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"bm-c1\"><circle cx=\"38\" cy=\"69\" r=\"22\" /></clipPath><clipPath id=\"bm-c2\"><circle cx=\"38\" cy=\"43\" r=\"16\" /></clipPath><clipPath id=\"bm-c3\"><circle cx=\"38\" cy=\"22\" r=\"13\" /></clipPath></defs><g id=\"bm-broom\"><path d=\"M77 28 L77 72\" fill=\"none\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-width=\"11\" /><path d=\"M77 28 L77 72\" fill=\"none\" stroke=\"#9A6B4A\" stroke-linecap=\"round\" stroke-width=\"4\" /><path d=\"M70 66 Q77 62 84 66 L87 87 Q77 92 67 87 Z\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" /><path d=\"M73 74 L72.5 83 M77 74 L77 84 M81 74 L81.5 83\" fill=\"none\" stroke=\"#D8B13D\" stroke-linecap=\"round\" stroke-width=\"2.5\" /></g><circle cx=\"38\" cy=\"69\" r=\"22\" fill=\"#CFE0F3\" stroke=\"#4B4453\" stroke-width=\"4\" /><circle id=\"pk-shade-1\" cx=\"33\" cy=\"64\" r=\"22\" fill=\"#FAF7F0\" clip-path=\"url(#bm-c1)\" /><circle cx=\"38\" cy=\"69\" r=\"22\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" /><circle cx=\"38\" cy=\"43\" r=\"16\" fill=\"#CFE0F3\" stroke=\"#4B4453\" stroke-width=\"4\" /><circle id=\"pk-shade-2\" cx=\"33.5\" cy=\"38.5\" r=\"16\" fill=\"#FAF7F0\" clip-path=\"url(#bm-c2)\" /><circle cx=\"38\" cy=\"43\" r=\"16\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" /><circle cx=\"38\" cy=\"22\" r=\"13\" fill=\"#CFE0F3\" stroke=\"#4B4453\" stroke-width=\"4\" /><circle id=\"pk-shade-3\" cx=\"34.5\" cy=\"19\" r=\"13\" fill=\"#FAF7F0\" clip-path=\"url(#bm-c3)\" /><circle cx=\"38\" cy=\"22\" r=\"13\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" /><circle cx=\"38\" cy=\"45\" r=\"2.4\" fill=\"#4B4453\" /><circle cx=\"38\" cy=\"54\" r=\"2.4\" fill=\"#4B4453\" /><g id=\"pk-eye-l\"><circle cx=\"32.5\" cy=\"20\" r=\"3.6\" fill=\"#4B4453\" /><circle cx=\"33.8\" cy=\"18.7\" r=\"1.2\" fill=\"#FFFFFF\" /></g><g id=\"pk-eye-r\"><circle cx=\"43.5\" cy=\"20\" r=\"3.6\" fill=\"#4B4453\" /><circle cx=\"44.8\" cy=\"18.7\" r=\"1.2\" fill=\"#FFFFFF\" /></g><path d=\"M34.5 25 Q38 23.5 41.5 25 Q41 29 38 31.5 Q35 29 34.5 25 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "bałwanek z miotłą",
+   "en": "snowman with a broom",
+   "de": "Schneemann mit Besen",
+   "fr": "bonhomme de neige avec un balai",
+   "es": "muñeco de nieve con escoba",
+   "it": "pupazzo di neve con la scopa",
+   "pt": "boneco de neve com vassoura",
+   "nl": "sneeuwpop met bezem",
+   "uk": "сніговик з мітлою",
+   "cs": "sněhulák s koštětem",
+   "sk": "snehuliak s metlou",
+   "sv": "snögubbe med kvast",
+   "ro": "om de zăpadă cu mătura",
+   "hu": "hóember seprűvel",
+   "tr": "süpürgeli kardan adam",
+   "ja": "ほうきをもったゆきだるま",
+   "zh": "拿扫帚的雪人"
   }
  },
  "banana": {
@@ -165,6 +211,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "zh": "积木"
   }
  },
+ "bocian": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke-linecap=\"round\" stroke-linejoin=\"round\"><g id=\"pk-leg-r\"><path d=\"M70 56 L73 70 L62 72\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"11\" /><path d=\"M70 56 L73 70 L62 72\" fill=\"none\" stroke=\"#E5534B\" stroke-width=\"4\" /></g><g id=\"pk-leg-l\"><path d=\"M54 56 L54 90 L40 90\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"11\" /><path d=\"M54 56 L54 90 L40 90\" fill=\"none\" stroke=\"#E5534B\" stroke-width=\"4\" /></g><g id=\"pk-tail\"><path d=\"M72 38 L91 42 L80 52 Z\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"4\" /></g><path d=\"M38 44 Q28 34 32 22\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"15\" /><ellipse cx=\"58\" cy=\"46\" rx=\"27\" ry=\"14\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" /><path d=\"M38 44 Q28 34 32 22\" fill=\"none\" stroke=\"#FAF7F0\" stroke-width=\"8\" /><g id=\"pk-head\"><g id=\"pk-mouth\"><g id=\"pk-beak-bottom\"><path d=\"M5 21 L31 26 L30.5 19 L5 21 Z\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"3\" /></g><g id=\"pk-beak-top\"><path d=\"M30.39 17.50 L30 12 L7.77 20 L17.68 21.91 L29.14 21.01 L29 19.11 L29.08 18.53 L29.28 18.13 L29.58 17.82 L29.96 17.60 Z\" fill=\"#E5534B\" /><path d=\"M30.5 19 L30 12 L5 21\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></g></g><circle cx=\"34\" cy=\"17\" r=\"8.5\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" /><g id=\"pk-eye-r\"><circle cx=\"36\" cy=\"18\" r=\"3.4\" fill=\"#4B4453\" /><circle cx=\"37.2\" cy=\"16.8\" r=\"1.1\" fill=\"#FFFFFF\" /></g></g><g id=\"pk-arm-r\"><path d=\"M46 42 Q62 36 82 44 Q70 58 50 52 Q42 48 46 42 Z\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"4\" /></g><path id=\"pk-shine-1\" d=\"M54 43 Q61 40 68 42\" fill=\"none\" stroke=\"#7A7A86\" stroke-width=\"3\" /></g></svg>",
+  "version": 2,
+  "names": {
+   "pl": "bocian",
+   "en": "stork",
+   "de": "Storch",
+   "fr": "cigogne",
+   "es": "cigüeña",
+   "it": "cicogna",
+   "pt": "cegonha",
+   "nl": "ooievaar",
+   "uk": "лелека",
+   "cs": "čáp",
+   "sk": "bocian",
+   "sv": "stork",
+   "ro": "barză",
+   "hu": "gólya",
+   "tr": "leylek",
+   "ja": "コウノトリ",
+   "zh": "白鹳"
+  }
+ },
  "book": {
   "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"14\" width=\"66\" height=\"76\" rx=\"6\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><rect x=\"14\" y=\"10\" width=\"64\" height=\"76\" rx=\"6\" fill=\"#5BB36A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M26 12 V84\" stroke=\"#498F55\" stroke-width=\"4\" stroke-linecap=\"round\" /><rect x=\"36\" y=\"28\" width=\"30\" height=\"16\" rx=\"4\" fill=\"#ADD9B5\" /><path d=\"M40 36 H62\" stroke=\"#52A15F\" stroke-width=\"3\" stroke-linecap=\"round\" /></svg>",
   "version": 1,
@@ -186,6 +255,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "tr": "kitap",
    "ja": "ほん",
    "zh": "书"
+  }
+ },
+ "boot": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M24 10 H60 V58 C74 60 88 66 90 78 V86 H24 Z\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><rect x=\"20\" y=\"8\" width=\"44\" height=\"12\" rx=\"5\" fill=\"#D1AB3B\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M24 80 H90 V88 C90 90 88 92 86 92 H28 C26 92 24 90 24 88 Z\" fill=\"#B99734\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M32 28 V64\" stroke=\"#FBE4A2\" stroke-width=\"5\" stroke-linecap=\"round\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "kalosz",
+   "en": "rain boot",
+   "de": "Gummistiefel",
+   "fr": "botte de pluie",
+   "es": "bota de agua",
+   "it": "stivale di gomma",
+   "pt": "bota de chuva",
+   "nl": "regenlaars",
+   "uk": "гумовий чобіт",
+   "cs": "holínka",
+   "sk": "gumáky",
+   "sv": "gummistövel",
+   "ro": "cizmă de cauciuc",
+   "hu": "gumicsizma",
+   "tr": "yağmur botu",
+   "ja": "ながぐつ",
+   "zh": "雨靴"
   }
  },
  "butterfly": {
@@ -257,6 +349,52 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "zh": "小猫"
   }
  },
+ "chick": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g id=\"pk-leg-l\"><path d=\"M40 84 V91 M34 91 H46\" stroke=\"#F28C38\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></g><g id=\"pk-leg-r\"><path d=\"M60 84 V91 M54 91 H66\" stroke=\"#F28C38\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></g><g id=\"pk-arm-l\"><ellipse cx=\"18\" cy=\"58\" rx=\"8\" ry=\"12\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(25 18 58)\" /></g><g id=\"pk-arm-r\"><ellipse cx=\"82\" cy=\"58\" rx=\"8\" ry=\"12\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(-25 82 58)\" /></g><circle cx=\"50\" cy=\"52\" r=\"34\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shade-1\" d=\"M24 66 C30 80 42 84 50 84 C58 84 70 80 76 66\" fill=\"none\" stroke=\"#DDB53E\" stroke-width=\"5\" stroke-linecap=\"round\" /><path id=\"pk-shine-1\" d=\"M28 36 C30 30 35 25 41 23\" fill=\"none\" stroke=\"#FAE199\" stroke-width=\"4\" stroke-linecap=\"round\" /><g id=\"pk-head\"><path d=\"M48 18 C46 11 50 8 52 9 M52 18 C54 12 58 12 59 14\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><ellipse cx=\"32\" cy=\"56\" rx=\"4.5\" ry=\"3.15\" fill=\"#F4A3B4\" opacity=\"0.7\" /><ellipse cx=\"68\" cy=\"56\" rx=\"4.5\" ry=\"3.15\" fill=\"#F4A3B4\" opacity=\"0.7\" /><g id=\"pk-eye-l\"><circle cx=\"39\" cy=\"46\" r=\"4.8\" fill=\"#4B4453\" /></g><g id=\"pk-eye-r\"><circle cx=\"61\" cy=\"46\" r=\"4.8\" fill=\"#4B4453\" /></g><g id=\"pk-eye-l-2\"><circle cx=\"40.68\" cy=\"44.32\" r=\"1.536\" fill=\"#FFFFFF\" /></g><g id=\"pk-eye-r-2\"><circle cx=\"62.68\" cy=\"44.32\" r=\"1.536\" fill=\"#FFFFFF\" /></g><g id=\"pk-mouth\"><g id=\"pk-beak-bottom\"><path d=\"M53.332 58.002 L50 63 L46.668 58.002 L53.332 58.002 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-beak-top\"><path d=\"M54.18 56.73 L56 54 L44 54 L45.84 56.75 L46.23 56.57 L46.82 56.51 L47.24 56.62 L47.73 56.94 L49.74 59.90 L50.26 59.90 L52.08 57.17 L52.50 56.76 L52.90 56.57 L53.33 56.50 L53.77 56.57 Z\" fill=\"#F28C38\" /><path d=\"M46.668 58.002 L44 54 L56 54 L53.332 58.002\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></g></g></g></svg>",
+  "version": 5,
+  "names": {
+   "pl": "kurczątko",
+   "en": "chick",
+   "de": "Küken",
+   "fr": "poussin",
+   "es": "pollito",
+   "it": "pulcino",
+   "pt": "pintinho",
+   "nl": "kuiken",
+   "uk": "курчатко",
+   "cs": "kuřátko",
+   "sk": "kuriatko",
+   "sv": "kyckling",
+   "ro": "pui",
+   "hu": "csibe",
+   "tr": "civciv",
+   "ja": "ひよこ",
+   "zh": "小鸡"
+  }
+ },
+ "choinka": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"43\" y=\"76\" width=\"14\" height=\"16\" rx=\"3\" fill=\"#9A6B4A\" stroke-width=\"4\" /><path d=\"M50 40 L12 82 L88 82 Z\" fill=\"#5BB36A\" stroke-width=\"4\" /><path d=\"M50 26 L21 62 L79 62 Z\" fill=\"#5BB36A\" stroke-width=\"4\" /><path d=\"M50 16 L32 40 L68 40 Z\" fill=\"#5BB36A\" stroke-width=\"4\" /><path d=\"M50 4 L53.2 10.5 L60.5 11.6 L55.2 16.7 L56.5 23.9 L50 20.5 L43.5 23.9 L44.8 16.7 L39.5 11.6 L46.8 10.5 Z\" fill=\"#F6C945\" stroke-width=\"3\" /><circle cx=\"50\" cy=\"34\" r=\"4.5\" fill=\"#F29BB8\" stroke-width=\"3\" /><circle cx=\"40\" cy=\"54\" r=\"5.5\" fill=\"#E5534B\" stroke-width=\"3\" /><circle cx=\"61\" cy=\"53\" r=\"5.5\" fill=\"#4A90D9\" stroke-width=\"3\" /><circle cx=\"33\" cy=\"72\" r=\"5\" fill=\"#4A90D9\" stroke-width=\"3\" /><circle cx=\"52\" cy=\"72\" r=\"5\" fill=\"#E5534B\" stroke-width=\"3\" /><circle cx=\"69\" cy=\"72\" r=\"5\" fill=\"#F29BB8\" stroke-width=\"3\" /></g></svg>",
+  "version": 1,
+  "names": {
+   "pl": "choinka",
+   "en": "Christmas tree",
+   "de": "Weihnachtsbaum",
+   "fr": "sapin de Noël",
+   "es": "árbol de Navidad",
+   "it": "albero di Natale",
+   "pt": "árvore de Natal",
+   "nl": "kerstboom",
+   "uk": "ялинка",
+   "cs": "vánoční stromek",
+   "sk": "vianočný stromček",
+   "sv": "julgran",
+   "ro": "brad de Crăciun",
+   "hu": "karácsonyfa",
+   "tr": "Noel ağacı",
+   "ja": "クリスマスツリー",
+   "zh": "圣诞树"
+  }
+ },
  "clock": {
   "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M28 80 L20 92 M72 80 L80 92\" stroke=\"#4B4453\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><circle cx=\"24\" cy=\"20\" r=\"12\" fill=\"#4A90D9\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"76\" cy=\"20\" r=\"12\" fill=\"#4A90D9\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"50\" cy=\"54\" r=\"36\" fill=\"#4A90D9\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"50\" cy=\"54\" r=\"25\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M50 54 V38 M50 54 L61 60\" stroke=\"#4B4453\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><circle cx=\"50\" cy=\"54\" r=\"3\" fill=\"#4B4453\" /><path d=\"M50 18 V12\" stroke=\"#4B4453\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></svg>",
   "version": 1,
@@ -326,6 +464,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "zh": "奶牛"
   }
  },
+ "czapka-z-pomponem": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 68 C20 40 34 30 50 30 C66 30 80 40 80 68 Z\" fill=\"#4A90D9\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shade-1\" d=\"M72 60 Q70 46 60 40\" fill=\"none\" stroke=\"#3F7DBD\" stroke-width=\"4\" stroke-linecap=\"round\" /><path id=\"pk-shine-1\" d=\"M29 56 Q30 44 40 38\" fill=\"none\" stroke=\"#8DB9E7\" stroke-width=\"4.5\" stroke-linecap=\"round\" /><rect x=\"16\" y=\"64\" width=\"68\" height=\"24\" rx=\"10\" fill=\"#8DB9E7\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g fill=\"none\" stroke=\"#4A90D9\" stroke-width=\"3\" stroke-linecap=\"round\"><line x1=\"30\" y1=\"72\" x2=\"30\" y2=\"80\" /><line x1=\"40\" y1=\"72\" x2=\"40\" y2=\"80\" /><line x1=\"50\" y1=\"72\" x2=\"50\" y2=\"80\" /><line x1=\"60\" y1=\"72\" x2=\"60\" y2=\"80\" /><line x1=\"70\" y1=\"72\" x2=\"70\" y2=\"80\" /></g><circle cx=\"50\" cy=\"22\" r=\"13\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-2\" d=\"M43 18 Q45 14 49 13\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3.5\" stroke-linecap=\"round\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "czapka z pomponem",
+   "en": "bobble hat",
+   "de": "Bommelmütze",
+   "fr": "bonnet à pompon",
+   "es": "gorro con pompón",
+   "it": "cappello con pompon",
+   "pt": "gorro com pompom",
+   "nl": "muts met pompon",
+   "uk": "шапка з помпоном",
+   "cs": "čepice s bambulí",
+   "sk": "čiapka s brmbolcom",
+   "sv": "mössa med tofs",
+   "ro": "căciulă cu ciucure",
+   "hu": "bojtos sapka",
+   "tr": "ponponlu bere",
+   "ja": "ぽんぽんのぼうし",
+   "zh": "毛球帽子"
+  }
+ },
  "dog": {
   "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g id=\"pk-tail\"><path d=\"M82 56 Q94 52 91 34\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"12\" stroke-linecap=\"round\" /><path d=\"M82 56 Q94 52 91 34\" fill=\"none\" stroke=\"#9A6B4A\" stroke-width=\"5\" stroke-linecap=\"round\" /></g><g id=\"pk-leg-r\"><rect x=\"62\" y=\"62\" width=\"11\" height=\"24\" rx=\"5.5\" fill=\"#855A3E\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><ellipse cx=\"67.5\" cy=\"86\" rx=\"7.5\" ry=\"4\" fill=\"#C2A692\" stroke=\"#4B4453\" stroke-width=\"3\" /></g><g id=\"pk-leg-l\"><rect x=\"36\" y=\"62\" width=\"11\" height=\"24\" rx=\"5.5\" fill=\"#855A3E\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><ellipse cx=\"41.5\" cy=\"86\" rx=\"7.5\" ry=\"4\" fill=\"#C2A692\" stroke=\"#4B4453\" stroke-width=\"3\" /></g><path d=\"M32 52 Q32 42 44 42 L74 42 Q86 42 86 54 Q86 68 74 68 L44 68 Q32 68 32 60 Z\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path id=\"pk-shade-1\" d=\"M52 64 Q64 68 78 64\" fill=\"none\" stroke=\"#855A3E\" stroke-width=\"3\" stroke-linecap=\"round\" /><g id=\"pk-arm-r\"><rect x=\"72\" y=\"62\" width=\"11\" height=\"24\" rx=\"5.5\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><ellipse cx=\"77.5\" cy=\"86\" rx=\"7.5\" ry=\"4\" fill=\"#C2A692\" stroke=\"#4B4453\" stroke-width=\"3\" /></g><g id=\"pk-arm-l\"><rect x=\"46\" y=\"62\" width=\"11\" height=\"24\" rx=\"5.5\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><ellipse cx=\"51.5\" cy=\"86\" rx=\"7.5\" ry=\"4\" fill=\"#C2A692\" stroke=\"#4B4453\" stroke-width=\"3\" /></g><g id=\"pk-head\"><circle cx=\"32\" cy=\"34\" r=\"17\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" /><ellipse cx=\"18\" cy=\"41\" rx=\"11\" ry=\"8\" fill=\"#F2DFC9\" stroke=\"#4B4453\" stroke-width=\"3\" /><ellipse cx=\"10\" cy=\"38\" rx=\"4\" ry=\"3.3\" fill=\"#4B4453\" /><path id=\"pk-shine-1\" d=\"M28 21 C31 18 35 17 38 17\" fill=\"none\" stroke=\"#C2A692\" stroke-width=\"4\" stroke-linecap=\"round\" /><g id=\"pk-mouth\"><path d=\"M14 46 Q20 50 26 45\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" /></g><g id=\"pk-eye-l\"><circle cx=\"28\" cy=\"32\" r=\"4.2\" fill=\"#4B4453\" /><circle cx=\"29.47\" cy=\"30.53\" r=\"1.4\" fill=\"#FFFFFF\" /></g><ellipse id=\"pk-shade-2\" cx=\"35\" cy=\"42\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /><g id=\"pk-ear-r\"><path d=\"M42 22 Q56 22 54 46 Q52 58 44 54 Q38 48 38 36 Z\" fill=\"#6F4A33\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /></g></g></svg>",
   "version": 8,
@@ -372,6 +533,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "zh": "鸭子"
   }
  },
+ "dzieciol": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"dz-h\"><circle cx=\"46\" cy=\"27\" r=\"17\" /></clipPath><clipPath id=\"dz-b\"><ellipse cx=\"52\" cy=\"55\" rx=\"21\" ry=\"24\" /></clipPath></defs><g stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 74 L22 88 Q22 94 50 94 Q78 94 78 88 L78 74 Z\" fill=\"#C2A692\" /><ellipse cx=\"50\" cy=\"74\" rx=\"28\" ry=\"8\" fill=\"#E3D3C6\" /><ellipse cx=\"50\" cy=\"74\" rx=\"14\" ry=\"3.5\" fill=\"none\" stroke=\"#C2A692\" stroke-width=\"2.5\" /><g id=\"pk-tail\"><path d=\"M60 54 Q84 60 82 76 Q66 78 52 68 Z\" fill=\"#6A9FD6\" /></g><g id=\"pk-leg-l\"><ellipse cx=\"44\" cy=\"80\" rx=\"6\" ry=\"3\" fill=\"#A3A7AE\" stroke-width=\"3\" /></g><g id=\"pk-leg-r\"><ellipse cx=\"60\" cy=\"80\" rx=\"6\" ry=\"3\" fill=\"#A3A7AE\" stroke-width=\"3\" /></g><ellipse cx=\"52\" cy=\"55\" rx=\"21\" ry=\"24\" fill=\"#8CB9E8\" /><ellipse cx=\"42\" cy=\"58\" rx=\"13\" ry=\"19\" fill=\"#FAF7F0\" stroke=\"none\" clip-path=\"url(#dz-b)\" /><ellipse cx=\"52\" cy=\"55\" rx=\"21\" ry=\"24\" fill=\"none\" /><g id=\"pk-arm-r\"><path d=\"M58 40 Q76 44 72 66 Q64 70 56 60 Q52 50 58 40 Z\" fill=\"#6A9FD6\" /></g><g id=\"pk-head\"><g id=\"pk-mouth\"><g id=\"pk-beak-bottom\"><path d=\"M10 30 L32 36 L32 30 L10 30 Z\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#6B6B73\" stroke-width=\"3\" /></g><g id=\"pk-beak-top\"><path d=\"M32 28.47 L32 24 L12.85 29.22 L22.67 31.90 L30.50 31.90 L30.50 30 L30.61 29.43 L30.84 29.05 L31.17 28.75 L31.56 28.56 Z\" fill=\"#6B6B73\" stroke=\"none\" /><path d=\"M32 30 L32 24 L10 30\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></g></g><circle cx=\"46\" cy=\"27\" r=\"17\" fill=\"#8CB9E8\" /><path d=\"M20 4 L80 4 L80 19 Q64 12 44 17 Q34 20 30 10 Z\" fill=\"#E5534B\" clip-path=\"url(#dz-h)\" stroke=\"none\" /><circle cx=\"46\" cy=\"27\" r=\"17\" fill=\"none\" /><g id=\"pk-eye-l\"><circle cx=\"39\" cy=\"31\" r=\"3.8\" fill=\"#4B4453\" stroke=\"none\" /><circle cx=\"40.3\" cy=\"29.7\" r=\"1.2\" fill=\"#FFFFFF\" stroke=\"none\" /></g><ellipse id=\"pk-shade-1\" cx=\"47\" cy=\"37\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" stroke=\"none\" /></g></g></svg>",
+  "version": 2,
+  "names": {
+   "pl": "dzięcioł",
+   "en": "woodpecker",
+   "de": "Specht",
+   "fr": "Pic-vert",
+   "es": "Pájaro carpintero",
+   "it": "Picchio",
+   "pt": "Pica-pau",
+   "nl": "Specht",
+   "uk": "Дятел",
+   "cs": "Datel",
+   "sk": "Ďateľ",
+   "sv": "Hackspett",
+   "ro": "Ciocănitoare",
+   "hu": "Harkály",
+   "tr": "Ağaçkakan",
+   "ja": "キツツキ",
+   "zh": "啄木鸟"
+  }
+ },
  "flower": {
   "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 50 V94\" stroke=\"#4B4453\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M50 50 V94\" stroke=\"#5BB36A\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M50 82 C40 70 28 72 24 76 C30 84 42 86 50 82 Z\" fill=\"#5BB36A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"50\" cy=\"22\" rx=\"14\" ry=\"17\" fill=\"#F29BB8\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(0 50 40)\" /><ellipse cx=\"50\" cy=\"22\" rx=\"14\" ry=\"17\" fill=\"#F29BB8\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(72 50 40)\" /><ellipse cx=\"50\" cy=\"22\" rx=\"14\" ry=\"17\" fill=\"#F29BB8\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(144 50 40)\" /><ellipse cx=\"50\" cy=\"22\" rx=\"14\" ry=\"17\" fill=\"#F29BB8\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(216 50 40)\" /><ellipse cx=\"50\" cy=\"22\" rx=\"14\" ry=\"17\" fill=\"#F29BB8\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(288 50 40)\" /><circle cx=\"50\" cy=\"40\" r=\"12\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"46\" cy=\"36\" r=\"3.5\" fill=\"#FBE4A2\" /></svg>",
   "version": 1,
@@ -393,6 +577,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "tr": "çiçek",
    "ja": "おはな",
    "zh": "小花"
+  }
+ },
+ "fox": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"fox-tc\"><path d=\"M58 84 C74 94 94 86 92 62 C91 50 84 44 80 36 C78 52 70 66 58 70 Z\" /></clipPath></defs><g id=\"pk-tail\"><path d=\"M58 84 C74 94 94 86 92 62 C91 50 84 44 80 36 C78 52 70 66 58 70 Z\" fill=\"#F28C38\" /><path d=\"M70 28 L100 28 L100 66 Q86 56 70 64 Z\" fill=\"#FAF7F0\" clip-path=\"url(#fox-tc)\" /><path d=\"M58 84 C74 94 94 86 92 62 C91 50 84 44 80 36 C78 52 70 66 58 70 Z\" fill=\"none\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" /></g><path d=\"M30 56 C24 70 22 82 28 88 L60 88 C66 82 64 70 58 56 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" /><path id=\"pk-shine-1\" d=\"M33 66 Q32 72 33 77\" fill=\"none\" stroke=\"#F7BA88\" stroke-width=\"4\" stroke-linecap=\"round\" /><ellipse cx=\"44\" cy=\"73\" rx=\"8\" ry=\"13\" fill=\"#FAF7F0\" /><g id=\"pk-leg-l\"><ellipse cx=\"35\" cy=\"87\" rx=\"7\" ry=\"4.5\" fill=\"#6B5A5E\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" /></g><g id=\"pk-leg-r\"><ellipse cx=\"53\" cy=\"87\" rx=\"7\" ry=\"4.5\" fill=\"#6B5A5E\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3\" /></g><g id=\"pk-head\"><g id=\"pk-ear-l\"><path d=\"M22 32 L22 8 L40 22 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" /><path d=\"M25 24 L25 14 L33 21 Z\" fill=\"#F7BA88\" /></g><g id=\"pk-ear-r\"><path d=\"M66 32 L66 8 L48 22 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" /><path d=\"M63 24 L63 14 L55 21 Z\" fill=\"#F7BA88\" /></g><path d=\"M44 20 C28 20 18 30 12 46 C22 54 32 60 44 60 C56 60 66 54 76 46 C70 30 60 20 44 20 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" /><path d=\"M14 47 C28 44 38 47 44 50 C50 47 60 44 74 47 C66 55 56 59 44 59 C32 59 22 55 14 47 Z\" fill=\"#FAF7F0\" /><path d=\"M12 46 C22 54 32 60 44 60 C56 60 66 54 76 46\" fill=\"none\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"4\" /><path id=\"pk-shine-2\" d=\"M28 29 Q33 25 38 25\" fill=\"none\" stroke=\"#F7BA88\" stroke-width=\"4\" stroke-linecap=\"round\" /><ellipse id=\"pk-shade-1\" cx=\"23\" cy=\"50\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /><ellipse id=\"pk-shade-2\" cx=\"65\" cy=\"50\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /><g id=\"pk-eye-l\"><circle cx=\"34\" cy=\"41\" r=\"4.2\" fill=\"#4B4453\" /><circle cx=\"35.47\" cy=\"39.53\" r=\"1.34\" fill=\"#FFFFFF\" /></g><g id=\"pk-eye-r\"><circle cx=\"54\" cy=\"41\" r=\"4.2\" fill=\"#4B4453\" /><circle cx=\"55.47\" cy=\"39.53\" r=\"1.34\" fill=\"#FFFFFF\" /></g><ellipse cx=\"44\" cy=\"49\" rx=\"3.6\" ry=\"2.6\" fill=\"#4B4453\" /><g id=\"pk-mouth\"><path d=\"M40 54 Q44 58 48 54\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" /></g></g></svg>",
+  "version": 7,
+  "names": {
+   "pl": "lis",
+   "en": "fox",
+   "de": "Fuchs",
+   "fr": "renard",
+   "es": "zorro",
+   "it": "volpe",
+   "pt": "raposa",
+   "nl": "vos",
+   "uk": "лисиця",
+   "cs": "liška",
+   "sk": "líška",
+   "sv": "räv",
+   "ro": "vulpe",
+   "hu": "róka",
+   "tr": "tilki",
+   "ja": "キツネ",
+   "zh": "狐狸"
   }
  },
  "frog": {
@@ -418,6 +625,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "zh": "青蛙"
   }
  },
+ "galazka-jarzebiny": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 30 Q40 22 70 30 Q86 34 96 28\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"9\" stroke-linecap=\"round\" /><path d=\"M4 30 Q40 22 70 30 Q86 34 96 28\" fill=\"none\" stroke=\"#9A6B4A\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M28 26 L30 40 M60 28 L62 44 M82 32 L80 46\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"30\" cy=\"42\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"30.6\" cy=\"42.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"24\" cy=\"44\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"24.6\" cy=\"44.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"36\" cy=\"44\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"36.6\" cy=\"44.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"27\" cy=\"49\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"27.6\" cy=\"49.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"33\" cy=\"49\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"33.6\" cy=\"49.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"21\" cy=\"50\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"21.6\" cy=\"50.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"39\" cy=\"50\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"39.6\" cy=\"50.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"30\" cy=\"54\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"30.6\" cy=\"54.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"25\" cy=\"55\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"25.6\" cy=\"55.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"35\" cy=\"55\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"35.6\" cy=\"55.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"62\" cy=\"46\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"62.6\" cy=\"46.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"56\" cy=\"48\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"56.6\" cy=\"48.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"68\" cy=\"48\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"68.6\" cy=\"48.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"59\" cy=\"53\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"59.6\" cy=\"53.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"65\" cy=\"53\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"65.6\" cy=\"53.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"53\" cy=\"54\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"53.6\" cy=\"54.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"71\" cy=\"54\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"71.6\" cy=\"54.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"62\" cy=\"58\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"62.6\" cy=\"58.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"57\" cy=\"59\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"57.6\" cy=\"59.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"67\" cy=\"59\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"67.6\" cy=\"59.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"80\" cy=\"48\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"80.6\" cy=\"48.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"74\" cy=\"50\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"74.6\" cy=\"50.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"86\" cy=\"50\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"86.6\" cy=\"50.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"77\" cy=\"55\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"77.6\" cy=\"55.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"83\" cy=\"55\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"83.6\" cy=\"55.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"71\" cy=\"56\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"71.6\" cy=\"56.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"89\" cy=\"56\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"89.6\" cy=\"56.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"80\" cy=\"60\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"80.6\" cy=\"60.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"75\" cy=\"61\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"75.6\" cy=\"61.6\" r=\"0.8\" fill=\"#4B4453\" /><circle cx=\"85\" cy=\"61\" r=\"3.6\" fill=\"#F2683C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"85.6\" cy=\"61.6\" r=\"0.8\" fill=\"#4B4453\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "gałązka jarzębiny",
+   "en": "rowan twig with berries",
+   "de": "rowan twig with berries",
+   "fr": "rowan twig with berries",
+   "es": "rowan twig with berries",
+   "it": "rowan twig with berries",
+   "pt": "rowan twig with berries",
+   "nl": "rowan twig with berries",
+   "uk": "rowan twig with berries",
+   "cs": "rowan twig with berries",
+   "sk": "rowan twig with berries",
+   "sv": "rowan twig with berries",
+   "ro": "rowan twig with berries",
+   "hu": "rowan twig with berries",
+   "tr": "rowan twig with berries",
+   "ja": "rowan twig with berries",
+   "zh": "rowan twig with berries"
+  }
+ },
  "heart-toy": {
   "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 90 C30 76 8 60 8 38 C8 22 20 12 32 12 C40 12 46 16 50 24 C54 16 60 12 68 12 C80 12 92 22 92 38 C92 60 70 76 50 90 Z\" fill=\"#F29BB8\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M50 80 C34 68 18 56 18 38 C18 28 26 22 33 22 C40 22 46 28 50 34 C54 28 60 22 67 22 C74 22 82 28 82 38 C82 56 66 68 50 80 Z\" fill=\"none\" stroke=\"#B6748A\" stroke-width=\"2.5\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\" /><path id=\"pk-shine-1\" d=\"M24 34 C26 28 30 26 34 26\" fill=\"none\" stroke=\"#F9CDDC\" stroke-width=\"5\" stroke-linecap=\"round\" /></svg>",
   "version": 3,
@@ -439,6 +669,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "tr": "kalp",
    "ja": "ハート",
    "zh": "爱心"
+  }
+ },
+ "hedgehog": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g id=\"pk-leg-l\"><ellipse cx=\"44\" cy=\"84\" rx=\"7\" ry=\"5\" fill=\"#D7C4B7\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-leg-r\"><ellipse cx=\"70\" cy=\"84\" rx=\"7\" ry=\"5\" fill=\"#D7C4B7\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M29.1 50.8 L24.1 44.7 L32.5 43.6 L29.6 36.6 L38.1 37.6 L37.5 30.1 L45.3 33.1 L47.1 25.8 L53.7 30.5 L57.7 23.9 L62.5 30.1 L68.4 24.6 L71.2 31.8 L78.6 28.0 L79.0 35.5 L87.3 33.6 L85.3 40.9 L93.9 41.0 L89.7 47.6 L97.9 49.8 L91.8 55.1 L99.0 59.2 L91.5 62.9 L86 80 L40 82 Z\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M58 40 C66 37 74 38 80 42 M66 54 C72 52 78 54 82 58\" fill=\"none\" stroke=\"#7B563B\" stroke-width=\"3.5\" stroke-linecap=\"round\" /><path id=\"pk-shine-1\" d=\"M46 40 C50 36 54 34 58 34\" fill=\"none\" stroke=\"#B89780\" stroke-width=\"4\" stroke-linecap=\"round\" /><g id=\"pk-head\"><g transform=\"translate(8 12) scale(0.86)\"><path d=\"M52 44 C40 38 26 44 18 56 C12 60 6 62 6 66 C6 70 12 72 18 72 C28 82 44 84 56 78 C64 68 62 52 52 44 Z\" fill=\"#D7C4B7\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle cx=\"8\" cy=\"66\" r=\"3.8\" fill=\"#4B4453\" /><ellipse cx=\"38\" cy=\"66\" rx=\"3.6\" ry=\"2.52\" fill=\"#F4A3B4\" opacity=\"0.7\" /><ellipse cx=\"38\" cy=\"66\" rx=\"3.6\" ry=\"2.52\" fill=\"#F4A3B4\" opacity=\"0.7\" /><g id=\"pk-eye-l\"><circle cx=\"30\" cy=\"55\" r=\"3.6\" fill=\"#4B4453\" /><circle cx=\"30\" cy=\"55\" r=\"3.6\" fill=\"#4B4453\" /><circle cx=\"31.26\" cy=\"53.74\" r=\"1.1520000000000001\" fill=\"#FFFFFF\" /><circle cx=\"31.26\" cy=\"53.74\" r=\"1.1520000000000001\" fill=\"#FFFFFF\" /></g><g id=\"pk-mouth\"><path d=\"M18 70 Q22 74.8 26 70\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></g></g></g></svg>",
+  "version": 4,
+  "names": {
+   "pl": "jeż",
+   "en": "hedgehog",
+   "de": "Igel",
+   "fr": "hérisson",
+   "es": "erizo",
+   "it": "riccio",
+   "pt": "ouriço",
+   "nl": "egel",
+   "uk": "їжак",
+   "cs": "ježek",
+   "sk": "ježko",
+   "sv": "igelkott",
+   "ro": "arici",
+   "hu": "sündisznó",
+   "tr": "kirpi",
+   "ja": "はりねずみ",
+   "zh": "刺猬"
   }
  },
  "hen": {
@@ -464,6 +717,282 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "zh": "母鸡"
   }
  },
+ "iglo": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"ig-c\"><path d=\"M8 82 C8 40 28 16 50 16 C72 16 92 40 92 82 Z\" /></clipPath></defs><path d=\"M8 82 C8 40 28 16 50 16 C72 16 92 40 92 82 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g clip-path=\"url(#ig-c)\" fill=\"none\" stroke=\"#A9CBEE\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 34 Q50 28 100 34\" /><path d=\"M0 51 Q50 45 100 51\" /><path d=\"M0 67 Q50 61 100 67\" /><path d=\"M50 20 V31\" /><path d=\"M33 31 V48\" /><path d=\"M67 31 V48\" /><path d=\"M18 48 V64\" /><path d=\"M82 48 V64\" /><path d=\"M20 64 V80\" /><path d=\"M80 64 V80\" /></g><path d=\"M27 82 V68 Q27 50 50 50 Q73 50 73 68 V82 Z\" fill=\"#CFE3F7\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M39 82 V70 Q39 60 50 60 Q61 60 61 70 V82 Z\" fill=\"#5A6E8C\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-1\" d=\"M33 70 Q33 60 41 56\" fill=\"none\" stroke=\"#F2F8FE\" stroke-width=\"3.5\" stroke-linecap=\"round\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "iglo",
+   "en": "igloo",
+   "de": "Iglu",
+   "fr": "igloo",
+   "es": "iglú",
+   "it": "igloo",
+   "pt": "iglu",
+   "nl": "iglo",
+   "uk": "іглу",
+   "cs": "iglú",
+   "sk": "iglu",
+   "sv": "igloo",
+   "ro": "iglu",
+   "hu": "iglu",
+   "tr": "iglo",
+   "ja": "イグルー",
+   "zh": "冰屋"
+  }
+ },
+ "jablon-jesien": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M42 92 L44 62 L56 62 L58 92 Z\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M30 70 C14 70 8 56 14 46 C8 34 18 20 30 22 C34 10 46 6 56 10 C66 6 80 12 80 24 C92 28 94 44 86 52 C92 64 80 72 70 70 C62 76 40 76 30 70 Z\" fill=\"#F6A04D\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle id=\"pk-shine-1\" cx=\"34\" cy=\"36\" r=\"7\" fill=\"#F9C79A\" /><circle id=\"pk-shine-2\" cx=\"60\" cy=\"30\" r=\"4\" fill=\"#F9C79A\" /><circle cx=\"66\" cy=\"52\" r=\"3.4\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"2\" /><circle cx=\"40\" cy=\"58\" r=\"3\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"2\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "jabłoń jesienią",
+   "en": "apple tree in autumn",
+   "de": "apple tree in autumn",
+   "fr": "apple tree in autumn",
+   "es": "apple tree in autumn",
+   "it": "apple tree in autumn",
+   "pt": "apple tree in autumn",
+   "nl": "apple tree in autumn",
+   "uk": "apple tree in autumn",
+   "cs": "apple tree in autumn",
+   "sk": "apple tree in autumn",
+   "sv": "apple tree in autumn",
+   "ro": "apple tree in autumn",
+   "hu": "apple tree in autumn",
+   "tr": "apple tree in autumn",
+   "ja": "apple tree in autumn",
+   "zh": "apple tree in autumn"
+  }
+ },
+ "jablon-wiosna": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M42 92 L44 62 L56 62 L58 92 Z\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M30 70 C14 70 8 56 14 46 C8 34 18 20 30 22 C34 10 46 6 56 10 C66 6 80 12 80 24 C92 28 94 44 86 52 C92 64 80 72 70 70 C62 76 40 76 30 70 Z\" fill=\"#AEDDB5\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><circle id=\"pk-shine-1\" cx=\"34\" cy=\"36\" r=\"7\" fill=\"#E3F4E5\" /><circle id=\"pk-shine-2\" cx=\"60\" cy=\"30\" r=\"4\" fill=\"#E3F4E5\" /><circle cx=\"30\" cy=\"40\" r=\"4.6\" fill=\"#FDEBF1\" stroke=\"#4B4453\" stroke-width=\"2\" /><circle cx=\"30\" cy=\"40\" r=\"1.7\" fill=\"#F29BB8\" /><circle cx=\"48\" cy=\"24\" r=\"4.6\" fill=\"#FDEBF1\" stroke=\"#4B4453\" stroke-width=\"2\" /><circle cx=\"48\" cy=\"24\" r=\"1.7\" fill=\"#F29BB8\" /><circle cx=\"66\" cy=\"30\" r=\"4.6\" fill=\"#FDEBF1\" stroke=\"#4B4453\" stroke-width=\"2\" /><circle cx=\"66\" cy=\"30\" r=\"1.7\" fill=\"#F29BB8\" /><circle cx=\"72\" cy=\"52\" r=\"4.6\" fill=\"#FDEBF1\" stroke=\"#4B4453\" stroke-width=\"2\" /><circle cx=\"72\" cy=\"52\" r=\"1.7\" fill=\"#F29BB8\" /><circle cx=\"52\" cy=\"50\" r=\"4.6\" fill=\"#FDEBF1\" stroke=\"#4B4453\" stroke-width=\"2\" /><circle cx=\"52\" cy=\"50\" r=\"1.7\" fill=\"#F29BB8\" /><circle cx=\"34\" cy=\"60\" r=\"4.6\" fill=\"#FDEBF1\" stroke=\"#4B4453\" stroke-width=\"2\" /><circle cx=\"34\" cy=\"60\" r=\"1.7\" fill=\"#F29BB8\" /><circle cx=\"58\" cy=\"64\" r=\"4.6\" fill=\"#FDEBF1\" stroke=\"#4B4453\" stroke-width=\"2\" /><circle cx=\"58\" cy=\"64\" r=\"1.7\" fill=\"#F29BB8\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "jabłoń wiosną",
+   "en": "apple tree in spring",
+   "de": "apple tree in spring",
+   "fr": "apple tree in spring",
+   "es": "apple tree in spring",
+   "it": "apple tree in spring",
+   "pt": "apple tree in spring",
+   "nl": "apple tree in spring",
+   "uk": "apple tree in spring",
+   "cs": "apple tree in spring",
+   "sk": "apple tree in spring",
+   "sv": "apple tree in spring",
+   "ro": "apple tree in spring",
+   "hu": "apple tree in spring",
+   "tr": "apple tree in spring",
+   "ja": "apple tree in spring",
+   "zh": "apple tree in spring"
+  }
+ },
+ "jaskolka-dymowka": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g id=\"pk-arm-l\"><path d=\"M56 46 Q50 26 34 10 Q44 14 52 22 Q62 32 64 44 Z\" fill=\"#33507E\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-tail\"><path d=\"M34 52 Q20 50 4 40 Q16 50 24 54 Q14 58 6 70 Q22 62 34 58 Z\" fill=\"#3F5F93\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M30 54 Q40 44 60 44 Q74 44 80 50 Q74 60 58 62 Q40 63 30 54 Z\" fill=\"#3F5F93\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M40 58 Q56 63 74 55 Q70 60 58 62 Q46 63 40 58 Z\" fill=\"#F6EEDF\" /><path d=\"M30 54 Q40 44 60 44 Q74 44 80 50 Q74 60 58 62 Q40 63 30 54 Z\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g id=\"pk-head\"><g id=\"pk-mouth\"><g id=\"pk-beak\"><path d=\"M86 46.5 L92.5 49.5 L86 51.5 Z\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g></g><circle cx=\"79\" cy=\"48\" r=\"8.5\" fill=\"#3F5F93\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M84.6 43.6 Q87.6 46 87.4 49.8\" fill=\"none\" stroke=\"#C65A3E\" stroke-width=\"3.4\" stroke-linecap=\"round\" /><path d=\"M75 54.6 Q82 57.4 86.6 52\" fill=\"none\" stroke=\"#C65A3E\" stroke-width=\"5.4\" stroke-linecap=\"round\" /><g id=\"pk-eye-r\"><circle cx=\"81\" cy=\"46.4\" r=\"2.6\" fill=\"#4B4453\" /><circle cx=\"81.8\" cy=\"45.6\" r=\"0.85\" fill=\"#FFFFFF\" /></g></g><g id=\"pk-arm-r\"><path d=\"M50 50 Q42 30 22 14 Q36 18 48 28 Q60 38 62 48 Z\" fill=\"#3F5F93\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M46 40 Q40 32 32 24\" fill=\"none\" stroke=\"#6F8DBE\" stroke-width=\"2.6\" stroke-linecap=\"round\" /></g><path id=\"pk-shine-1\" d=\"M44 50 Q52 47 60 47\" fill=\"none\" stroke=\"#6F8DBE\" stroke-width=\"3\" stroke-linecap=\"round\" /></svg>",
+  "version": 2,
+  "names": {
+   "pl": "jaskółka dymówka",
+   "en": "barn swallow",
+   "de": "barn swallow",
+   "fr": "barn swallow",
+   "es": "barn swallow",
+   "it": "barn swallow",
+   "pt": "barn swallow",
+   "nl": "barn swallow",
+   "uk": "barn swallow",
+   "cs": "barn swallow",
+   "sk": "barn swallow",
+   "sv": "barn swallow",
+   "ro": "barn swallow",
+   "hu": "barn swallow",
+   "tr": "barn swallow",
+   "ja": "barn swallow",
+   "zh": "barn swallow"
+  }
+ },
+ "jelen": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"jl-b\"><ellipse cx=\"42\" cy=\"60\" rx=\"26\" ry=\"14\" /></clipPath></defs><g stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"><g id=\"pk-antlers\"><path d=\"M68 30Q62 22 63 12M63 23Q56 24 53 17M80 30Q86 22 85 12M85 23Q91 24 93 17\" stroke=\"#4B4453\" stroke-width=\"11.5\" /><path d=\"M68 30Q62 22 63 12M63 23Q56 24 53 17M80 30Q86 22 85 12M85 23Q91 24 93 17\" stroke=\"#C2A692\" stroke-width=\"4.5\" /></g><g id=\"pk-tail\"><ellipse cx=\"16\" cy=\"55\" rx=\"5\" ry=\"6.5\" fill=\"#F7E3C8\" stroke=\"#4B4453\" stroke-width=\"4\" /></g><g id=\"pk-leg-l\"><path d=\"M28 62V84\" stroke=\"#4B4453\" stroke-width=\"13\" /><path d=\"M28 62V84\" stroke=\"#9A6B4A\" stroke-width=\"6\" /></g><g id=\"pk-leg-r\"><path d=\"M58 62V84\" stroke=\"#4B4453\" stroke-width=\"13\" /><path d=\"M58 62V84\" stroke=\"#9A6B4A\" stroke-width=\"6\" /></g><g id=\"pk-leg-l-2\"><path d=\"M40 64V84\" stroke=\"#4B4453\" stroke-width=\"13\" /><path d=\"M40 64V84\" stroke=\"#9A6B4A\" stroke-width=\"6\" /></g><g id=\"pk-leg-r-2\"><path d=\"M68 62V84\" stroke=\"#4B4453\" stroke-width=\"13\" /><path d=\"M68 62V84\" stroke=\"#9A6B4A\" stroke-width=\"6\" /></g><path d=\"M62 56Q66 44 72 36\" stroke=\"#4B4453\" stroke-width=\"20\" /><path d=\"M62 56Q66 44 72 36\" stroke=\"#9A6B4A\" stroke-width=\"13\" /><ellipse cx=\"42\" cy=\"60\" rx=\"26\" ry=\"14\" fill=\"#9A6B4A\" /><g clip-path=\"url(#jl-b)\"><ellipse cx=\"42\" cy=\"76\" rx=\"24\" ry=\"10\" fill=\"#F5DCC0\" /></g><ellipse cx=\"42\" cy=\"60\" rx=\"26\" ry=\"14\" stroke=\"#4B4453\" stroke-width=\"4\" /><g id=\"pk-head\"><ellipse cx=\"68\" cy=\"33\" rx=\"4\" ry=\"7\" fill=\"#C2A692\" stroke=\"#4B4453\" stroke-width=\"3\" transform=\"rotate(-30 68 33)\" /><ellipse cx=\"76\" cy=\"40\" rx=\"12\" ry=\"10\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" /><ellipse cx=\"85\" cy=\"44\" rx=\"6\" ry=\"5\" fill=\"#F5DCC0\" stroke=\"#4B4453\" stroke-width=\"3\" /><ellipse cx=\"89\" cy=\"43\" rx=\"2\" ry=\"1.6\" fill=\"#4B4453\" stroke=\"none\" /><g id=\"pk-eye-r\"><circle cx=\"77\" cy=\"39\" r=\"3.8\" fill=\"#4B4453\" stroke=\"none\" /><circle cx=\"78.3\" cy=\"37.7\" r=\"1.2\" fill=\"#FFFFFF\" stroke=\"none\" /></g><ellipse cx=\"73\" cy=\"46\" rx=\"3.2\" ry=\"2.2\" fill=\"#F4A3B4\" opacity=\"0.7\" stroke=\"none\" /></g></g></svg>",
+  "version": 1,
+  "names": {
+   "pl": "jeleń",
+   "en": "deer",
+   "de": "Hirsch",
+   "fr": "cerf",
+   "es": "ciervo",
+   "it": "cervo",
+   "pt": "veado",
+   "nl": "hert",
+   "uk": "олень",
+   "cs": "jelen",
+   "sk": "jeleň",
+   "sv": "hjort",
+   "ro": "cerb",
+   "hu": "szarvas",
+   "tr": "geyik",
+   "ja": "シカ",
+   "zh": "鹿"
+  }
+ },
+ "karmnik": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"46\" y=\"62\" width=\"8\" height=\"32\" rx=\"3\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><rect x=\"20\" y=\"28\" width=\"5\" height=\"32\" rx=\"2\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><rect x=\"75\" y=\"28\" width=\"5\" height=\"32\" rx=\"2\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><rect x=\"12\" y=\"58\" width=\"76\" height=\"8\" rx=\"3\" fill=\"#C2A692\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M12 58 L12 53 M88 58 L88 53\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M6 31 L50 8 L94 31 Q95 35 91 35 L9 35 Q5 35 6 31 Z\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shade-1\" d=\"M16 31 L50 14 L84 31\" fill=\"none\" stroke=\"#C9473F\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"34\" cy=\"55.5\" rx=\"3.2\" ry=\"1.9\" transform=\"rotate(20 34 55.5)\" fill=\"#4B4453\" /><ellipse cx=\"42\" cy=\"56\" rx=\"3.2\" ry=\"1.9\" transform=\"rotate(-25 42 56)\" fill=\"#4B4453\" /><ellipse cx=\"50\" cy=\"55.5\" rx=\"3.2\" ry=\"1.9\" transform=\"rotate(10 50 55.5)\" fill=\"#4B4453\" /><ellipse cx=\"58\" cy=\"56\" rx=\"3.2\" ry=\"1.9\" transform=\"rotate(35 58 56)\" fill=\"#4B4453\" /><ellipse cx=\"66\" cy=\"55.5\" rx=\"3.2\" ry=\"1.9\" transform=\"rotate(-10 66 55.5)\" fill=\"#4B4453\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "karmnik",
+   "en": "bird feeder",
+   "de": "bird feeder",
+   "fr": "bird feeder",
+   "es": "bird feeder",
+   "it": "bird feeder",
+   "pt": "bird feeder",
+   "nl": "bird feeder",
+   "uk": "bird feeder",
+   "cs": "bird feeder",
+   "sk": "bird feeder",
+   "sv": "bird feeder",
+   "ro": "bird feeder",
+   "hu": "bird feeder",
+   "tr": "bird feeder",
+   "ja": "bird feeder",
+   "zh": "bird feeder"
+  }
+ },
+ "kasztan": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"ka-c\"><path d=\"M50 12Q60 12 70 19C84 29 93 47 89 65C86 80 72 88 50 88C28 88 14 80 11 65C7 47 16 29 30 19Q40 12 50 12Z\" /></clipPath></defs><path d=\"M50 12Q60 12 70 19C84 29 93 47 89 65C86 80 72 88 50 88C28 88 14 80 11 65C7 47 16 29 30 19Q40 12 50 12Z\" fill=\"#9A6B4A\" /><g clip-path=\"url(#ka-c)\"><ellipse cx=\"50\" cy=\"88\" rx=\"27\" ry=\"15\" fill=\"#F3E3C3\" stroke=\"#4B4453\" stroke-width=\"3\" /></g><path id=\"pk-shade-1\" d=\"M81 44C84 54 83 62 79 68\" fill=\"none\" stroke=\"#85593D\" stroke-width=\"4\" stroke-linecap=\"round\" /><path id=\"pk-shine-1\" d=\"M23 42C25 32 31 25 40 21\" fill=\"none\" stroke=\"#C2A692\" stroke-width=\"5\" stroke-linecap=\"round\" /><path d=\"M50 12Q60 12 70 19C84 29 93 47 89 65C86 80 72 88 50 88C28 88 14 80 11 65C7 47 16 29 30 19Q40 12 50 12Z\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "kasztan",
+   "en": "chestnut",
+   "de": "Kastanie",
+   "fr": "marron",
+   "es": "castaña",
+   "it": "castagna",
+   "pt": "castanha",
+   "nl": "kastanje",
+   "uk": "каштан",
+   "cs": "kaštan",
+   "sk": "gaštan",
+   "sv": "kastanj",
+   "ro": "castană",
+   "hu": "vadgesztenye",
+   "tr": "kestane",
+   "ja": "栗",
+   "zh": "栗子"
+  }
+ },
+ "kielek": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(0 -3)\"><g stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 66 L50 44\" fill=\"none\" stroke-width=\"11.5\" /><path d=\"M50 66 L50 44\" fill=\"none\" stroke=\"#5BB36A\" stroke-width=\"4.5\" /><path d=\"M50 46 C38 50 20 46 14 28 C32 20 48 30 50 46 Z\" fill=\"#5BB36A\" /><path d=\"M50 46 C62 50 80 46 86 28 C68 20 52 30 50 46 Z\" fill=\"#5BB36A\" /><path d=\"M17 86 Q17 60 50 60 Q83 60 83 86 Q83 88 81 88 L19 88 Q17 88 17 86 Z\" fill=\"#9A6B4A\" /></g><path id=\"pk-shine-1\" d=\"M22 31 Q30 27 38 33\" fill=\"none\" stroke=\"#8FD09A\" stroke-width=\"3\" stroke-linecap=\"round\" /><g fill=\"#C2A692\"><circle cx=\"36\" cy=\"77\" r=\"2.5\" /><circle cx=\"58\" cy=\"72\" r=\"2.5\" /><circle cx=\"68\" cy=\"81\" r=\"2.5\" /></g></g></svg>",
+  "version": 1,
+  "names": {
+   "pl": "kiełek",
+   "en": "sprout",
+   "de": "Keimling",
+   "fr": "petite pousse",
+   "es": "brote",
+   "it": "germoglio",
+   "pt": "broto",
+   "nl": "kiemplantje",
+   "uk": "паросток",
+   "cs": "klíček",
+   "sk": "klíčok",
+   "sv": "grodd",
+   "ro": "lăstar",
+   "hu": "csíra",
+   "tr": "filiz",
+   "ja": "めばえ",
+   "zh": "小嫩芽"
+  }
+ },
+ "kite": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M58 64 C54 72 62 76 56 82 C50 88 44 88 40 92\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M58 73 L49 67 L49 79 Z M58 73 L67 67 L67 79 Z\" fill=\"#4A90D9\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M48 87 L39 81 L39 93 Z M48 87 L57 81 L57 93 Z\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M58 6 L86 34 L58 64 L30 34 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M58 6 L58 64 M30 34 L86 34\" stroke=\"#B6692A\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M56 12 L36 35\" fill=\"none\" stroke=\"#F7BA88\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M58 6 L86 34 L58 64 L30 34 Z\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "latawiec",
+   "en": "kite",
+   "de": "Drachen",
+   "fr": "cerf-volant",
+   "es": "cometa",
+   "it": "aquilone",
+   "pt": "pipa",
+   "nl": "vlieger",
+   "uk": "повітряний змій",
+   "cs": "drak",
+   "sk": "šarkan",
+   "sv": "drake",
+   "ro": "zmeu",
+   "hu": "sárkány",
+   "tr": "uçurtma",
+   "ja": "たこ",
+   "zh": "风筝"
+  }
+ },
+ "koszyk-z-jajkami": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 56 Q20 12 50 12 Q80 12 80 56\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M20 56 Q20 12 50 12 Q80 12 80 56\" fill=\"none\" stroke=\"#B88A66\" stroke-width=\"5\" stroke-linecap=\"round\" /><ellipse cx=\"30\" cy=\"46\" rx=\"11\" ry=\"14\" fill=\"#F7EBD0\" stroke=\"#4B4453\" stroke-width=\"4\" /><ellipse cx=\"70\" cy=\"46\" rx=\"11\" ry=\"14\" fill=\"#F7EBD0\" stroke=\"#4B4453\" stroke-width=\"4\" /><ellipse cx=\"50\" cy=\"40\" rx=\"12\" ry=\"15\" fill=\"#F7EBD0\" stroke=\"#4B4453\" stroke-width=\"4\" /><path id=\"pk-shine-1\" d=\"M44 33 Q45 29 48 28\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\" /><path d=\"M16 60 L22 84 Q50 92 78 84 L84 60 Z\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path id=\"pk-shade-1\" d=\"M26 71 Q50 76 74 71 M28 79 Q50 84 72 79\" fill=\"none\" stroke=\"#7F5539\" stroke-width=\"2.5\" stroke-linecap=\"round\" /><path id=\"pk-shade-2\" d=\"M36 66 L37 80 M50 68 L50 83 M64 66 L63 80\" fill=\"none\" stroke=\"#7F5539\" stroke-width=\"2.5\" stroke-linecap=\"round\" /><rect x=\"11\" y=\"52\" width=\"78\" height=\"12\" rx=\"6\" fill=\"#B88A66\" stroke=\"#4B4453\" stroke-width=\"4\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "koszyk z jajkami",
+   "en": "basket of eggs",
+   "de": "Korb mit Eiern",
+   "fr": "panier d'œufs",
+   "es": "cesta de huevos",
+   "it": "cesto di uova",
+   "pt": "cesto de ovos",
+   "nl": "mandje met eieren",
+   "uk": "кошик з яйцями",
+   "cs": "košík s vejci",
+   "sk": "košík s vajíčkami",
+   "sv": "korg med ägg",
+   "ro": "coș cu ouă",
+   "hu": "kosár tojásokkal",
+   "tr": "yumurta sepeti",
+   "ja": "たまごのかご",
+   "zh": "鸡蛋篮子"
+  }
+ },
+ "kret": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(50 50) scale(0.95) translate(-52 -68)\"><path d=\"M14 62 L6 58\" stroke=\"#4B4453\" stroke-width=\"4.21\" stroke-linecap=\"round\" /><path d=\"M14 62 L6 58\" stroke=\"#F29BB8\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"26\" cy=\"86\" rx=\"8\" ry=\"4\" fill=\"#F29BB8\" stroke=\"#4B4453\" stroke-width=\"4.21\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M12 70 C12 50 34 42 54 44 C72 46 84 54 86 64 C88 76 76 86 54 86 C30 86 12 82 12 70 Z\" fill=\"#7D7486\" stroke=\"#4B4453\" stroke-width=\"4.21\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M30 56 Q38 52 46 54 M28 66 Q36 62 44 64\" fill=\"none\" stroke=\"#968DA0\" stroke-width=\"2.4\" stroke-linecap=\"round\" /><g id=\"pk-head\"><path d=\"M84 60 C90 58 98 62 98 66 C98 70 90 72 84 70 Z\" fill=\"#F29BB8\" stroke=\"#4B4453\" stroke-width=\"4.21\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><g id=\"pk-eye-r\"><circle cx=\"76\" cy=\"58\" r=\"2\" fill=\"#4B4453\" /><circle cx=\"76.6\" cy=\"57.4\" r=\"0.6\" fill=\"#FFFFFF\" /></g><path d=\"M78 70 Q81 72.5 84 71\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3.16\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><ellipse id=\"pk-shade-1\" cx=\"74\" cy=\"66\" rx=\"3\" ry=\"2\" fill=\"#F4A3B4\" opacity=\"0.7\" /></g><g id=\"pk-arm-r\"><path d=\"M64 82 C64 74 78 72 82 80 C84 86 80 92 72 92 C66 92 64 88 64 82 Z\" fill=\"#F29BB8\" stroke=\"#4B4453\" stroke-width=\"4.21\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M70 92 L70 86 M75 92 L75 85 M80 90 L79 84\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3.16\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></g></g></svg>",
+  "version": 1,
+  "names": {
+   "pl": "kret",
+   "en": "mole",
+   "de": "mole",
+   "fr": "mole",
+   "es": "mole",
+   "it": "mole",
+   "pt": "mole",
+   "nl": "mole",
+   "uk": "mole",
+   "cs": "mole",
+   "sk": "mole",
+   "sv": "mole",
+   "ro": "mole",
+   "hu": "mole",
+   "tr": "mole",
+   "ja": "mole",
+   "zh": "mole"
+  }
+ },
+ "krokus": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(50 50) scale(1.05) translate(-50 -57)\"><path d=\"M50 96 L50 62\" stroke=\"#5BB36A\" stroke-width=\"5\" stroke-linecap=\"round\" /><path d=\"M50 96 Q38 82 40 66 M50 96 Q62 82 60 66\" fill=\"none\" stroke=\"#5BB36A\" stroke-width=\"3\" stroke-linecap=\"round\" /><path d=\"M50 64 C36 60 32 36 40 18 Q46 30 50 24 Q54 30 60 18 C68 36 64 60 50 64 Z\" fill=\"#B79AD9\" stroke=\"#4B4453\" stroke-width=\"3.81\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M50 64 C44 52 44 36 50 24 C56 36 56 52 50 64 Z\" fill=\"#8E6CC0\" stroke=\"#4B4453\" stroke-width=\"2.86\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M50 40 L50 30 M47 38 L45 30 M53 38 L55 30\" stroke=\"#F6C945\" stroke-width=\"2.4\" stroke-linecap=\"round\" /></g></svg>",
+  "version": 1,
+  "names": {
+   "pl": "krokus",
+   "en": "crocus",
+   "de": "crocus",
+   "fr": "crocus",
+   "es": "crocus",
+   "it": "crocus",
+   "pt": "crocus",
+   "nl": "crocus",
+   "uk": "crocus",
+   "cs": "crocus",
+   "sk": "crocus",
+   "sv": "crocus",
+   "ro": "crocus",
+   "hu": "crocus",
+   "tr": "crocus",
+   "ja": "crocus",
+   "zh": "crocus"
+  }
+ },
  "krowa": {
   "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"kr-body\"><path d=\"M36 46 Q36 36 48 36 L76 36 Q88 36 88 50 L88 60 Q88 72 78 72 L44 72 Q36 72 36 62 Z\" /></clipPath></defs><g id=\"pk-tail\"><path d=\"M87 46 Q96 50 93 66\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"11\" stroke-linecap=\"round\" /><path d=\"M87 46 Q96 50 93 66\" fill=\"none\" stroke=\"#FAF7F0\" stroke-width=\"4\" stroke-linecap=\"round\" /><ellipse cx=\"93\" cy=\"69\" rx=\"4\" ry=\"5.5\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"3\" /></g><g stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g id=\"pk-leg-l\"><path d=\"M43 62 H52 V84 H43 Z\" fill=\"#FAF7F0\" /><path d=\"M43 83 H52 V87 Q52 90 49 90 H46 Q43 90 43 87 Z\" fill=\"#3A3A44\" /><path d=\"M55 62 H64 V84 H55 Z\" fill=\"#FAF7F0\" /><path d=\"M55 83 H64 V87 Q64 90 61 90 H58 Q55 90 55 87 Z\" fill=\"#3A3A44\" /></g><g id=\"pk-leg-r\"><path d=\"M69 62 H78 V84 H69 Z\" fill=\"#FAF7F0\" /><path d=\"M69 83 H78 V87 Q78 90 75 90 H72 Q69 90 69 87 Z\" fill=\"#3A3A44\" /><path d=\"M80 62 H89 V84 H80 Z\" fill=\"#FAF7F0\" /><path d=\"M80 83 H89 V87 Q89 90 86 90 H83 Q80 90 80 87 Z\" fill=\"#3A3A44\" /></g></g><path d=\"M36 46 Q36 36 48 36 L76 36 Q88 36 88 50 L88 60 Q88 72 78 72 L44 72 Q36 72 36 62 Z\" fill=\"#FAF7F0\" /><g clip-path=\"url(#kr-body)\" fill=\"#3A3A44\"><path d=\"M56 34 Q72 32 74 46 Q72 58 60 54 Q50 48 56 34 Z\" /><path d=\"M80 56 Q92 54 92 70 L78 74 Q74 62 80 56 Z\" /></g><path d=\"M36 46 Q36 36 48 36 L76 36 Q88 36 88 50 L88 60 Q88 72 78 72 L44 72 Q36 72 36 62 Z\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><g id=\"pk-head\"><g stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 32 Q10 30 10 20 Q19 20 24 31 Z\" fill=\"#F2E3B8\" /><path d=\"M32 32 Q42 30 42 20 Q33 20 28 31 Z\" fill=\"#F2E3B8\" /></g><g id=\"pk-ear-l\"><ellipse cx=\"8\" cy=\"42\" rx=\"9\" ry=\"5\" transform=\"rotate(-20 8 42)\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /></g><g id=\"pk-ear-r\"><ellipse cx=\"44\" cy=\"42\" rx=\"9\" ry=\"5\" transform=\"rotate(20 44 42)\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /></g><ellipse cx=\"26\" cy=\"46\" rx=\"19\" ry=\"18\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" /><path d=\"M16 32 Q26 24 36 32 Q30 38 26 36 Q20 38 16 32 Z\" fill=\"#3A3A44\" /><ellipse cx=\"26\" cy=\"57\" rx=\"12\" ry=\"8\" fill=\"#F8C8D8\" stroke=\"#4B4453\" stroke-width=\"3\" /><ellipse cx=\"22\" cy=\"56\" rx=\"1.6\" ry=\"2.2\" fill=\"#4B4453\" /><ellipse cx=\"30\" cy=\"56\" rx=\"1.6\" ry=\"2.2\" fill=\"#4B4453\" /><g id=\"pk-mouth\"><path d=\"M22 61 Q26 64 30 61\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"2.5\" stroke-linecap=\"round\" /></g><ellipse id=\"pk-shade-1\" cx=\"13\" cy=\"50\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /><ellipse id=\"pk-shade-2\" cx=\"39\" cy=\"50\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /><g id=\"pk-eye-l\"><circle cx=\"19\" cy=\"46\" r=\"3.8\" fill=\"#4B4453\" /><circle cx=\"20.3\" cy=\"44.7\" r=\"1.2\" fill=\"#FFFFFF\" /></g><g id=\"pk-eye-r\"><circle cx=\"33\" cy=\"46\" r=\"3.8\" fill=\"#4B4453\" /><circle cx=\"34.3\" cy=\"44.7\" r=\"1.2\" fill=\"#FFFFFF\" /></g></g></svg>",
   "version": 2,
@@ -485,6 +1014,75 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "tr": "İnek",
    "ja": "うし",
    "zh": "奶牛"
+  }
+ },
+ "kupka-lisci": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(50 50) scale(1.05) translate(-50 -77)\"><path d=\"M8 96 C10 80 26 66 50 64 C74 66 90 80 92 96 Z\" fill=\"#C2A692\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linejoin=\"round\" /><g transform=\"rotate(-12 22 88)\"><ellipse cx=\"22\" cy=\"88\" rx=\"13\" ry=\"6.5\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"2.5\" /><path d=\"M11 88 L33 88\" stroke=\"#4B4453\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.55\" /></g><g transform=\"rotate(6 46 90)\"><ellipse cx=\"46\" cy=\"90\" rx=\"13\" ry=\"6.5\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"2.5\" /><path d=\"M35 90 L57 90\" stroke=\"#4B4453\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.55\" /></g><g transform=\"rotate(14 72 88)\"><ellipse cx=\"72\" cy=\"88\" rx=\"13\" ry=\"6.5\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"2.5\" /><path d=\"M61 88 L83 88\" stroke=\"#4B4453\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.55\" /></g><g transform=\"rotate(-8 84 92)\"><ellipse cx=\"84\" cy=\"92\" rx=\"9\" ry=\"5\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"2.5\" /><path d=\"M77 92 L91 92\" stroke=\"#4B4453\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.55\" /></g><g transform=\"rotate(18 32 78)\"><ellipse cx=\"32\" cy=\"78\" rx=\"13\" ry=\"6.5\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"2.5\" /><path d=\"M21 78 L43 78\" stroke=\"#4B4453\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.55\" /></g><g transform=\"rotate(-16 58 78)\"><ellipse cx=\"58\" cy=\"78\" rx=\"13\" ry=\"6.5\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"2.5\" /><path d=\"M47 78 L69 78\" stroke=\"#4B4453\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.55\" /></g><g transform=\"rotate(30 76 79)\"><ellipse cx=\"76\" cy=\"79\" rx=\"10\" ry=\"5.5\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"2.5\" /><path d=\"M68 79 L84 79\" stroke=\"#4B4453\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.55\" /></g><g transform=\"rotate(-6 44 68)\"><ellipse cx=\"44\" cy=\"68\" rx=\"12\" ry=\"6\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"2.5\" /><path d=\"M34 68 L54 68\" stroke=\"#4B4453\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.55\" /></g><g transform=\"rotate(22 62 66)\"><ellipse cx=\"62\" cy=\"66\" rx=\"10\" ry=\"5.5\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"2.5\" /><path d=\"M54 66 L70 66\" stroke=\"#4B4453\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.55\" /></g><path d=\"M40 62 Q46 56 54 57 Q62 57 64 62 Q58 65 52 62 Q46 65 40 62 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></g></svg>",
+  "version": 1,
+  "names": {
+   "pl": "kupka liści",
+   "en": "pile of leaves",
+   "de": "pile of leaves",
+   "fr": "pile of leaves",
+   "es": "pile of leaves",
+   "it": "pile of leaves",
+   "pt": "pile of leaves",
+   "nl": "pile of leaves",
+   "uk": "pile of leaves",
+   "cs": "pile of leaves",
+   "sk": "pile of leaves",
+   "sv": "pile of leaves",
+   "ro": "pile of leaves",
+   "hu": "pile of leaves",
+   "tr": "pile of leaves",
+   "ja": "pile of leaves",
+   "zh": "pile of leaves"
+  }
+ },
+ "kurczatko-w-skorupce": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g id=\"pk-head\"><path d=\"M50 11 Q46 7 42 9\" fill=\"none\" stroke-width=\"3\" /><path d=\"M50 11 Q54 5 59 8\" fill=\"none\" stroke-width=\"3\" /><circle cx=\"50\" cy=\"40\" r=\"28\" fill=\"#F6C945\" /><path id=\"pk-shine-1\" d=\"M31 27 Q35 20 42 17\" fill=\"none\" stroke=\"#FBE08A\" stroke-width=\"4.5\" /><g id=\"pk-mouth\"><g id=\"pk-beak-bottom\"><path d=\"M57 50 Q50 60 43 50 L57 50 Z\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#F28C38\" stroke-width=\"3\" /></g><g id=\"pk-beak-top\"><path d=\"M55.55 49.44 L54.09 49.01 L52.73 48.73 L51.38 48.56 L49.98 48.50 L48.62 48.56 L47.23 48.74 L45.83 49.03 L44.45 49.44 L45.54 50.82 L46.59 51.90 L53.41 51.90 L54.69 50.55 Z\" fill=\"#F28C38\" stroke=\"none\" /><path d=\"M43 50 Q50 47 57 50\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></g></g><g id=\"pk-eye-l\" stroke=\"none\"><circle cx=\"40\" cy=\"45\" r=\"4.4\" fill=\"#4B4453\" /><circle cx=\"41.5\" cy=\"43.5\" r=\"1.4\" fill=\"#FFFFFF\" /></g><g id=\"pk-eye-r\" stroke=\"none\"><circle cx=\"60\" cy=\"45\" r=\"4.4\" fill=\"#4B4453\" /><circle cx=\"61.5\" cy=\"43.5\" r=\"1.4\" fill=\"#FFFFFF\" /></g><ellipse id=\"pk-shade-1\" cx=\"31\" cy=\"53\" rx=\"3.8\" ry=\"2.6\" fill=\"#F4A3B4\" opacity=\"0.7\" stroke=\"none\" /><ellipse id=\"pk-shade-2\" cx=\"69\" cy=\"53\" rx=\"3.8\" ry=\"2.6\" fill=\"#F4A3B4\" opacity=\"0.7\" stroke=\"none\" /></g><path d=\"M14 70 L25 60 L37 70 L50 60 L63 70 L75 60 L86 70 C90 86 72 93 50 93 C28 93 10 86 14 70Z\" fill=\"#FAF7F0\" /><g id=\"pk-arm-l\"><ellipse cx=\"20\" cy=\"65\" rx=\"6\" ry=\"9\" fill=\"#F6C945\" /></g><g id=\"pk-arm-r\"><ellipse cx=\"80\" cy=\"65\" rx=\"6\" ry=\"9\" fill=\"#F6C945\" /></g></g><path id=\"pk-shade-3\" d=\"M27 80 Q33 88 44 89\" fill=\"none\" stroke=\"#E4DCCB\" stroke-width=\"4\" stroke-linecap=\"round\" /></svg>",
+  "version": 2,
+  "names": {
+   "pl": "kurczątko w skorupce",
+   "en": "chick in eggshell",
+   "de": "Küken im Ei",
+   "fr": "poussin dans sa coquille",
+   "es": "pollito en el cascarón",
+   "it": "pulcino nel guscio",
+   "pt": "pintinho na casca",
+   "nl": "kuikentje in het eitje",
+   "uk": "курчатко в шкаралупці",
+   "cs": "kuřátko ve skořápce",
+   "sk": "kuriatko v škrupinke",
+   "sv": "kyckling i äggskal",
+   "ro": "puișor în coajă de ou",
+   "hu": "csibe a tojáshéjban",
+   "tr": "yumurtadan çıkan civciv",
+   "ja": "たまごのひよこ",
+   "zh": "蛋壳里的小鸡"
+  }
+ },
+ "kwiat-jabloni": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"50\" cy=\"31.45\" rx=\"17.22\" ry=\"21.32\" fill=\"#FFFCF6\" stroke=\"#4B4453\" stroke-width=\"4\" transform=\"rotate(0 50 54)\" /><ellipse cx=\"50\" cy=\"38.42\" rx=\"8.2\" ry=\"9.02\" fill=\"#F8CADA\" transform=\"rotate(0 50 54)\" /><ellipse cx=\"50\" cy=\"31.45\" rx=\"17.22\" ry=\"21.32\" fill=\"#FFFCF6\" stroke=\"#4B4453\" stroke-width=\"4\" transform=\"rotate(72 50 54)\" /><ellipse cx=\"50\" cy=\"38.42\" rx=\"8.2\" ry=\"9.02\" fill=\"#F8CADA\" transform=\"rotate(72 50 54)\" /><ellipse cx=\"50\" cy=\"31.45\" rx=\"17.22\" ry=\"21.32\" fill=\"#FFFCF6\" stroke=\"#4B4453\" stroke-width=\"4\" transform=\"rotate(144 50 54)\" /><ellipse cx=\"50\" cy=\"38.42\" rx=\"8.2\" ry=\"9.02\" fill=\"#F8CADA\" transform=\"rotate(144 50 54)\" /><ellipse cx=\"50\" cy=\"31.45\" rx=\"17.22\" ry=\"21.32\" fill=\"#FFFCF6\" stroke=\"#4B4453\" stroke-width=\"4\" transform=\"rotate(216 50 54)\" /><ellipse cx=\"50\" cy=\"38.42\" rx=\"8.2\" ry=\"9.02\" fill=\"#F8CADA\" transform=\"rotate(216 50 54)\" /><ellipse cx=\"50\" cy=\"31.45\" rx=\"17.22\" ry=\"21.32\" fill=\"#FFFCF6\" stroke=\"#4B4453\" stroke-width=\"4\" transform=\"rotate(288 50 54)\" /><ellipse cx=\"50\" cy=\"38.42\" rx=\"8.2\" ry=\"9.02\" fill=\"#F8CADA\" transform=\"rotate(288 50 54)\" /><circle cx=\"50\" cy=\"54\" r=\"9.84\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"2.8\" /><circle cx=\"54.21\" cy=\"42.44\" r=\"2.87\" fill=\"#F2A93B\" /><circle cx=\"62.29\" cy=\"54.43\" r=\"2.87\" fill=\"#F2A93B\" /><circle cx=\"53.39\" cy=\"65.82\" r=\"2.87\" fill=\"#F2A93B\" /><circle cx=\"39.8\" cy=\"60.88\" r=\"2.87\" fill=\"#F2A93B\" /><circle cx=\"40.31\" cy=\"46.43\" r=\"2.87\" fill=\"#F2A93B\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "kwiat jabłoni",
+   "en": "apple blossom",
+   "de": "apple blossom",
+   "fr": "apple blossom",
+   "es": "apple blossom",
+   "it": "apple blossom",
+   "pt": "apple blossom",
+   "nl": "apple blossom",
+   "uk": "apple blossom",
+   "cs": "apple blossom",
+   "sk": "apple blossom",
+   "sv": "apple blossom",
+   "ro": "apple blossom",
+   "hu": "apple blossom",
+   "tr": "apple blossom",
+   "ja": "apple blossom",
+   "zh": "apple blossom"
   }
  },
  "ladybug": {
@@ -556,6 +1154,121 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "zh": "台灯"
   }
  },
+ "lis-polarny-zima": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g id=\"pk-tail\"><path d=\"M42 89 C24 94 8 84 8 67 C8 53 18 45 26 50 C32 55 28 64 32 73 C34 78 38 79 44 78 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-1\" d=\"M13 64 Q14 57 19 54\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linecap=\"round\" /><path id=\"pk-shade-1\" d=\"M14 76 Q19 85 30 86\" fill=\"none\" stroke=\"#D3DCE8\" stroke-width=\"3\" stroke-linecap=\"round\" /></g><path d=\"M48 50 C36 55 28 67 29 80 Q29 90 38 90 L68 90 Q75 90 75 83 C75 70 72 58 66 50 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shade-2\" d=\"M60 60 Q66 66 64 72 M38 62 Q35 67 36 72\" fill=\"none\" stroke=\"#D3DCE8\" stroke-width=\"3\" stroke-linecap=\"round\" /><path d=\"M33 86 C31 76 37 70 46 72\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" /><ellipse cx=\"41\" cy=\"89\" rx=\"7\" ry=\"4\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"3\" /><g id=\"pk-leg-l\"><path d=\"M51 66 C50 76 50 82 51 87 Q51 93 57 93 Q63 93 63 88 C62.6 82 61 72 59 64 Z\" fill=\"#FAF7F0\" /><path d=\"M51 74 C50 80 50 84 51 87 Q51 93 57 93 Q63 93 63 88 C62.7 84 62.5 81 62.2 78\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-leg-r\"><path d=\"M61 66 C60 76 60 82 61 87 Q61 93 67 93 Q73 93 73 88 C72.6 82 71 72 69 64 Z\" fill=\"#FAF7F0\" /><path d=\"M61 74 C60 80 60 84 61 87 Q61 93 67 93 Q73 93 73 88 C72.7 84 72.5 81 72.2 78\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-head\"><g id=\"pk-ear-l\"><path d=\"M42 30 C40 20 44 12 50 12 C55 13 57 19 56 26 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M46 25 C45 20 47 17 50 17 C52 18 53 21 52 24 Z\" fill=\"#F4A3B4\" /></g><g id=\"pk-ear-r\"><path d=\"M60 22 C60 14 64 9 70 10 C75 12 76 18 72 26 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M64 20 C64 16 66 14 69 14.5 C71.5 15.5 71.5 18 70 22 Z\" fill=\"#F4A3B4\" /></g><path d=\"M58 19 C70 19 77 26 79 33 C84 33 91 37 91 43 C91 50 85 54 77 54 C70 56 50 57 44 50 C38 44 40 30 46 24 C49 21 53 19 58 19 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-2\" d=\"M46 32 Q48 26 53 24\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linecap=\"round\" /><ellipse id=\"pk-shade-3\" cx=\"51\" cy=\"45\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /><ellipse id=\"pk-shade-4\" cx=\"67\" cy=\"46\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /><g id=\"pk-eye-l\"><circle cx=\"57\" cy=\"37\" r=\"3.8\" fill=\"#4B4453\" /><circle cx=\"58.33\" cy=\"35.67\" r=\"1.22\" fill=\"#FFFFFF\" /></g><g id=\"pk-eye-r\"><circle cx=\"71\" cy=\"37\" r=\"3.8\" fill=\"#4B4453\" /><circle cx=\"72.33\" cy=\"35.67\" r=\"1.22\" fill=\"#FFFFFF\" /></g><ellipse cx=\"88.5\" cy=\"41.5\" rx=\"3.4\" ry=\"2.8\" fill=\"#4B4453\" /><g id=\"pk-mouth\"><path d=\"M74.5 46.5 Q78.5 51.3 82.5 46.5\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" /></g></g></svg>",
+  "version": 3,
+  "names": {
+   "pl": "lis polarny zimą",
+   "en": "Arctic fox in winter",
+   "de": "Arctic fox in winter",
+   "fr": "Arctic fox in winter",
+   "es": "Arctic fox in winter",
+   "it": "Arctic fox in winter",
+   "pt": "Arctic fox in winter",
+   "nl": "Arctic fox in winter",
+   "uk": "Arctic fox in winter",
+   "cs": "Arctic fox in winter",
+   "sk": "Arctic fox in winter",
+   "sv": "Arctic fox in winter",
+   "ro": "Arctic fox in winter",
+   "hu": "Arctic fox in winter",
+   "tr": "Arctic fox in winter",
+   "ja": "Arctic fox in winter",
+   "zh": "Arctic fox in winter"
+  }
+ },
+ "lisc-jesienny": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 70 L50 90\" stroke=\"#4B4453\" stroke-width=\"11\" stroke-linecap=\"round\" fill=\"none\" /><path d=\"M50 70 L50 90\" stroke=\"#9A6B4A\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\" /><path d=\"M50 10 L58 26 L70 21 L67 42 L88 38 L80 54 L87 66 L60 66 L54 76 L46 76 L40 66 L13 66 L20 54 L12 38 L33 42 L30 21 L42 26 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M50 74 L50 28 M50 62 L72 48 M50 62 L28 48 M50 50 L58 38 M50 50 L42 38\" fill=\"none\" stroke=\"#C96A1E\" stroke-width=\"3\" stroke-linecap=\"round\" /><path id=\"pk-shine-1\" d=\"M40 37 L40 32\" stroke=\"#F7BA88\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\" /></svg>",
+  "version": 2,
+  "names": {
+   "pl": "liść jesienny",
+   "en": "autumn leaf",
+   "de": "Herbstblatt",
+   "fr": "feuille d'automne",
+   "es": "hoja de otoño",
+   "it": "foglia d'autunno",
+   "pt": "folha de outono",
+   "nl": "herfstblad",
+   "uk": "осіннє листя",
+   "cs": "podzimní list",
+   "sk": "jesenný list",
+   "sv": "höstlöv",
+   "ro": "frunză de toamnă",
+   "hu": "őszi falevél",
+   "tr": "sonbahar yaprağı",
+   "ja": "秋の葉っぱ",
+   "zh": "秋叶"
+  }
+ },
+ "lyzwa": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(4 0)\" stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"><path d=\"M10 70 Q9 83 20 83 L86 83\" stroke-width=\"11\" /><path d=\"M28 68 L28 83 M68 68 L68 83\" stroke-width=\"11\" /><path d=\"M10 70 Q9 83 20 83 L86 83\" stroke=\"#4A90D9\" stroke-width=\"4\" /><path d=\"M28 68 L28 83 M68 68 L68 83\" stroke=\"#4A90D9\" stroke-width=\"4\" /><rect x=\"14\" y=\"62\" width=\"64\" height=\"9\" rx=\"4.5\" fill=\"#A3A7AE\" stroke-width=\"4\" /><path d=\"M50 12 L72 12 Q78 12 78 18 L78 56 Q78 64 70 64 L22 64 Q13 64 13 56 Q13 48 24 46 Q46 42 48 28 L48 18 Q48 12 54 12 Z\" fill=\"#FAF7F0\" stroke-width=\"4\" /><path d=\"M20 51 Q22 58 30 58\" stroke=\"#E3DCCB\" stroke-width=\"4\" id=\"pk-shade-1\" /><path d=\"M54 20 L54 30\" stroke=\"#FFFFFF\" stroke-width=\"4\" id=\"pk-shine-1\" /><circle cx=\"63\" cy=\"40\" r=\"7.5\" fill=\"#4A90D9\" stroke-width=\"3\" /><circle cx=\"63\" cy=\"40\" r=\"2.5\" fill=\"#FAF7F0\" stroke-width=\"0\" /></g></svg>",
+  "version": 1,
+  "names": {
+   "pl": "łyżwa",
+   "en": "ice skate",
+   "de": "Schlittschuh",
+   "fr": "patin à glace",
+   "es": "patín de hielo",
+   "it": "pattino da ghiaccio",
+   "pt": "patim de gelo",
+   "nl": "schaats",
+   "uk": "ковзан",
+   "cs": "brusle",
+   "sk": "korčuľa",
+   "sv": "skridsko",
+   "ro": "patină",
+   "hu": "korcsolya",
+   "tr": "buz pateni",
+   "ja": "スケート靴",
+   "zh": "冰鞋"
+  }
+ },
+ "mitten": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M30 74 V30 C30 16 40 8 52 8 C64 8 74 16 74 30 V74 Z\" fill=\"#9B6BC9\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M31 50 C24 46 16 40 14 32 C12 24 20 20 26 24 C30 28 31 34 31 40\" fill=\"#9B6BC9\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M40 40 L46 46 L52 40 L58 46 L64 40\" fill=\"none\" stroke=\"#CDB5E4\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><rect x=\"26\" y=\"70\" width=\"52\" height=\"20\" rx=\"8\" fill=\"#CDB5E4\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "rękawiczka",
+   "en": "mitten",
+   "de": "Handschuh",
+   "fr": "moufle",
+   "es": "manopla",
+   "it": "muffola",
+   "pt": "luva",
+   "nl": "want",
+   "uk": "рукавичка",
+   "cs": "rukavička",
+   "sk": "rukavička",
+   "sv": "vante",
+   "ro": "mănușă",
+   "hu": "kesztyű",
+   "tr": "eldiven",
+   "ja": "てぶくろ",
+   "zh": "手套"
+  }
+ },
+ "muchomor": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"mu-cap\"><path d=\"M9 52C9 26 28 10 50 10C72 10 91 26 91 52Q50 62 9 52Z\" /></clipPath></defs><path d=\"M35 48C38 66 34 80 24 88Q50 95 76 88C66 80 62 66 65 48Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shade-1\" d=\"M60 62C60 72 64 80 70 85\" fill=\"none\" stroke=\"#E3DCCB\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M9 52C9 26 28 10 50 10C72 10 91 26 91 52Q50 62 9 52Z\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g clip-path=\"url(#mu-cap)\" fill=\"#FAF7F0\"><ellipse cx=\"52\" cy=\"23\" rx=\"7.5\" ry=\"5.5\" /><ellipse cx=\"27\" cy=\"42\" rx=\"6\" ry=\"4.5\" /><ellipse cx=\"74\" cy=\"36\" rx=\"6.5\" ry=\"5\" /><ellipse cx=\"52\" cy=\"45\" rx=\"6\" ry=\"4.5\" /></g><path id=\"pk-shine-1\" d=\"M21 33C24 27 29 22 34 19\" fill=\"none\" stroke=\"#EE8F8A\" stroke-width=\"4\" stroke-linecap=\"round\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "muchomor",
+   "en": "fly agaric",
+   "de": "Fliegenpilz",
+   "fr": "amanite tue-mouches",
+   "es": "matamoscas",
+   "it": "amanita muscaria",
+   "pt": "cogumelo vermelho",
+   "nl": "vliegenzwam",
+   "uk": "мухомор",
+   "cs": "muchomůrka",
+   "sk": "muchotrávka",
+   "sv": "röd flugsvamp",
+   "ro": "burete pestriț",
+   "hu": "légyölő galóca",
+   "tr": "kırmızı mantar",
+   "ja": "ベニテングタケ",
+   "zh": "毒蝇伞"
+  }
+ },
  "mushroom": {
   "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M34 54 H66 C72 66 72 82 66 90 C63 94 58 95 50 95 C42 95 37 94 34 90 C28 82 28 66 34 54 Z\" fill=\"#F1E6D2\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M60 62 C63 72 63 82 60 89\" fill=\"none\" stroke=\"#D4CAB9\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M10 56 C10 30 28 12 50 12 C72 12 90 30 90 56 C90 62 86 64 80 64 H20 C14 64 10 62 10 56 Z\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-1\" d=\"M22 40 C26 29 34 22 44 19\" fill=\"none\" stroke=\"#BD9F89\" stroke-width=\"5\" stroke-linecap=\"round\" /></svg>",
   "version": 3,
@@ -577,6 +1290,52 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "tr": "mantar",
    "ja": "きのこ",
    "zh": "蘑菇"
+  }
+ },
+ "narty": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 44 L66 44 Q80 44 90 30\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M10 70 L66 70 Q80 70 90 56\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M10 44 L66 44 Q80 44 90 30\" fill=\"none\" stroke=\"#E5534B\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M10 70 L66 70 Q80 70 90 56\" fill=\"none\" stroke=\"#4A90D9\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M22 44 L26 44 M34 44 L38 44 M58 44 L62 44\" fill=\"none\" stroke=\"#FAF7F0\" stroke-width=\"9\" stroke-linecap=\"butt\" /><path d=\"M22 70 L26 70 M34 70 L38 70 M58 70 L62 70\" fill=\"none\" stroke=\"#FAF7F0\" stroke-width=\"9\" stroke-linecap=\"butt\" /><rect x=\"40\" y=\"34\" width=\"14\" height=\"9\" rx=\"4\" fill=\"#C2A692\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linejoin=\"round\" /><rect x=\"40\" y=\"60\" width=\"14\" height=\"9\" rx=\"4\" fill=\"#C2A692\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linejoin=\"round\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "narty",
+   "en": "skis",
+   "de": "Ski",
+   "fr": "skis",
+   "es": "esquís",
+   "it": "sci",
+   "pt": "esquis",
+   "nl": "ski's",
+   "uk": "лижі",
+   "cs": "lyže",
+   "sk": "lyže",
+   "sv": "skidor",
+   "ro": "schiuri",
+   "hu": "síléc",
+   "tr": "kayak takımı",
+   "ja": "スキー板",
+   "zh": "滑雪板"
+  }
+ },
+ "owl": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M22 14 L36 24 C44 22 56 22 64 24 L78 14 C82 28 84 40 84 54 C84 76 70 92 50 92 C30 92 16 76 16 54 C16 40 18 28 22 14 Z\" fill=\"#9A6B4A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"50\" cy=\"72\" rx=\"20\" ry=\"17\" fill=\"#CDB5A5\" /><path id=\"pk-shine-1\" d=\"M24 40 C26 32 30 27 35 24\" fill=\"none\" stroke=\"#BD9F89\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M42 66 Q45 69 48 66 M52 66 Q55 69 58 66 M46 76 Q49 79 52 76 M40 76 Q42 78 44 76 M56 76 Q58 78 60 76\" stroke=\"#A47A5C\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><g id=\"pk-arm-l\"><g id=\"pk-arm-l-tip\"><path d=\"M14 66 C9 74 13 82 23 84 C26 78 26 72 23 66 Z\" fill=\"#875E41\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M15 74 C17 78 19 80 22 81\" fill=\"none\" stroke=\"#6F4D35\" stroke-width=\"2.5\" stroke-linecap=\"round\" /></g><path d=\"M21 48 C11 54 9 64 12 72 C17 75 23 70 24 63 C25 57 24 51 21 48 Z\" fill=\"#875E41\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-arm-r\"><g id=\"pk-arm-r-tip\"><path d=\"M86 66 C91 74 87 82 77 84 C74 78 74 72 77 66 Z\" fill=\"#875E41\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M85 74 C83 78 81 80 78 81\" fill=\"none\" stroke=\"#6F4D35\" stroke-width=\"2.5\" stroke-linecap=\"round\" /></g><path d=\"M79 48 C89 54 91 64 88 72 C83 75 77 70 76 63 C75 57 76 51 79 48 Z\" fill=\"#875E41\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-head\"><g id=\"pk-eye-l\"><circle cx=\"37\" cy=\"42\" r=\"12\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-eye-r\"><circle cx=\"63\" cy=\"42\" r=\"12\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-eye-l-2\"><circle cx=\"38\" cy=\"43\" r=\"6.5\" fill=\"#4B4453\" /></g><g id=\"pk-eye-r-2\"><circle cx=\"62\" cy=\"43\" r=\"6.5\" fill=\"#4B4453\" /></g><g id=\"pk-eye-l-3\"><circle cx=\"40.5\" cy=\"40.5\" r=\"2.2\" fill=\"#FFFFFF\" /></g><g id=\"pk-eye-r-3\"><circle cx=\"64.5\" cy=\"40.5\" r=\"2.2\" fill=\"#FFFFFF\" /></g><ellipse cx=\"28\" cy=\"58\" rx=\"3.6\" ry=\"2.52\" fill=\"#F4A3B4\" opacity=\"0.7\" /><ellipse cx=\"72\" cy=\"58\" rx=\"3.6\" ry=\"2.52\" fill=\"#F4A3B4\" opacity=\"0.7\" /><g id=\"pk-mouth\"><g id=\"pk-beak-bottom\"><path d=\"M52.5 56 L50 60 L47.5 56 L52.5 56 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-beak-top\"><path d=\"M53.30 54.72 L55 52 L45 52 L46.71 54.73 L47.11 54.55 L47.55 54.50 L47.98 54.58 L48.37 54.78 L48.77 55.21 L50 57.17 L51.23 55.21 L51.63 54.78 L52.02 54.58 L52.45 54.50 L52.89 54.55 Z\" fill=\"#F28C38\" /><path d=\"M47.5 56 L45 52 L55 52 L52.5 56\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></g></g></g><path d=\"M40 92 V96 M60 92 V96\" stroke=\"#F28C38\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></svg>",
+  "version": 6,
+  "names": {
+   "pl": "sowa",
+   "en": "owl",
+   "de": "Eule",
+   "fr": "hibou",
+   "es": "búho",
+   "it": "gufo",
+   "pt": "coruja",
+   "nl": "uil",
+   "uk": "сова",
+   "cs": "sova",
+   "sk": "sova",
+   "sv": "uggla",
+   "ro": "bufniță",
+   "hu": "bagoly",
+   "tr": "baykuş",
+   "ja": "ふくろう",
+   "zh": "猫头鹰"
   }
  },
  "party-hat": {
@@ -648,6 +1407,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "zh": "小猪"
   }
  },
+ "pumpkin": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M48 28 C48 20 50 14 56 10 L62 14 C58 18 56 22 56 28 Z\" fill=\"#5BB36A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"30\" cy=\"60\" rx=\"22\" ry=\"30\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"70\" cy=\"60\" rx=\"22\" ry=\"30\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"50\" cy=\"60\" rx=\"20\" ry=\"32\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-1\" d=\"M18 50 C18 42 22 38 26 36\" fill=\"none\" stroke=\"#F8C092\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M40 40 C38 52 38 70 40 82 M60 40 C62 52 62 70 60 82\" fill=\"none\" stroke=\"#CE7730\" stroke-width=\"3\" stroke-linecap=\"round\" /></svg>",
+  "version": 3,
+  "names": {
+   "pl": "dynia",
+   "en": "pumpkin",
+   "de": "Kürbis",
+   "fr": "citrouille",
+   "es": "calabaza",
+   "it": "zucca",
+   "pt": "abóbora",
+   "nl": "pompoen",
+   "uk": "гарбуз",
+   "cs": "dýně",
+   "sk": "tekvica",
+   "sv": "pumpa",
+   "ro": "dovleac",
+   "hu": "sütőtök",
+   "tr": "balkabağı",
+   "ja": "かぼちゃ",
+   "zh": "南瓜"
+  }
+ },
  "rainbow": {
   "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M26 68 A24 24 0 0 1 74 68\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"38\" /><path d=\"M14 68 A36 36 0 0 1 86 68\" fill=\"none\" stroke=\"#E5534B\" stroke-width=\"10.6\" /><path d=\"M22 68 A28 28 0 0 1 78 68\" fill=\"none\" stroke=\"#F28C38\" stroke-width=\"6.6\" /><path d=\"M28 68 A22 22 0 0 1 72 68\" fill=\"none\" stroke=\"#F6C945\" stroke-width=\"6.6\" /><path d=\"M34 68 A16 16 0 0 1 66 68\" fill=\"none\" stroke=\"#5BB36A\" stroke-width=\"6.6\" /><path d=\"M40 68 A10 10 0 0 1 60 68\" fill=\"none\" stroke=\"#4A90D9\" stroke-width=\"6.6\" /><path d=\"M9 68 A41 41 0 0 1 91 68 L81 68 A31 31 0 0 0 19 68 Z\" fill=\"#E5534B\" /><path d=\"M5 82 C0 82 0 72 7 71 C8 63 18 61 21 67 C28 63 37 68 34 74 C40 75 39 82 34 82 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path d=\"M65 82 C60 82 60 72 67 71 C68 63 78 61 81 67 C88 63 97 68 94 74 C100 75 99 82 94 82 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /></svg>",
   "version": 1,
@@ -669,6 +1451,98 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "tr": "gökkuşağı",
    "ja": "にじ",
    "zh": "彩虹"
+  }
+ },
+ "sanki": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M82 40 Q66 10 40 42\" stroke=\"#4B4453\" stroke-width=\"8\" /><path d=\"M82 40 Q66 10 40 42\" stroke=\"#F7E3B8\" stroke-width=\"3\" /><path d=\"M26 52 L26 78 M62 52 L62 78\" stroke=\"#4B4453\" stroke-width=\"11\" /><path d=\"M26 52 L26 78 M62 52 L62 78\" stroke=\"#9A6B4A\" stroke-width=\"4\" /><path d=\"M10 80 L62 80 Q84 80 89 62 Q91 48 82 40\" stroke=\"#4B4453\" stroke-width=\"13\" /><path d=\"M10 80 L62 80 Q84 80 89 62 Q91 48 82 40\" stroke=\"#9A6B4A\" stroke-width=\"6\" /><rect x=\"14\" y=\"40\" width=\"62\" height=\"16\" rx=\"8\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"4\" /><path id=\"pk-shine-1\" d=\"M22 46 L44 46\" stroke=\"#EE8F8A\" stroke-width=\"4\" /></g></svg>",
+  "version": 1,
+  "names": {
+   "pl": "sanki",
+   "en": "Sled",
+   "de": "Schlitten",
+   "fr": "Luge",
+   "es": "Trineo",
+   "it": "Slittino",
+   "pt": "Trenó",
+   "nl": "Slee",
+   "uk": "Санки",
+   "cs": "Sáňky",
+   "sk": "Sánky",
+   "sv": "Pulka",
+   "ro": "Sanie",
+   "hu": "Szánkó",
+   "tr": "Kızak",
+   "ja": "そり",
+   "zh": "雪橇"
+  }
+ },
+ "sarna": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"sr-b\"><path d=\"M22 44 Q22 31 38 31 Q56 30 66 34 Q75 38 74 47 Q73 57 61 58 L35 58 Q22 57 22 44 Z\" /></clipPath></defs><path d=\"M6 93 Q50 89 94 93\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" /><g id=\"pk-leg-l\"><path d=\"M31 52 L28 72 L31 89\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M31 52 L28 72 L31 89\" fill=\"none\" stroke=\"#8C7563\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M28.4 92 L29.4 88.4 L33.4 88.4 L34 92 Z\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g id=\"pk-arm-l\"><path d=\"M64 52 L66 72 L65 89\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M64 52 L66 72 L65 89\" fill=\"none\" stroke=\"#8C7563\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M62.4 92 L63.4 88.4 L67.4 88.4 L68 92 Z\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M22 44 Q22 31 38 31 Q56 30 66 34 Q75 38 74 47 Q73 57 61 58 L35 58 Q22 57 22 44 Z\" fill=\"#A38B78\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g clip-path=\"url(#sr-b)\"><ellipse cx=\"50\" cy=\"62\" rx=\"22\" ry=\"7\" fill=\"#CDBBA8\" /><ellipse cx=\"22\" cy=\"42\" rx=\"6.5\" ry=\"10\" fill=\"#FAF7F0\" /></g><path d=\"M22 44 Q22 31 38 31 Q56 30 66 34 Q75 38 74 47 Q73 57 61 58 L35 58 Q22 57 22 44 Z\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-1\" d=\"M32 36 Q40 33 50 33\" fill=\"none\" stroke=\"#C2AE9C\" stroke-width=\"3.5\" stroke-linecap=\"round\" /><g id=\"pk-leg-r\"><path d=\"M37 54 L34 73 L38 89\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M37 54 L34 73 L38 89\" fill=\"none\" stroke=\"#A38B78\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M35.4 92 L36.4 88.4 L40.4 88.4 L41 92 Z\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g id=\"pk-arm-r\"><path d=\"M59 54 L60 73 L58 89\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M59 54 L60 73 L58 89\" fill=\"none\" stroke=\"#A38B78\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M55.4 92 L56.4 88.4 L60.4 88.4 L61 92 Z\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M64 42 Q70 32 76 22\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"16\" stroke-linecap=\"round\" /><path d=\"M64 42 Q70 32 76 22\" fill=\"none\" stroke=\"#A38B78\" stroke-width=\"10\" stroke-linecap=\"round\" /><g id=\"pk-head\"><g id=\"pk-ear-l\"><path d=\"M73 14 Q64 9 63 2 Q71 3 77 11 Z\" fill=\"#A38B78\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M71.5 11 Q67 7.5 66 4.6\" fill=\"none\" stroke=\"#E8D8C8\" stroke-width=\"2.4\" stroke-linecap=\"round\" /></g><g id=\"pk-ear-r\"><path d=\"M78 12 Q76 4 80 0.5 Q84 6 81.5 13 Z\" fill=\"#8C7563\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-mouth\"><path d=\"M71 14 Q78 8.5 85 13.5 L93 21 Q95 26 89.5 27 Q81 27.5 75 23 Q69 19 71 14 Z\" fill=\"#A38B78\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><path d=\"M86 25.6 Q83 27 80 25.5\" fill=\"none\" stroke=\"#FAF7F0\" stroke-width=\"2.6\" stroke-linecap=\"round\" /><ellipse cx=\"91.6\" cy=\"22.4\" rx=\"2.8\" ry=\"2.4\" fill=\"#3A3A44\" /><g id=\"pk-eye-r\"><circle cx=\"80\" cy=\"15.6\" r=\"2.9\" fill=\"#4B4453\" /><circle cx=\"81\" cy=\"14.6\" r=\"0.95\" fill=\"#FFFFFF\" /></g><ellipse id=\"pk-shade-1\" cx=\"82\" cy=\"20.4\" rx=\"2.6\" ry=\"1.8\" fill=\"#F4A3B4\" opacity=\"0.7\" /></g></svg>",
+  "version": 2,
+  "names": {
+   "pl": "sarna",
+   "en": "roe deer",
+   "de": "roe deer",
+   "fr": "roe deer",
+   "es": "roe deer",
+   "it": "roe deer",
+   "pt": "roe deer",
+   "nl": "roe deer",
+   "uk": "roe deer",
+   "cs": "roe deer",
+   "sk": "roe deer",
+   "sv": "roe deer",
+   "ro": "roe deer",
+   "hu": "roe deer",
+   "tr": "roe deer",
+   "ja": "roe deer",
+   "zh": "roe deer"
+  }
+ },
+ "scarf": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M52 48 L72 44 L80 82 L62 86 Z\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M58 62 L75 58 M60 72 L77 69\" fill=\"none\" stroke=\"#F2A9A5\" stroke-width=\"5\" stroke-linecap=\"round\" /><path d=\"M65 87 L66 93 M71 86 L72 92 M77 84 L78 90\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M10 16 C18 40 82 40 90 16 L90 30 C82 58 18 58 10 30 Z\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M30 38 L30 46 M50 41 L50 50 M70 38 L70 46\" fill=\"none\" stroke=\"#F2A9A5\" stroke-width=\"5\" stroke-linecap=\"round\" /><path d=\"M36 44 L54 46 L46 88 L28 84 Z\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M34 62 L51 65 M32 74 L49 77\" fill=\"none\" stroke=\"#F2A9A5\" stroke-width=\"5\" stroke-linecap=\"round\" /><path d=\"M30 85 L29 91 M36 87 L35 93 M42 88 L41 94\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "szalik",
+   "en": "scarf",
+   "de": "Schal",
+   "fr": "écharpe",
+   "es": "bufanda",
+   "it": "sciarpa",
+   "pt": "cachecol",
+   "nl": "sjaal",
+   "uk": "шалик",
+   "cs": "šála",
+   "sk": "šál",
+   "sv": "halsduk",
+   "ro": "fular",
+   "hu": "sál",
+   "tr": "atkı",
+   "ja": "マフラー",
+   "zh": "围巾"
+  }
+ },
+ "sikora-bogatka": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"sb-b\"><ellipse cx=\"46\" cy=\"62\" rx=\"25\" ry=\"18.5\" /></clipPath><clipPath id=\"sb-h\"><circle cx=\"66\" cy=\"40\" r=\"16\" /></clipPath></defs><g id=\"pk-tail\"><path d=\"M30 60 L10 71.6 Q8 78.6 13 80.6 L34 71 Z\" fill=\"#86A9CF\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-leg-l\"><path d=\"M42 74 L41 87 M36 88 L47 88\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-leg-r\"><path d=\"M53 74 L54 87 M49 88 L60 88\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><ellipse cx=\"46\" cy=\"62\" rx=\"25\" ry=\"18.5\" fill=\"#A9C46C\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g clip-path=\"url(#sb-b)\"><ellipse cx=\"57\" cy=\"72\" rx=\"21\" ry=\"13\" fill=\"#F6C945\" /><ellipse cx=\"68\" cy=\"50\" rx=\"9\" ry=\"7\" fill=\"#3A3A44\" /><path d=\"M66 55 Q63 66 57 80\" fill=\"none\" stroke=\"#3A3A44\" stroke-width=\"6\" stroke-linecap=\"round\" /></g><ellipse cx=\"46\" cy=\"62\" rx=\"25\" ry=\"18.5\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-1\" d=\"M31 54 Q35 49 42 48\" fill=\"none\" stroke=\"#CBDDA6\" stroke-width=\"4\" stroke-linecap=\"round\" /><g id=\"pk-arm-r\"><path d=\"M58 57 Q48 51 37 56 Q29 61 24 69 Q40 72 52 68 Q60 64 58 57 Z\" fill=\"#86A9CF\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M50 56 Q40 54 32 60\" fill=\"none\" stroke=\"#FAF7F0\" stroke-width=\"3\" stroke-linecap=\"round\" /></g><g id=\"pk-head\"><g id=\"pk-mouth\"><g id=\"pk-beak-bottom\"><path d=\"M95 40.5 L78 45.5 L78 40.5 L95 40.5 Z\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-beak-top\"><path d=\"M92.34 39.72 L86.75 38.07 L78 35.50 L78 39 L78.44 39.06 L78.83 39.25 L79.16 39.55 L79.39 39.93 L79.50 40.50 L79.50 42.40 L83.22 42.40 Z\" fill=\"#3A3A44\" /><path d=\"M78 40.5 L78 35.5 L95 40.5\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></g></g><circle cx=\"66\" cy=\"40\" r=\"16\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g clip-path=\"url(#sb-h)\"><ellipse cx=\"67\" cy=\"45\" rx=\"10\" ry=\"7.5\" fill=\"#FAF7F0\" /></g><circle cx=\"66\" cy=\"40\" r=\"16\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g id=\"pk-eye-r\"><circle cx=\"71\" cy=\"38\" r=\"3.8\" fill=\"#4B4453\" /><circle cx=\"72.3\" cy=\"36.7\" r=\"1.2\" fill=\"#FFFFFF\" /></g><ellipse id=\"pk-shade-1\" cx=\"66\" cy=\"47\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /></g></svg>",
+  "version": 2,
+  "names": {
+   "pl": "sikora bogatka",
+   "en": "great tit",
+   "de": "great tit",
+   "fr": "great tit",
+   "es": "great tit",
+   "it": "great tit",
+   "pt": "great tit",
+   "nl": "great tit",
+   "uk": "great tit",
+   "cs": "great tit",
+   "sk": "great tit",
+   "sv": "great tit",
+   "ro": "great tit",
+   "hu": "great tit",
+   "tr": "great tit",
+   "ja": "great tit",
+   "zh": "great tit"
   }
  },
  "snail": {
@@ -694,6 +1568,98 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "zh": "蜗牛"
   }
  },
+ "snowflake": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(0 50 50)\" /><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(60 50 50)\" /><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(120 50 50)\" /><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(180 50 50)\" /><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(240 50 50)\" /><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(300 50 50)\" /><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4A90D9\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(0 50 50)\" /><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4A90D9\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(60 50 50)\" /><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4A90D9\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(120 50 50)\" /><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4A90D9\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(180 50 50)\" /><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4A90D9\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(240 50 50)\" /><path d=\"M50 50 V10 M50 24 L40 16 M50 24 L60 16\" fill=\"none\" stroke=\"#4A90D9\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(300 50 50)\" /></g><circle cx=\"50\" cy=\"50\" r=\"9\" fill=\"#4A90D9\" stroke=\"#4B4453\" stroke-width=\"4\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "płatek śniegu",
+   "en": "snowflake",
+   "de": "Schneeflocke",
+   "fr": "flocon de neige",
+   "es": "copo de nieve",
+   "it": "fiocco di neve",
+   "pt": "floco de neve",
+   "nl": "sneeuwvlok",
+   "uk": "сніжинка",
+   "cs": "sněhová vločka",
+   "sk": "snehová vločka",
+   "sv": "snöflinga",
+   "ro": "fulg de nea",
+   "hu": "hópehely",
+   "tr": "kar tanesi",
+   "ja": "ゆきのけっしょう",
+   "zh": "雪花"
+  }
+ },
+ "sople": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(50 50) scale(1.4) translate(-50 -58)\"><path d=\"M6 30 L94 30 L94 38 L6 38 Z\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"2.86\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M4 31 Q50 22 96 31 Q90 35 84 32 Q76 36 68 32.5 Q60 36 52 32.5 Q44 36 36 32.5 Q28 36 20 32.5 Q12 35 4 31 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"2.14\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><g transform=\"translate(24 37.5) scale(0.37) translate(-50 -4)\"><path d=\"M31 4 L69 4 Q67 16 62.5 24 Q64.5 28 61 34 Q58 48 56 62 Q54 80 50 96 Q46 80 44 62 Q42 48 39 34 Q35.5 28 37.5 24 Q33 16 31 4 Z\" fill=\"#DDEFF8\" stroke-width=\"8.12\" stroke=\"#4B4453\" stroke-linejoin=\"round\" /></g><g transform=\"translate(50 37.5) scale(0.57) translate(-50 -4)\"><path d=\"M31 4 L69 4 Q67 16 62.5 24 Q64.5 28 61 34 Q58 48 56 62 Q54 80 50 96 Q46 80 44 62 Q42 48 39 34 Q35.5 28 37.5 24 Q33 16 31 4 Z\" fill=\"#DDEFF8\" stroke-width=\"5.31\" stroke=\"#4B4453\" stroke-linejoin=\"round\" /></g><g transform=\"translate(74 37.5) scale(0.46) translate(-50 -4)\"><path d=\"M31 4 L69 4 Q67 16 62.5 24 Q64.5 28 61 34 Q58 48 56 62 Q54 80 50 96 Q46 80 44 62 Q42 48 39 34 Q35.5 28 37.5 24 Q33 16 31 4 Z\" fill=\"#DDEFF8\" stroke-width=\"6.57\" stroke=\"#4B4453\" stroke-linejoin=\"round\" /></g></g></svg>",
+  "version": 1,
+  "names": {
+   "pl": "sople",
+   "en": "icicles",
+   "de": "icicles",
+   "fr": "icicles",
+   "es": "icicles",
+   "it": "icicles",
+   "pt": "icicles",
+   "nl": "icicles",
+   "uk": "icicles",
+   "cs": "icicles",
+   "sk": "icicles",
+   "sv": "icicles",
+   "ro": "icicles",
+   "hu": "icicles",
+   "tr": "icicles",
+   "ja": "icicles",
+   "zh": "icicles"
+  }
+ },
+ "sowa-sniezna": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 43 C68 43 75 54 74 66 C73 80 65 86 50 86 C35 86 27 80 26 66 C25 54 32 43 50 43 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path id=\"pk-shade-1\" d=\"M38 61 Q50 65 62 61\" fill=\"none\" stroke=\"#DEDBD6\" stroke-width=\"3.5\" stroke-linecap=\"round\" /><g id=\"pk-arm-l\"><path d=\"M28 49 C18 56 14 68 18 80 Q19 83 22 82 C31 77 35 66 34 55 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><g fill=\"#4B4453\"><ellipse cx=\"25\" cy=\"63\" rx=\"2.3\" ry=\"1.8\" /><ellipse cx=\"23\" cy=\"72\" rx=\"2.3\" ry=\"1.8\" /></g></g><g id=\"pk-arm-r\"><path d=\"M72 49 C82 56 86 68 82 80 Q81 83 78 82 C69 77 65 66 66 55 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><g fill=\"#4B4453\"><ellipse cx=\"75\" cy=\"63\" rx=\"2.3\" ry=\"1.8\" /><ellipse cx=\"77\" cy=\"72\" rx=\"2.3\" ry=\"1.8\" /></g></g><g fill=\"#4B4453\"><ellipse cx=\"43\" cy=\"68\" rx=\"2.3\" ry=\"1.8\" /><ellipse cx=\"57\" cy=\"68\" rx=\"2.3\" ry=\"1.8\" /><ellipse cx=\"50\" cy=\"76\" rx=\"2.3\" ry=\"1.8\" /></g><g id=\"pk-leg-l\"><path d=\"M29.5 86 C29.5 77 46.5 77 46.5 86 Q47 92 42 90.5 Q38 94.5 34 90.5 Q29 92 29.5 86 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /></g><g id=\"pk-leg-r\"><path d=\"M53.5 86 C53.5 77 70.5 77 70.5 86 Q71 92 66 90.5 Q62 94.5 58 90.5 Q53 92 53.5 86 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /></g><g id=\"pk-head\"><path d=\"M50 8 C69 8 80 20 80 34 C80 49 67 57 50 57 C33 57 20 49 20 34 C20 20 31 8 50 8 Z\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><path id=\"pk-shine-1\" d=\"M28 25 Q31 17 40 14.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4.5\" stroke-linecap=\"round\" /><g id=\"pk-eye-l\"><circle cx=\"38\" cy=\"33\" r=\"8.5\" fill=\"#F6C945\" /><circle cx=\"38\" cy=\"33\" r=\"4.6\" fill=\"#4B4453\" /><circle cx=\"39.6\" cy=\"31.4\" r=\"1.5\" fill=\"#FFFFFF\" /></g><g id=\"pk-eye-r\"><circle cx=\"62\" cy=\"33\" r=\"8.5\" fill=\"#F6C945\" /><circle cx=\"62\" cy=\"33\" r=\"4.6\" fill=\"#4B4453\" /><circle cx=\"63.6\" cy=\"31.4\" r=\"1.5\" fill=\"#FFFFFF\" /></g><g id=\"pk-mouth\"><path d=\"M46 42 Q50 40 54 42 Q54 47 50 50 Q46 47 46 42 Z\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"2.5\" stroke-linejoin=\"round\" /></g></g></svg>",
+  "version": 1,
+  "names": {
+   "pl": "sowa śnieżna",
+   "en": "snowy owl",
+   "de": "Schnee-Eule",
+   "fr": "harfang des neiges",
+   "es": "búho nival",
+   "it": "civetta delle nevi",
+   "pt": "coruja-das-neves",
+   "nl": "sneeuwuil",
+   "uk": "біла сова",
+   "cs": "sova sněžní",
+   "sk": "sova snežná",
+   "sv": "fjälluggla",
+   "ro": "bufniță de zăpadă",
+   "hu": "hóbagoly",
+   "tr": "kar baykuşu",
+   "ja": "シロフクロウ",
+   "zh": "雪鸮"
+  }
+ },
+ "squirrel": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g id=\"pk-tail\"><path d=\"M60 88 C86 88 95 70 91 50 C89 36 93 24 83 12 C73 4 58 10 62 22 C66 32 76 34 74 48 C72 62 62 66 58 76 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-1\" d=\"M75 17 C81 21 83 29 83 37\" fill=\"none\" stroke=\"#F7BA88\" stroke-width=\"4\" stroke-linecap=\"round\" /></g><ellipse cx=\"42\" cy=\"76\" rx=\"19\" ry=\"17\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><ellipse cx=\"42\" cy=\"80\" rx=\"10\" ry=\"10\" fill=\"#F9CBA5\" /><ellipse cx=\"42\" cy=\"72\" rx=\"6\" ry=\"7\" fill=\"#A98165\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M35 68 C35 62 49 62 49 68 Z\" fill=\"#7B563B\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><g id=\"pk-head\"><g id=\"pk-ear-l\"><path d=\"M20 24 L18 8 L32 17 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-ear-r\"><path d=\"M52 17 L60 6 L62 24 Z\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><ellipse cx=\"40\" cy=\"38\" rx=\"23\" ry=\"21\" fill=\"#F28C38\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-2\" d=\"M22 32 C24 26 28 22 33 20\" fill=\"none\" stroke=\"#F7BA88\" stroke-width=\"4\" stroke-linecap=\"round\" /><ellipse cx=\"40\" cy=\"48\" rx=\"11\" ry=\"7\" fill=\"#F9CBA5\" /><ellipse cx=\"25.55\" cy=\"44.4\" rx=\"3.6\" ry=\"2.52\" fill=\"#F4A3B4\" opacity=\"0.7\" /><ellipse cx=\"54.45\" cy=\"44.4\" rx=\"3.6\" ry=\"2.52\" fill=\"#F4A3B4\" opacity=\"0.7\" /><g id=\"pk-eye-l\"><circle cx=\"31.5\" cy=\"39\" r=\"4.2\" fill=\"#4B4453\" /></g><g id=\"pk-eye-r\"><circle cx=\"48.5\" cy=\"39\" r=\"4.2\" fill=\"#4B4453\" /></g><g id=\"pk-eye-l-2\"><circle cx=\"32.97\" cy=\"37.53\" r=\"1.344\" fill=\"#FFFFFF\" /></g><g id=\"pk-eye-r-2\"><circle cx=\"49.97\" cy=\"37.53\" r=\"1.344\" fill=\"#FFFFFF\" /></g><g id=\"pk-mouth\"><path d=\"M36 48 Q40 52.8 44 48\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></g></g></svg>",
+  "version": 5,
+  "names": {
+   "pl": "wiewiórka",
+   "en": "squirrel",
+   "de": "Eichhörnchen",
+   "fr": "écureuil",
+   "es": "ardilla",
+   "it": "scoiattolo",
+   "pt": "esquilo",
+   "nl": "eekhoorn",
+   "uk": "білка",
+   "cs": "veverka",
+   "sk": "veverička",
+   "sv": "ekorre",
+   "ro": "veveriță",
+   "hu": "mókus",
+   "tr": "sincap",
+   "ja": "りす",
+   "zh": "松鼠"
+  }
+ },
  "star": {
   "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50.0 10.0 L62.3 37.0 L91.8 40.4 L70.0 60.5 L75.9 89.6 L50.0 75.0 L24.1 89.6 L30.0 60.5 L8.2 40.4 L37.7 37.0 Z\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M44 26 L40 36\" stroke=\"#FBE4A2\" stroke-width=\"4\" stroke-linecap=\"round\" /><ellipse cx=\"38.1\" cy=\"58.2\" rx=\"3.6\" ry=\"2.52\" fill=\"#F4A3B4\" opacity=\"0.7\" /><ellipse cx=\"61.9\" cy=\"58.2\" rx=\"3.6\" ry=\"2.52\" fill=\"#F4A3B4\" opacity=\"0.7\" /><circle cx=\"43\" cy=\"54\" r=\"3.2\" fill=\"#4B4453\" /><circle cx=\"57\" cy=\"54\" r=\"3.2\" fill=\"#4B4453\" /><circle cx=\"44.12\" cy=\"52.88\" r=\"1.024\" fill=\"#FFFFFF\" /><circle cx=\"58.12\" cy=\"52.88\" r=\"1.024\" fill=\"#FFFFFF\" /><path d=\"M46 61 Q50 65.8 54 61\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /></svg>",
   "version": 1,
@@ -715,6 +1681,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "tr": "yıldız",
    "ja": "おほしさま",
    "zh": "星星"
+  }
+ },
+ "stokrotka": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 50 L50 86\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"12\" stroke-linecap=\"round\" /><path d=\"M50 50 L50 86\" fill=\"none\" stroke=\"#5BB36A\" stroke-width=\"5\" stroke-linecap=\"round\" /><path d=\"M50 80 Q56 62 78 66 Q74 86 50 80 Z\" fill=\"#5BB36A\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-1\" d=\"M57 75 Q64 70 70 71\" fill=\"none\" stroke=\"#8ACB95\" stroke-width=\"3\" stroke-linecap=\"round\" /><g fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"50\" cy=\"20\" rx=\"7.5\" ry=\"13\" /><ellipse cx=\"50\" cy=\"20\" rx=\"7.5\" ry=\"13\" transform=\"rotate(45 50 38)\" /><ellipse cx=\"50\" cy=\"20\" rx=\"7.5\" ry=\"13\" transform=\"rotate(90 50 38)\" /><ellipse cx=\"50\" cy=\"20\" rx=\"7.5\" ry=\"13\" transform=\"rotate(135 50 38)\" /><ellipse cx=\"50\" cy=\"20\" rx=\"7.5\" ry=\"13\" transform=\"rotate(180 50 38)\" /><ellipse cx=\"50\" cy=\"20\" rx=\"7.5\" ry=\"13\" transform=\"rotate(225 50 38)\" /><ellipse cx=\"50\" cy=\"20\" rx=\"7.5\" ry=\"13\" transform=\"rotate(270 50 38)\" /><ellipse cx=\"50\" cy=\"20\" rx=\"7.5\" ry=\"13\" transform=\"rotate(315 50 38)\" /></g><circle cx=\"50\" cy=\"38\" r=\"12\" fill=\"#F6C945\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path id=\"pk-shine-2\" d=\"M44 35 Q45 32 48 31\" fill=\"none\" stroke=\"#FBE08C\" stroke-width=\"3.5\" stroke-linecap=\"round\" /></svg>",
+  "version": 3,
+  "names": {
+   "pl": "stokrotka",
+   "en": "daisy",
+   "de": "Gänseblümchen",
+   "fr": "Pâquerette",
+   "es": "Margarita",
+   "it": "Margherita",
+   "pt": "Margarida",
+   "nl": "Madeliefje",
+   "uk": "Стокротка",
+   "cs": "Sedmikráska",
+   "sk": "Sedmokráska",
+   "sv": "Tusensköna",
+   "ro": "Margaretă",
+   "hu": "Százszorszép",
+   "tr": "Papatya",
+   "ja": "デイジー",
+   "zh": "雏菊"
   }
  },
  "sun": {
@@ -807,6 +1796,52 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "tr": "ağaç",
    "ja": "き",
    "zh": "树"
+  }
+ },
+ "tulipan": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 52 L50 90\" fill=\"none\" /><path d=\"M50 90 C30 88 18 70 16 50 C32 52 46 66 50 90Z\" fill=\"#5BB36A\" /><path d=\"M50 90 C70 88 82 74 84 58 C68 60 54 70 50 90Z\" fill=\"#4E9F5E\" /><path d=\"M28 20 L38 30 L50 14 L62 30 L72 20 C78 36 76 50 66 58 C60 63 40 63 34 58 C24 50 22 36 28 20Z\" fill=\"#E5534B\" /><path d=\"M38 30 L50 14 L62 30 C58 44 56 56 50 62 C44 56 42 44 38 30Z\" fill=\"#EE7068\" stroke-width=\"3\" /></g><path d=\"M31 30 C29 38 31 46 36 52\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"0.45\" /></svg>",
+  "version": 1,
+  "names": {
+   "pl": "tulipan",
+   "en": "tulip",
+   "de": "tulip",
+   "fr": "tulip",
+   "es": "tulip",
+   "it": "tulip",
+   "pt": "tulip",
+   "nl": "tulip",
+   "uk": "tulip",
+   "cs": "tulip",
+   "sk": "tulip",
+   "sv": "tulip",
+   "ro": "tulip",
+   "hu": "tulip",
+   "tr": "tulip",
+   "ja": "tulip",
+   "zh": "tulip"
+  }
+ },
+ "umbrella": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 54 V80 C50 90 36 90 36 80\" stroke=\"#4B4453\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M50 8 V14\" stroke=\"#4B4453\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" /><path d=\"M8 54 C8 30 28 14 50 14 C72 14 92 30 92 54 C86 48 78 48 71 54 C64 48 56 48 50 54 C44 48 36 48 29 54 C22 48 14 48 8 54 Z\" fill=\"#9B6BC9\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /><path d=\"M50 14 C40 26 36 40 36 51 M50 14 C60 26 64 40 64 51\" fill=\"none\" stroke=\"#7C56A1\" stroke-width=\"3\" stroke-linecap=\"round\" /><path id=\"pk-shine-1\" d=\"M22 34 C26 28 32 24 38 22\" fill=\"none\" stroke=\"#C3A6DF\" stroke-width=\"4\" stroke-linecap=\"round\" /></svg>",
+  "version": 3,
+  "names": {
+   "pl": "parasol",
+   "en": "umbrella",
+   "de": "Regenschirm",
+   "fr": "parapluie",
+   "es": "paraguas",
+   "it": "ombrello",
+   "pt": "guarda-chuva",
+   "nl": "paraplu",
+   "uk": "парасолька",
+   "cs": "deštník",
+   "sk": "dáždnik",
+   "sv": "paraply",
+   "ro": "umbrelă",
+   "hu": "esernyő",
+   "tr": "şemsiye",
+   "ja": "かさ",
+   "zh": "雨伞"
   }
  }
 }

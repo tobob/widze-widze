@@ -79,5 +79,12 @@
  "ui.unlockAll": "Pokaż wszystkie sceny",
  "ui.unlockAllDetail": "Dla rodzica: otwiera też sceny, które jeszcze powstają, żeby się rozejrzeć.",
  "group.party": "rzeczy na przyjęcie",
- "group.home": "rzeczy w domu"
+ "group.home": "rzeczy w domu",
+ "group.wild": "zwierzęta z lasu",
+ "group.nut": "orzeszki",
+ "group.warm": "ciepłe ubrania",
+ "scene.forest": "Las",
+ "scene.spring": "Wiosna",
+ "scene.autumn": "Jesień",
+ "scene.winter": "Zima"
 }

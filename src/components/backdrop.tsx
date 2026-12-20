@@ -61,6 +61,31 @@ function Cloud({ x, y, s, t, w }: { x: number; y: number; s: number; t: ReturnTy
   );
 }
 
+/** Soft sun rays: a fan of long pale wedges from the sun that sways a few degrees about once a minute (0.02 Hz). */
+function SunRays({ w, h, t }: { w: number; h: number; t: SharedValue<number> }) {
+  const cx = w * 0.82;
+  const cy = h * 0.1;
+  const rays = useMemo(() => {
+    const b = Skia.PathBuilder.Make();
+    const n = 7;
+    for (let i = 0; i < n; i++) {
+      const a = 1.05 + (i / (n - 1)) * 1.25 + (i % 2) * 0.04;
+      const wide = 0.05 + (i % 3) * 0.015;
+      const len = h * 1.1;
+      b.moveTo(cx, cy).lineTo(cx + Math.cos(a - wide) * len, cy + Math.sin(a - wide) * len).lineTo(cx + Math.cos(a + wide) * len, cy + Math.sin(a + wide) * len).close();
+    }
+    return b.build();
+  }, [cx, cy, h]);
+  const transform = useDerivedValue(() => [{ rotate: Math.sin(t.get() * Math.PI * 2 * 2) * 0.05 }]);
+  return (
+    <Group transform={transform} origin={{ x: cx, y: cy }}>
+      <Path path={rays}>
+        <LinearGradient start={vec(cx, cy)} end={vec(cx - w * 0.2, cy + h * 0.9)} colors={['rgba(255,244,204,0.34)', 'rgba(255,244,204,0)']} />
+      </Path>
+    </Group>
+  );
+}
+
 /** A child's room: striped wallpaper with dots, a window with a bit of sky, a baseboard, wooden floor planks and a round rug. */
 function RoomBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: SharedValue<Tilt> }) {
   const [{ w, h }, setSize] = useState({ w: 0, h: 0 });
@@ -163,6 +188,9 @@ function OutdoorBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: S
               <RadialGradient c={vec(w * 0.82, h * 0.1)} r={w * 0.55} colors={['rgba(255,244,204,0.75)', 'rgba(255,244,204,0)']} />
             </Circle>
           </Layer>
+          <Layer tilt={tilt} depth={DEPTH.sky}>
+            <SunRays w={w} h={h} t={drift} />
+          </Layer>
           <Layer tilt={tilt} depth={DEPTH.farClouds}>
             <Cloud x={w * 0.1} y={h * 0.16} s={1.1} t={drift} w={w} />
             <Cloud x={w * 0.55} y={h * 0.27} s={0.8} t={drift} w={w} />
@@ -185,8 +213,8 @@ function OutdoorBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: S
             <Rect x={-TILT_MARGIN} y={h * 0.72} width={w + 2 * TILT_MARGIN} height={h * 0.28 + TILT_MARGIN}>
               <LinearGradient start={vec(0, h * 0.72)} end={vec(0, h)} colors={[palette.ground, palette.hillNear]} />
             </Rect>
-            <Path path={shapes.tufts} style="stroke" strokeWidth={2.4} strokeCap="round" color="rgba(54,120,66,0.45)" />
-            {shapes.flowers.map((f, i) => (
+            {palette.bare ? null : <Path path={shapes.tufts} style="stroke" strokeWidth={2.4} strokeCap="round" color="rgba(54,120,66,0.45)" />}
+            {(palette.bare ? [] : shapes.flowers).map((f, i) => (
               <Group key={i}>
                 <Circle cx={f.x} cy={f.y} r={f.r} color={f.c} />
                 <Circle cx={f.x} cy={f.y} r={f.r * 0.4} color="#F6C945" />

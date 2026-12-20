@@ -1,6 +1,10 @@
 {
   "source": "https://pastelki.club",
   "items": {
+    "acorn": {
+      "version": 3,
+      "sha256": "843f1aed9b1d50de6c90bc7ed4b08e022623cf8df33cd93332a4fcf9ae90bcb9"
+    },
     "apple": {
       "version": 3,
       "sha256": "9631f7857c77abbc46c9e2fbe4e924a9454fbc43677af78aba3da22405ca4ba1"
@@ -12,6 +16,10 @@
     "balloon": {
       "version": 3,
       "sha256": "4229e09b700db18361ce3aa5e4251c3300b2aec9185f8cec5331342e130d95b4"
+    },
+    "balwanek-z-miotla": {
+      "version": 1,
+      "sha256": "9aadc48f22b6e6f8f05d64b119c10f258c7c4037756b6e89e8836228428d3ab3"
     },
     "banana": {
       "version": 3,
@@ -29,9 +37,17 @@
       "version": 1,
       "sha256": "0ca54d4224564233034061c361a6bfdb84153b3ae60afe8790b350ec78a23c23"
     },
+    "bocian": {
+      "version": 2,
+      "sha256": "84580bbec6ac329d9f234d9a969e40981fe72308adcc2bf684b6ba7d074d7668"
+    },
     "book": {
       "version": 1,
       "sha256": "7f9dd99bccbc4abd48db38e05bc6940afd7e034d145c47cfcea28bb871762ec9"
+    },
+    "boot": {
+      "version": 1,
+      "sha256": "0d2175fe74eb73ee994a727d4ff318413bb94814340029589c93e63745f10c50"
     },
     "butterfly": {
       "version": 3,
@@ -45,6 +61,14 @@
       "version": 6,
       "sha256": "0b2abf4fbc4400df4b2ff0e45caf47abb0e4d219daa76556352b03faeba19211"
     },
+    "chick": {
+      "version": 5,
+      "sha256": "f0bd974f017e051476877c79baa205651f47f86ad79fda93e4eedbf18319fbf2"
+    },
+    "choinka": {
+      "version": 1,
+      "sha256": "5fb81a61d93ff58a78912a19fe90bf6b8c2374b7717e6531f467b43045e3ab8f"
+    },
     "clock": {
       "version": 1,
       "sha256": "e53d9bc51d357a46961a08227954b878201bbc150e675f7082820776677b7280"
@@ -57,6 +81,10 @@
       "version": 5,
       "sha256": "212c44426a301133e7967b05cbc17f9be3a1274e1bc7735eafc71166a26c1cbf"
     },
+    "czapka-z-pomponem": {
+      "version": 1,
+      "sha256": "dab7441b702ff27ac09e25271a64d1df5e74ad23768677cd53745cb5554abd1f"
+    },
     "dog": {
       "version": 8,
       "sha256": "90918a373427d77ac22e181d49e15b6269802e82e2a3f77095daccdff65704bb"
@@ -65,25 +93,101 @@
       "version": 5,
       "sha256": "af9cb3a36eaed139707ad53bd3e51e206ca1ce9ea30c7f6b22e5df93d690f4bc"
     },
+    "dzieciol": {
+      "version": 2,
+      "sha256": "5cc0ff6a8826e66c3c7f8a646988b9ffe23e9a5b157e73e946cac3874168c123"
+    },
     "flower": {
       "version": 1,
       "sha256": "55412cbb6d4a98b21d0623b6249323ca0cc5b1ab1085eda4a008e28c12f227e8"
+    },
+    "fox": {
+      "version": 7,
+      "sha256": "13a1cbbdf5e5f94285c7a857cc09b52ab00a3bd959c56f8d206517c110c72841"
     },
     "frog": {
       "version": 4,
       "sha256": "9e23a079172ebf3f7ec8f3f7207cc4432d15ac44df0dc6c4ae87730083e264eb"
     },
+    "galazka-jarzebiny": {
+      "version": 1,
+      "sha256": "323276a2ae0f7e0af38f9a9cc6587d599b1f2937ac94cde66442458892f8e9ec"
+    },
     "heart-toy": {
       "version": 3,
       "sha256": "937cb75f6697c30b8e03a1bcf22b000e0861ab9d53bbb61a2b8acbe59af0893e"
+    },
+    "hedgehog": {
+      "version": 4,
+      "sha256": "cdd5d91eca733a611875409a42ced1ba8b4a409a7c2efdad15bcd675d2a7bcfe"
     },
     "hen": {
       "version": 5,
       "sha256": "693d4f3f2922131ca066b36ddf2fe207cb5466546a486252f97815afb4fa9a1e"
     },
+    "iglo": {
+      "version": 1,
+      "sha256": "bd7eeb320fa9ce4b11e5086f34b71d3d2ff1e34596ca4f2c819be6215535f3cd"
+    },
+    "jablon-jesien": {
+      "version": 1,
+      "sha256": "63a09b5c874f6907881cd8e066657819e7feb9330e124b77d619668d09d129b2"
+    },
+    "jablon-wiosna": {
+      "version": 1,
+      "sha256": "6e74930bf8e69caf50b6a80e149e6f352a149ff32301c0f0a46c33a0770f912b"
+    },
+    "jaskolka-dymowka": {
+      "version": 2,
+      "sha256": "1b06944a0299e03aca426692d042a726bec98745db7357592098b5aa13f1d829"
+    },
+    "jelen": {
+      "version": 1,
+      "sha256": "d6b141b0630313fdf6da7a73f93870e8ff41ac34f8558530600e826b7557a45d"
+    },
+    "karmnik": {
+      "version": 1,
+      "sha256": "fe5191d66120efada6d9d2a6472a568ced557ebb3de44f17fb2b4f7d1277b71f"
+    },
+    "kasztan": {
+      "version": 1,
+      "sha256": "db71b0ce92e8b82ee7bed04201a6bbfbdc7460743d1ae48770070fcba8537bb0"
+    },
+    "kielek": {
+      "version": 1,
+      "sha256": "bc4aad2c8db3f5c74f6272866c9619079deac6afb22a03846c5fc1425bea8b05"
+    },
+    "kite": {
+      "version": 1,
+      "sha256": "0b9680948abc440e295cc8cc51ec37ee0de7529c69f34b38c4b5e3564c28c50c"
+    },
+    "koszyk-z-jajkami": {
+      "version": 1,
+      "sha256": "cb2918e241c7fb25786415d3fe4525791e3705e58e3faa88171e79f67b292dd2"
+    },
+    "kret": {
+      "version": 1,
+      "sha256": "37293b2948ad034ca569920a48cfe11b0ee0d27f8d9441f51a7cff97fdde0234"
+    },
+    "krokus": {
+      "version": 1,
+      "sha256": "98da299e35eeb1b5eeb05574ea17be2af60723104b70c7c712e3841b31c5b2ea"
+    },
     "krowa": {
       "version": 2,
       "sha256": "47a0c25951e311160b951b0cf7499e15b3b3a3cd451d63291d37ecfb699c1a60"
+    },
+    "kupka-lisci": {
+      "version": 1,
+      "sha256": "d2d600cbad4468c11d33e977a662ea61e62be6c3c6e2e919fee0d20b2e97c81d"
+    },
+    "kurczatko-w-skorupce": {
+      "version": 2,
+      "sha256": "3e1913a2357c286e8a8261b319a943f285064a329bebfd690219bde9081c5cc9"
+    },
+    "kwiat-jabloni": {
+      "version": 1,
+      "sha256": "bd5b2655d558f5d3a8964e3a41712982b66c0c5b89fb0892963059eb96a7b478"
     },
     "ladybug": {
       "version": 5,
@@ -97,9 +201,37 @@
       "version": 1,
       "sha256": "88cb2b5cd0cda63e0e4e3238964cee03dcc2e055206aa2969ce228a223c52722"
     },
+    "lis-polarny-zima": {
+      "version": 3,
+      "sha256": "b9e4f88b24df3df7fab79bb69c901d784222f9c82a0a779273e13556ec090ef0"
+    },
+    "lisc-jesienny": {
+      "version": 2,
+      "sha256": "a8b4259ceaa6a73714024e271a13b2b6206e5cb6d1f6563bbef106bffd514ead"
+    },
+    "lyzwa": {
+      "version": 1,
+      "sha256": "1764227c428629a951b593c62f22e3c9c8cf15243aa00a3b4424ece0d15ed71d"
+    },
+    "mitten": {
+      "version": 1,
+      "sha256": "7b8c426a21f3f4285407ff863604d77413669af3299dd6fa40988d14b4a9f34e"
+    },
+    "muchomor": {
+      "version": 1,
+      "sha256": "92e73884e65d53654e865fd577324877c5b9873649559d89984d25ba67e80e38"
+    },
     "mushroom": {
       "version": 3,
       "sha256": "0f8b0c5744e1a05860032a2e78e7dfc9cabb17ae17d7ad033021c452798583b6"
+    },
+    "narty": {
+      "version": 1,
+      "sha256": "271c17242a5fe9303a1f1e4219bab4a2116d737239c935465e1e8e27622fa1b3"
+    },
+    "owl": {
+      "version": 6,
+      "sha256": "0e64a654b5537096b13209e188592f38af2a0651d963a6add37fd0ebef548659"
     },
     "party-hat": {
       "version": 2,
@@ -113,17 +245,57 @@
       "version": 3,
       "sha256": "f6b51c07fcbf32a70d65a4722aa867d6a5f7814fbab90549b02a316b59efd7c2"
     },
+    "pumpkin": {
+      "version": 3,
+      "sha256": "abe37ca54508be59455005d50aaefb3f35bb6a2219ac5179661dfb7afc264cb4"
+    },
     "rainbow": {
       "version": 1,
       "sha256": "2d04ebb40942898a76ff75ed488da245822a21c5ab09fd5ffc371cba3e13b21a"
+    },
+    "sanki": {
+      "version": 1,
+      "sha256": "4b073360bcd8110dbf82d2ab7a5b5970e77d2773d74971f17354806c62e7d6f6"
+    },
+    "sarna": {
+      "version": 2,
+      "sha256": "2ba07704d56b102e5003fba18f8d0e373deed702ab791a2d34d7755896947555"
+    },
+    "scarf": {
+      "version": 1,
+      "sha256": "959b7aff451ce7fb6a96e3f02579b618c844df163b4b282a6a4bf0fa3ceb6f2a"
+    },
+    "sikora-bogatka": {
+      "version": 2,
+      "sha256": "130074f31ab7c0eb8700686d98747f17a54e09a05ead01df4554abc8921207b1"
     },
     "snail": {
       "version": 4,
       "sha256": "e2a977de0724b8c96f34be614042091808e28b2d81f3226e67a29d6990c11b4d"
     },
+    "snowflake": {
+      "version": 1,
+      "sha256": "e3e5d2d9267b1515ab8ad46e640120f3a424ac0551ec627d42be92edadb5c42c"
+    },
+    "sople": {
+      "version": 1,
+      "sha256": "c8b6d6262b683f9093ef0130af78ae867a25658b5594b163c19e696b4cfa7e94"
+    },
+    "sowa-sniezna": {
+      "version": 1,
+      "sha256": "1da0ea69e0a0a42f51411cfa5bdeba8453d2a491f207460a8ecc85858f5c0726"
+    },
+    "squirrel": {
+      "version": 5,
+      "sha256": "289ba3674967e24f0fa13759711903e45715581fa32961a927db955d7aa2080f"
+    },
     "star": {
       "version": 1,
       "sha256": "5f6f8a0ff62d6b3ea915cdc3163646cc7eda4495e047c5b334f108ad80c252d2"
+    },
+    "stokrotka": {
+      "version": 3,
+      "sha256": "54545046712eeabe5e1ad2a689f01be110cceefbc6bba9c34674aa7d5f3d2c41"
     },
     "sun": {
       "version": 3,
@@ -140,6 +312,14 @@
     "tree": {
       "version": 3,
       "sha256": "53d684857311831aabf2edeb70c5a9b778a2bcf807e841aeec28326345b5ef2e"
+    },
+    "tulipan": {
+      "version": 1,
+      "sha256": "061ac179bd121c44e0e38804e4a7c4eba023b12abf80fa0c7c95b475a3116af9"
+    },
+    "umbrella": {
+      "version": 3,
+      "sha256": "12b12722b5006ec90c6d15ca0d3288263054d39cfa9ecd9667f44a7ddc1a954e"
     }
   }
 }

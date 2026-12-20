@@ -135,6 +135,10 @@ for lang, key, take in jobs:
     model.conds = Conditionals.load(BUILTIN, map_location=dev).to(dev)
     try:
         wav = say(text, lang)
+    except IndexError:
+        # Chatterbox's alignment analyzer can crash on a very short line: skip this take, other seeds remain
+        print(f"{dest.name} skipped (alignment analyzer error)", flush=True)
+        continue
     except torch.OutOfMemoryError:
         # a take that loops keeps generating (up to 1000 tokens) until the GPU share is used up: it would be
         # a bad take anyway — skip it, the other seeds remain
