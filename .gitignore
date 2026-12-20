@@ -45,3 +45,4 @@ example
 # local
 /tools/i18n/translate.log
 .claude/settings.local.json
+tools/.out/
