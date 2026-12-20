@@ -75,5 +75,9 @@
  "mode.where": "Où est... ?",
  "mode.count": "On compte",
  "mode.hidden": "Cache-cache",
- "mode.swap": "Edyta devine"
+ "mode.swap": "Edyta devine",
+ "ui.unlockAll": "Débloquer toutes les scènes",
+ "ui.unlockAllDetail": "Pour les parents : débloque aussi les scènes en cours de création pour pouvoir explorer.",
+ "group.party": "choses de fête",
+ "group.home": "choses à la maison"
 }

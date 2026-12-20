@@ -55,29 +55,3 @@ export const EyeIcon = ({ size = 28, off = false }: { size?: number; off?: boole
     {off ? <Path d="M10 40 L38 8" {...S} /> : null}
   </Svg>
 );
-
-export const WhereIcon = ({ size = 28 }: { size?: number }) => (
-  <Svg width={size} height={size} viewBox="0 0 48 48">
-    <Path d="M24 42 C14 30 11 25 11 19 A13 13 0 0 1 37 19 C37 25 34 30 24 42 Z" {...S} />
-    <Circle cx={24} cy={19} r={4.5} {...S} />
-  </Svg>
-);
-export const CountIcon = ({ size = 28 }: { size?: number }) => (
-  <Svg width={size} height={size} viewBox="0 0 48 48">
-    {[11, 24, 37].map((x) => (
-      <Circle key={x} cx={x} cy={26} r={5} {...S} />
-    ))}
-    <Path d="M11 13 H13 M24 13 H26 M37 13 H39" {...S} />
-  </Svg>
-);
-export const HiddenIcon = ({ size = 28 }: { size?: number }) => (
-  <Svg width={size} height={size} viewBox="0 0 48 48">
-    <Path d="M16 24 A8 8 0 0 1 32 24" {...S} />
-    <Path d="M6 42 A12 12 0 0 1 18 30 H30 A12 12 0 0 1 42 42 Z" {...S} />
-  </Svg>
-);
-export const SwapIcon = ({ size = 28 }: { size?: number }) => (
-  <Svg width={size} height={size} viewBox="0 0 48 48">
-    <Path d="M9 18 H37 M30 10 L38 18 L30 26 M39 32 H11 M18 24 L10 32 L18 40" {...S} />
-  </Svg>
-);

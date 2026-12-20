@@ -75,5 +75,9 @@
  "mode.where": "Unde este...?",
  "mode.count": "Numărăm",
  "mode.hidden": "Încăapat",
- "mode.swap": "Edyta ghicește"
+ "mode.swap": "Edyta ghicește",
+ "ui.unlockAll": "Deschide toate scenele",
+ "ui.unlockAllDetail": "Pentru părinți: deschide și scenele care sunt încă în construcție, pentru a vă putea uita în jur.",
+ "group.party": "lucruri de petrecere",
+ "group.home": "lucruri de acasă"
 }

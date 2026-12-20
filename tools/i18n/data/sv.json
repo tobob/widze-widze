@@ -75,5 +75,9 @@
  "mode.where": "Var är...?",
  "mode.count": "Räknar",
  "mode.hidden": "Kurka",
- "mode.swap": "Edyta gissar"
+ "mode.swap": "Edyta gissar",
+ "ui.unlockAll": "Lås upp alla scener",
+ "ui.unlockAllDetail": "För vuxna: öppnar även scener som fortfarande byggs, så att ni kan titta runt.",
+ "group.party": "festingssaker",
+ "group.home": "saker hemma"
 }

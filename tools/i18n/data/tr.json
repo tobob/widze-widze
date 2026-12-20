@@ -75,5 +75,9 @@
  "mode.where": "Nerede…?",
  "mode.count": "Sayalım",
  "mode.hidden": "Saklambaç",
- "mode.swap": "Edyta tahmin ediyor"
+ "mode.swap": "Edyta tahmin ediyor",
+ "ui.unlockAll": "Tüm sahneleri aç",
+ "ui.unlockAllDetail": "Ebeveynler için: Henüz yapım aşamasında olan sahneleri de açar, böylece etrafa göz atabilirsiniz.",
+ "group.party": "parti eşyaları",
+ "group.home": "evdeki eşyalar"
 }

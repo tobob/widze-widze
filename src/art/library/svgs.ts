@@ -464,6 +464,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "zh": "母鸡"
   }
  },
+ "krowa": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"kr-body\"><path d=\"M36 46 Q36 36 48 36 L76 36 Q88 36 88 50 L88 60 Q88 72 78 72 L44 72 Q36 72 36 62 Z\" /></clipPath></defs><g id=\"pk-tail\"><path d=\"M87 46 Q96 50 93 66\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"11\" stroke-linecap=\"round\" /><path d=\"M87 46 Q96 50 93 66\" fill=\"none\" stroke=\"#FAF7F0\" stroke-width=\"4\" stroke-linecap=\"round\" /><ellipse cx=\"93\" cy=\"69\" rx=\"4\" ry=\"5.5\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"3\" /></g><g stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g id=\"pk-leg-l\"><path d=\"M43 62 H52 V84 H43 Z\" fill=\"#FAF7F0\" /><path d=\"M43 83 H52 V87 Q52 90 49 90 H46 Q43 90 43 87 Z\" fill=\"#3A3A44\" /><path d=\"M55 62 H64 V84 H55 Z\" fill=\"#FAF7F0\" /><path d=\"M55 83 H64 V87 Q64 90 61 90 H58 Q55 90 55 87 Z\" fill=\"#3A3A44\" /></g><g id=\"pk-leg-r\"><path d=\"M69 62 H78 V84 H69 Z\" fill=\"#FAF7F0\" /><path d=\"M69 83 H78 V87 Q78 90 75 90 H72 Q69 90 69 87 Z\" fill=\"#3A3A44\" /><path d=\"M80 62 H89 V84 H80 Z\" fill=\"#FAF7F0\" /><path d=\"M80 83 H89 V87 Q89 90 86 90 H83 Q80 90 80 87 Z\" fill=\"#3A3A44\" /></g></g><path d=\"M36 46 Q36 36 48 36 L76 36 Q88 36 88 50 L88 60 Q88 72 78 72 L44 72 Q36 72 36 62 Z\" fill=\"#FAF7F0\" /><g clip-path=\"url(#kr-body)\" fill=\"#3A3A44\"><path d=\"M56 34 Q72 32 74 46 Q72 58 60 54 Q50 48 56 34 Z\" /><path d=\"M80 56 Q92 54 92 70 L78 74 Q74 62 80 56 Z\" /></g><path d=\"M36 46 Q36 36 48 36 L76 36 Q88 36 88 50 L88 60 Q88 72 78 72 L44 72 Q36 72 36 62 Z\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><g id=\"pk-head\"><g stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 32 Q10 30 10 20 Q19 20 24 31 Z\" fill=\"#F2E3B8\" /><path d=\"M32 32 Q42 30 42 20 Q33 20 28 31 Z\" fill=\"#F2E3B8\" /></g><g id=\"pk-ear-l\"><ellipse cx=\"8\" cy=\"42\" rx=\"9\" ry=\"5\" transform=\"rotate(-20 8 42)\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /></g><g id=\"pk-ear-r\"><ellipse cx=\"44\" cy=\"42\" rx=\"9\" ry=\"5\" transform=\"rotate(20 44 42)\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /></g><ellipse cx=\"26\" cy=\"46\" rx=\"19\" ry=\"18\" fill=\"#FAF7F0\" stroke=\"#4B4453\" stroke-width=\"4\" /><path d=\"M16 32 Q26 24 36 32 Q30 38 26 36 Q20 38 16 32 Z\" fill=\"#3A3A44\" /><ellipse cx=\"26\" cy=\"57\" rx=\"12\" ry=\"8\" fill=\"#F8C8D8\" stroke=\"#4B4453\" stroke-width=\"3\" /><ellipse cx=\"22\" cy=\"56\" rx=\"1.6\" ry=\"2.2\" fill=\"#4B4453\" /><ellipse cx=\"30\" cy=\"56\" rx=\"1.6\" ry=\"2.2\" fill=\"#4B4453\" /><g id=\"pk-mouth\"><path d=\"M22 61 Q26 64 30 61\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"2.5\" stroke-linecap=\"round\" /></g><ellipse id=\"pk-shade-1\" cx=\"13\" cy=\"50\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /><ellipse id=\"pk-shade-2\" cx=\"39\" cy=\"50\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /><g id=\"pk-eye-l\"><circle cx=\"19\" cy=\"46\" r=\"3.8\" fill=\"#4B4453\" /><circle cx=\"20.3\" cy=\"44.7\" r=\"1.2\" fill=\"#FFFFFF\" /></g><g id=\"pk-eye-r\"><circle cx=\"33\" cy=\"46\" r=\"3.8\" fill=\"#4B4453\" /><circle cx=\"34.3\" cy=\"44.7\" r=\"1.2\" fill=\"#FFFFFF\" /></g></g></svg>",
+  "version": 2,
+  "names": {
+   "pl": "krowa",
+   "en": "cow",
+   "de": "Kuh",
+   "fr": "Vache",
+   "es": "Vaca",
+   "it": "Mucca",
+   "pt": "Vaca",
+   "nl": "Koe",
+   "uk": "Корова",
+   "cs": "Kravička",
+   "sk": "Kravička",
+   "sv": "Ko",
+   "ro": "Vacă",
+   "hu": "Tehén",
+   "tr": "İnek",
+   "ja": "うし",
+   "zh": "奶牛"
+  }
+ },
  "ladybug": {
   "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#4B4453\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"><path d=\"M42 30 Q40 16 31 11 M58 30 Q60 16 69 11\" stroke-width=\"3\" /><path d=\"M16 56 H10 M18 72 L11 77 M84 56 H90 M82 72 L89 77\" stroke-width=\"4\" /></g><circle cx=\"31\" cy=\"11\" r=\"3.5\" fill=\"#4B4453\" /><circle cx=\"69\" cy=\"11\" r=\"3.5\" fill=\"#4B4453\" /><circle cx=\"50\" cy=\"60\" r=\"35\" fill=\"#E5534B\" stroke=\"#4B4453\" stroke-width=\"4\" /><path d=\"M50 44 V95\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\" /><circle cx=\"32\" cy=\"64\" r=\"6.5\" fill=\"#3A3A44\" /><circle cx=\"68\" cy=\"64\" r=\"6.5\" fill=\"#3A3A44\" /><circle cx=\"38\" cy=\"82\" r=\"5\" fill=\"#3A3A44\" /><circle cx=\"62\" cy=\"82\" r=\"5\" fill=\"#3A3A44\" /><g id=\"pk-head\"><path id=\"pk-shine-1\" d=\"M22 52 C24 47 27 44 30 42\" fill=\"none\" stroke=\"#EF9893\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M24 38 C24 18 76 18 76 38 C76 48 24 48 24 38 Z\" fill=\"#3A3A44\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linejoin=\"round\" /><g id=\"pk-eye-l\"><circle cx=\"40\" cy=\"31\" r=\"6\" fill=\"#FAF7F0\" /></g><g id=\"pk-eye-r\"><circle cx=\"60\" cy=\"31\" r=\"6\" fill=\"#FAF7F0\" /></g><g id=\"pk-eye-l-2\"><circle cx=\"40\" cy=\"32\" r=\"3.4\" fill=\"#3A3A44\" /></g><g id=\"pk-eye-r-2\"><circle cx=\"60\" cy=\"32\" r=\"3.4\" fill=\"#3A3A44\" /></g><g id=\"pk-eye-l-3\"><circle cx=\"41.2\" cy=\"30.8\" r=\"1.1\" fill=\"#FFF\" /></g><g id=\"pk-eye-r-3\"><circle cx=\"61.2\" cy=\"30.8\" r=\"1.1\" fill=\"#FFF\" /></g><g id=\"pk-mouth\"><path d=\"M46 40 Q50 43 54 40\" fill=\"none\" stroke=\"#FAF7F0\" stroke-width=\"2.5\" stroke-linecap=\"round\" /></g></g></svg>",
   "version": 5,
@@ -599,6 +622,29 @@ export const LIBRARY: Record<string, LibraryEntry> = (
    "hu": "malac",
    "tr": "domuz",
    "ja": "ぶた",
+   "zh": "小猪"
+  }
+ },
+ "prosiaczek": {
+  "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g id=\"pk-tail\"><path d=\"M69 78 Q80 80 80 72 Q80 66 86 68\" fill=\"none\" stroke-width=\"3\" /></g><g id=\"pk-head-2\" /><path d=\"M30 66 Q28 90 50 90 Q72 90 70 66 Z\" fill=\"#F29BB8\" /><g id=\"pk-leg-l\"><ellipse cx=\"38\" cy=\"89\" rx=\"8\" ry=\"3.5\" fill=\"#E98AAA\" stroke-width=\"3\" /></g><g id=\"pk-leg-r\"><ellipse cx=\"62\" cy=\"89\" rx=\"8\" ry=\"3.5\" fill=\"#E98AAA\" stroke-width=\"3\" /></g></g><g id=\"pk-head\"><g id=\"pk-ear-r\"><path d=\"M74 30 Q90 26 88 12 Q86 8 80 10 Q66 14 58 20 Z\" fill=\"#E98AAA\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g id=\"pk-ear-l\"><path d=\"M26 30 Q10 26 12 12 Q14 8 20 10 Q34 14 42 20 Z\" fill=\"#E98AAA\" stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /></g><g stroke=\"#4B4453\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"50\" cy=\"44\" rx=\"33\" ry=\"28\" fill=\"#F29BB8\" /><ellipse cx=\"50\" cy=\"52\" rx=\"12\" ry=\"7.5\" fill=\"#F9C0D2\" /></g><path d=\"M28 30 Q34 22 44 20\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"0.45\" /><ellipse cx=\"45.5\" cy=\"52\" rx=\"1.8\" ry=\"2.8\" fill=\"#4B4453\" /><ellipse cx=\"54.5\" cy=\"52\" rx=\"1.8\" ry=\"2.8\" fill=\"#4B4453\" /><g id=\"pk-eye-l\"><circle cx=\"38\" cy=\"39\" r=\"3.4\" fill=\"#4B4453\" /><circle cx=\"39.2\" cy=\"37.8\" r=\"1.1\" fill=\"#FFFFFF\" /></g><g id=\"pk-eye-r\"><circle cx=\"62\" cy=\"39\" r=\"3.4\" fill=\"#4B4453\" /><circle cx=\"63.2\" cy=\"37.8\" r=\"1.1\" fill=\"#FFFFFF\" /></g><ellipse cx=\"28\" cy=\"48\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /><ellipse cx=\"72\" cy=\"48\" rx=\"3.6\" ry=\"2.5\" fill=\"#F4A3B4\" opacity=\"0.7\" /><g id=\"pk-mouth\"><path d=\"M46.5 62 Q50 65.6 53.5 62\" fill=\"none\" stroke=\"#4B4453\" stroke-width=\"3\" stroke-linecap=\"round\" /></g></g></svg>",
+  "version": 3,
+  "names": {
+   "pl": "prosiaczek",
+   "en": "piglet",
+   "de": "Ferkel",
+   "fr": "porcelet",
+   "es": "cerdito",
+   "it": "porcellino",
+   "pt": "porquinho",
+   "nl": "biggetje",
+   "uk": "поросятко",
+   "cs": "prasátko",
+   "sk": "prasiatko",
+   "sv": "griskulting",
+   "ro": "purceluș",
+   "hu": "malac",
+   "tr": "domuz yavrusu",
+   "ja": "こぶた",
    "zh": "小猪"
   }
  },

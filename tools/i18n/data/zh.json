@@ -75,5 +75,9 @@
  "mode.where": "在哪里？",
  "mode.count": "数一数",
  "mode.hidden": "躲猫猫",
- "mode.swap": "Edyta 来猜"
+ "mode.swap": "Edyta 来猜",
+ "ui.unlockAll": "解锁所有场景",
+ "ui.unlockAllDetail": "给家长的话：也会打开正在建设中的场景，方便您到处看看。",
+ "group.party": "派对上的物品",
+ "group.home": "家里的物品"
 }

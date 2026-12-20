@@ -81,6 +81,10 @@
       "version": 5,
       "sha256": "693d4f3f2922131ca066b36ddf2fe207cb5466546a486252f97815afb4fa9a1e"
     },
+    "krowa": {
+      "version": 2,
+      "sha256": "47a0c25951e311160b951b0cf7499e15b3b3a3cd451d63291d37ecfb699c1a60"
+    },
     "ladybug": {
       "version": 5,
       "sha256": "06a8add2f3e86f159627514fecd6e26ec6ddf6b5941d7e0b6756d893fbdf678d"
@@ -104,6 +108,10 @@
     "pig": {
       "version": 5,
       "sha256": "8d1de9c7e88d5d2206ea46e8a09812db5fd688a1369e246239cf7ebef09842ff"
+    },
+    "prosiaczek": {
+      "version": 3,
+      "sha256": "f6b51c07fcbf32a70d65a4722aa867d6a5f7814fbab90549b02a316b59efd7c2"
     },
     "rainbow": {
       "version": 1,

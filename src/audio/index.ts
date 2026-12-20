@@ -2,7 +2,7 @@
  * Audio assets. Sounds are the Pasujki set (synthesised by the studio, no third-party audio).
  * TODO (stage 3): own reactions per item (animal sounds, boing, sneeze) ordered from the sound pipeline.
  */
-export type SfxId = 'tap' | 'pop' | 'sparkle' | 'correct' | 'world_complete';
+export type SfxId = 'tap' | 'pop' | 'sparkle' | 'correct' | 'world_complete' | 'rainbow';
 export type MusicId = 'menu_loop' | 'play_loop_calm';
 
 export const SFX: Record<SfxId, number> = {
@@ -11,6 +11,7 @@ export const SFX: Record<SfxId, number> = {
   sparkle: require('../../assets/audio/sparkle.m4a'),
   correct: require('../../assets/audio/correct.m4a'),
   world_complete: require('../../assets/audio/world_complete.m4a'),
+  rainbow: require('../../assets/audio/rainbow.m4a'),
 };
 
 export const MUSIC: Record<MusicId, number> = {

@@ -75,5 +75,9 @@
  "mode.where": "Waar is...?",
  "mode.count": "Tellen",
  "mode.hidden": "Verstoppertje",
- "mode.swap": "Edyta raadt"
+ "mode.swap": "Edyta raadt",
+ "ui.unlockAll": "Open alle scènes",
+ "ui.unlockAllDetail": "Voor de ouders: dit opent ook scènes die nog in ontwikkeling zijn, zodat je even kunt rondkijken.",
+ "group.party": "feestdingen",
+ "group.home": "dingen in huis"
 }

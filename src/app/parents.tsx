@@ -14,7 +14,7 @@ import { useMusic } from '@/hooks/use-music';
 import { hasVoice, LANGS, languageName, setLanguage, trf, useT } from '@/i18n';
 import { updateSettings, useSettings, type Settings } from '@/storage/store';
 
-function Row({ label, detail, k }: { label: string; detail?: string; k: keyof Pick<Settings, 'music' | 'edytaReads' | 'freeMode'> }) {
+function Row({ label, detail, k }: { label: string; detail?: string; k: keyof Pick<Settings, 'music' | 'edytaReads' | 'freeMode' | 'unlockAll'> }) {
   const settings = useSettings();
   return (
     <View style={styles.row}>
@@ -62,6 +62,7 @@ export default function Parents() {
               {hasVoice(lang) ? <Row label={t('ui.edytaReads')} detail={t('ui.edytaReadsDetail')} k="edytaReads" /> : null}
               <Row label={t('ui.freeMode')} detail={t('ui.freeModeDetail')} k="freeMode" />
               <Row label={t('ui.music')} k="music" />
+              <Row label={t('ui.unlockAll')} detail={t('ui.unlockAllDetail')} k="unlockAll" />
               <Pill
                 label={t('ui.guideAgain')}
                 onPress={() => {

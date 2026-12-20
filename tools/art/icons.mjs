@@ -29,7 +29,7 @@ const svg = (body, bg) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 
 const png = (xml, file, width = 1024) => fs.writeFileSync(path.join(out, file), new Resvg(xml, { fitTo: { mode: 'width', value: width } }).render().asPng());
 
 png(svg(art(0.86, -2, 2), CREAM), 'icon.png');
-png(svg(art(0.9, -2, 2), null), 'splash-icon.png', 512);
+png(svg(art(1.0, -2, 2), null), 'splash-icon.png', 1024);
 png(svg(art(0.62, -1, 1), null), 'android-icon-foreground.png');
 png(svg('', CREAM).replace('<circle cx="50" cy="50" r="44" fill="#FEF6D8"/>', ''), 'android-icon-background.png');
 png(svg(`<g fill="none" stroke="#000" stroke-linecap="round"><circle cx="45" cy="45" r="22" stroke-width="9"/><path d="M62 62 L80 80" stroke-width="13"/></g>`, null), 'android-icon-monochrome.png');

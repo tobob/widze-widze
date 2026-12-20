@@ -75,5 +75,9 @@
  "mode.where": "Dov'è...?",
  "mode.count": "Contiamo",
  "mode.hidden": "Nascondino",
- "mode.swap": "Edyta indovina"
+ "mode.swap": "Edyta indovina",
+ "ui.unlockAll": "Sblocca tutte le scene",
+ "ui.unlockAllDetail": "Per i genitori: sblocca anche le scene in costruzione, così potete dare un'occhiata.",
+ "group.party": "cose per la festa",
+ "group.home": "cose di casa"
 }

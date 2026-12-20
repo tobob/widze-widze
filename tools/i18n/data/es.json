@@ -75,5 +75,9 @@
  "mode.where": "¿Dónde está...?",
  "mode.count": "Contando",
  "mode.hidden": "Escondite",
- "mode.swap": "Edyta adivina"
+ "mode.swap": "Edyta adivina",
+ "ui.unlockAll": "Abrir todas las escenas",
+ "ui.unlockAllDetail": "Para los adultos: también abre escenas que aún se están construyendo, para que puedan echar un vistazo.",
+ "group.party": "cosas de fiesta",
+ "group.home": "cosas de casa"
 }

@@ -75,5 +75,9 @@
  "mode.where": "Wo ist…?",
  "mode.count": "Zählen",
  "mode.hidden": "Verstecken",
- "mode.swap": "Edyta rät"
+ "mode.swap": "Edyta rät",
+ "ui.unlockAll": "Alle Szenen freischalten",
+ "ui.unlockAllDetail": "Für die Eltern: Schaltet auch Szenen frei, die noch gebaut werden, damit ihr euch umschauen könnt.",
+ "group.party": "Party-Sachen",
+ "group.home": "Sachen zu Hause"
 }

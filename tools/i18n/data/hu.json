@@ -75,5 +75,9 @@
  "mode.where": "Hol van…?",
  "mode.count": "Számlálás",
  "mode.hidden": "Rejtőzködés",
- "mode.swap": "Edyta tippeci"
+ "mode.swap": "Edyta tippeci",
+ "ui.unlockAll": "Összefuttasd az összes jelenetet",
+ "ui.unlockAllDetail": "Szülőknek: megnyitja az olyan jeleneteket is, amelyek még építés alatt vannak, hogy körültekintsék.",
+ "group.party": "szerekkek a bulizón",
+ "group.home": "házatájándi tárgyak"
 }

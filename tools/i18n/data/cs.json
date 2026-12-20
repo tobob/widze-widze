@@ -75,5 +75,9 @@
  "mode.where": "Kde je…?",
  "mode.count": "Počítání",
  "mode.hidden": "Schovávej se",
- "mode.swap": "Edyta hádá"
+ "mode.swap": "Edyta hádá",
+ "ui.unlockAll": "Otevřít všechny scény",
+ "ui.unlockAllDetail": "Pro dospělé: otevře i scény, které se stále staví, abyste se mohli rozhlédnout.",
+ "group.party": "věci na oslavu",
+ "group.home": "věci doma"
 }

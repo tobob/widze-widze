@@ -10,12 +10,16 @@ export type Settings = {
   freeMode: boolean;
   /** Last chosen play mode (riddle type); free play is `freeMode`. */
   mode: 'spy' | 'where' | 'count' | 'hidden' | 'swap';
+  /** Grown-ups can open every scene, also the ones still being built, to look around. */
+  unlockAll: boolean;
+  /** Scenes whose round the child has played to the end (only used to open the next scene; never shown as a score). */
+  done: string[];
   tutorialSeen: boolean;
   lang: string | null;
 };
 
 const KEY = 'widzewidze.settings.v1';
-const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, mode: 'spy', tutorialSeen: false, lang: null };
+const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, mode: 'spy', unlockAll: false, done: [], tutorialSeen: false, lang: null };
 
 let state: Settings | null = null;
 const listeners = new Set<() => void>();

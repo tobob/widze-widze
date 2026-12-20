@@ -2,7 +2,7 @@ export type ColourId = 'red' | 'yellow' | 'blue' | 'green' | 'orange' | 'purple'
 export type ShapeId = 'round' | 'square' | 'triangle' | 'heart' | 'star';
 export type SizeId = 'big' | 'small';
 export type SoundId = 'moo' | 'baa' | 'meow' | 'woof' | 'quack' | 'cluck' | 'oink' | 'bzz' | 'ribbit';
-export type GroupId = 'pet' | 'farm' | 'bug' | 'toy' | 'plant' | 'sky';
+export type GroupId = 'pet' | 'farm' | 'bug' | 'toy' | 'plant' | 'sky' | 'party' | 'home';
 export type Mode = 'spy' | 'where' | 'count' | 'hidden' | 'swap';
 /** The small funny move an item makes when touched (sound/animation names, see components/item-view.tsx). */
 export type ReactionId = 'wiggle' | 'hop' | 'sway' | 'squish' | 'spin';
@@ -15,6 +15,8 @@ export type Item = {
   sound?: SoundId;
   /** Kind of thing, for "how many" riddles (2-5 of a group in a scene). */
   group?: GroupId;
+  /** hangs in the air (sun, cloud, balloon, butterfly...): no ground shadow */
+  floats?: boolean;
   reaction: ReactionId;
 };
 
@@ -28,7 +30,7 @@ export type Scene = {
   aspect: number;
   /** false = data skeleton only (not shown as playable). */
   ready: boolean;
-  palette: { skyTop: string; skyBottom: string; hillFar: string; hillNear: string; ground: string; sun?: boolean };
+  palette: { skyTop: string; skyBottom: string; hillFar: string; hillNear: string; ground: string; sun?: boolean; room?: boolean };
   items: Placement[];
 };
 

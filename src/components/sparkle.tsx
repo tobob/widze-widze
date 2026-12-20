@@ -10,15 +10,15 @@ import { Easing, ReduceMotion, useDerivedValue, useSharedValue, withTiming } fro
 import { TONE } from '@/constants/ui';
 
 export type Burst = { k: number; x: number; y: number };
-const R = 12;
+const R = 15;
 const STAR = Skia.Path.MakeFromSVGString(`M0 ${-R} C2 -3 3 -2 ${R} 0 C3 2 2 3 0 ${R} C-2 3 -3 2 ${-R} 0 C-3 -2 -2 -3 0 ${-R} Z`)!;
 const COLORS = [TONE.sun, TONE.rose, TONE.skySoft, TONE.leafSoft, TONE.peachSoft];
-const N = 6;
+const N = 10;
 
 function One({ i, p, burst }: { i: number; p: ReturnType<typeof useSharedValue<number>>; burst: Burst }) {
   const angle = (i / N) * Math.PI * 2 + 0.4;
   const transform = useDerivedValue(() => {
-    const d = 18 + p.value * 46;
+    const d = 24 + p.value * 78;
     return [{ translateX: burst.x + Math.cos(angle) * d }, { translateY: burst.y + Math.sin(angle) * d }, { scale: 0.5 + Math.sin(p.value * Math.PI) * 0.7 }];
   });
   const opacity = useDerivedValue(() => Math.sin(p.value * Math.PI));

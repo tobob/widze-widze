@@ -1,26 +1,32 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
-import Animated, { FadeOut, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
+import Animated, { ZoomIn, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { namesOf } from '@/art/art';
 import { playSfx } from '@/audio/sound';
 import { Backdrop } from '@/components/backdrop';
+import { Cover, OUTDOOR_COVERS, ROOM_COVERS, type CoverKind } from '@/components/covers';
+import { MIST_COVER_MS, RainbowMist } from '@/components/rainbow-sweep';
+import { DEPTH, tiltShift, useTilt } from '@/hooks/use-tilt';
 import { EdytaBubble, useEdyta } from '@/components/bubble';
-import { CountIcon, EyeIcon, GridIcon, HiddenIcon, HomeIcon, ReplayIcon, SwapIcon, WhereIcon } from '@/components/icons';
-import { ItemView } from '@/components/item-view';
+import { EyeIcon, GridIcon, HomeIcon, ReplayIcon } from '@/components/icons';
+import { ModeButton } from '@/components/mode-button';
+import { Confetti } from '@/components/confetti';
+import { LIFE_KINDS, WorldLife, type LifeTrigger } from '@/components/world-life';
+import { ItemView, WIN_KINDS, type Win } from '@/components/item-view';
 import { RoundButton } from '@/components/round-button';
 import { Sparkle, type Burst } from '@/components/sparkle';
 import { TONE } from '@/constants/ui';
 import { ITEMS } from '@/game/items';
 import { makeRound, swapDecoy } from '@/game/prompts';
 import type { Mode, Prompt } from '@/game/types';
-import { sceneById } from '@/game/scenes';
+import { isOpen, sceneById } from '@/game/scenes';
 import { useEdytaMoves } from '@/game/use-edyta-moves';
 import { useMusic } from '@/hooks/use-music';
 import { itemName, promptText, useT, type Lang } from '@/i18n';
-import { updateSettings, useSettings } from '@/storage/store';
+import { settingsStore, updateSettings, useSettings } from '@/storage/store';
 import { say, sayPrompt, stopVoice } from '@/voice';
 
 const FOUND_PAUSE_MS = 1800;
@@ -30,19 +36,13 @@ const HINT_AFTER_MISSES = 3;
 export default function SceneScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const scene = sceneById(id);
-  const { mode } = useSettings();
-  if (!scene || !scene.ready) return null;
+  const { mode, unlockAll, done } = useSettings();
+  if (!scene || !isOpen(scene.id, done, unlockAll)) return null;
   // changing the mode starts a fresh round
   return <Play key={`${scene.id}.${mode}`} sceneId={scene.id} mode={mode} />;
 }
 
-const MODES: { id: Mode; icon: (p: { size: number }) => React.ReactElement }[] = [
-  { id: 'spy', icon: (p) => <EyeIcon {...p} /> },
-  { id: 'where', icon: (p) => <WhereIcon {...p} /> },
-  { id: 'count', icon: (p) => <CountIcon {...p} /> },
-  { id: 'hidden', icon: (p) => <HiddenIcon {...p} /> },
-  { id: 'swap', icon: (p) => <SwapIcon {...p} /> },
-];
+const MODES: Mode[] = ['spy', 'where', 'count', 'hidden', 'swap'];
 
 /** Lower-case name for use inside a sentence ("Where is the cat?"). */
 const nameInSentence = (slug: string, lang: Lang) => itemName(namesOf(slug), lang).toLocaleLowerCase(lang === 'tr' ? 'tr' : undefined);
@@ -54,6 +54,14 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   useMusic('play_loop_calm');
   const { width } = useWindowDimensions();
   const edyta = useEdyta();
+  const { tilt, sensor } = useTilt();
+  const boardShift = useAnimatedStyle(() => {
+    const o = tiltShift(tilt.get(), DEPTH.items);
+    return { transform: [{ translateX: o.x }, { translateY: o.y }] };
+  });
+  // hide and seek: 1 = the rainbow flies by and somebody gets ready, 2 = the bush is up, your turn
+  const [readyKey, setReadyKey] = useState('');
+  const [roundNo, setRoundNo] = useState(1);
   const moves = useEdytaMoves(edyta);
 
   const [round, setRound] = useState(() => makeRound(scene, mode));
@@ -68,6 +76,11 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   const serial = useRef(0);
   /** set the moment a riddle is answered, so a double tap in the same frame cannot answer twice */
   const busy = useRef(false);
+  const lastWin = useRef(-1);
+  const [win, setWin] = useState<(Win & { item: string }) | null>(null);
+  const [confetti, setConfetti] = useState(0);
+  const [life, setLife] = useState<LifeTrigger>(null);
+  const lastLife = useRef(-1);
   const countedRef = useRef<string[]>([]);
   const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const night = useSharedValue(0);
@@ -95,9 +108,33 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
     return () => clearTimeout(tm);
   }, [prompt, phase, moves]);
 
+  // every hide and seek riddle opens the same way: a rainbow floats across the screen, then the hider ducks behind a bush
   const bubbleText = override ?? (phase === 'end' ? t('end.text') : prompt ? riddleText(prompt) : '');
   const hintItem = prompt && phase === 'ask' && prompt.kind !== 'swap' && misses >= HINT_AFTER_MISSES ? (prompt.targets.find((x) => !counted.includes(x)) ?? null) : null;
-  const hiddenItem = prompt?.kind === 'hidden' && phase === 'ask' ? prompt.key : null;
+  const hideKey = prompt?.kind === 'hidden' ? `${roundNo}.${idx}` : null;
+  const covers = scene.palette.room ? ROOM_COVERS : OUTDOOR_COVERS;
+  // a different hiding place every round (never the same twice in a row)
+  const [coverKind, setCoverKind] = useState<CoverKind>(covers[0]);
+  const stage = hideKey === null || readyKey === hideKey ? 2 : 1;
+  const hiddenItem = prompt?.kind === 'hidden' && phase === 'ask' && stage >= 2 ? prompt.key : null;
+
+  // every hide and seek riddle opens the same way: a rainbow floats across the screen, then the hider ducks behind a bush
+  useEffect(() => {
+    if (hideKey === null || !prompt) return;
+    const who = prompt.key;
+    playSfx('rainbow');
+    const a = setTimeout(() => {
+      setReacts((r) => ({ ...r, [who]: (r[who] ?? 0) + 1 }));
+      // a new hiding place each round, never the same twice in a row (picked while the mist hides the scene)
+      setCoverKind((last) => {
+        const pool = covers.filter((c) => c !== last);
+        return pool[Math.floor(Math.random() * pool.length)];
+      });
+      setReadyKey(hideKey);
+    }, MIST_COVER_MS);
+    return () => clearTimeout(a);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hideKey]);
 
   function riddleText(p: Prompt): string {
     switch (p.kind) {
@@ -132,16 +169,17 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
     if (idx + 1 >= round.length) {
       // a calm end: the scene falls asleep, nothing starts by itself
       setPhase('end');
+      if (!settingsStore.get().done.includes(sceneId)) updateSettings({ done: [...settingsStore.get().done, sceneId] });
       night.set(withTiming(0.38, { duration: 1600 }));
       playSfx('world_complete');
       moves.wave();
     } else {
       setIdx(idx + 1);
     }
-  }, [idx, round.length, night, moves]);
+  }, [idx, round.length, night, moves, sceneId]);
 
   const tapItem = (pl: (typeof scene.items)[number], px: number, cx: number, cy: number) => {
-    if (phase === 'found' || busy.current) return;
+    if (phase === 'found' || busy.current || (mode === 'hidden' && stage < 2)) return;
     const item = ITEMS[pl.item];
     setReacts((r) => ({ ...r, [pl.item]: (r[pl.item] ?? 0) + 1 }));
     const celebrate = (text: string, voice?: string) => {
@@ -149,11 +187,22 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
       setPhase('found');
       serial.current += 1;
       setBurst({ k: serial.current, x: cx, y: cy });
+      // one of five celebrations, never the same twice in a row, plus a rain of confetti
+      let kind = Math.floor(Math.random() * WIN_KINDS);
+      if (kind === lastWin.current) kind = (kind + 1 + Math.floor(Math.random() * (WIN_KINDS - 1))) % WIN_KINDS;
+      lastWin.current = kind;
+      setWin({ kind, k: serial.current, item: pl.item });
+      setConfetti(serial.current);
+      // and the world answers too: something different each time (flowers to pick, a shooting star, butterflies, bees)
+      let li = Math.floor(Math.random() * LIFE_KINDS.length);
+      if (li === lastLife.current) li = (li + 1) % LIFE_KINDS.length;
+      lastLife.current = li;
+      setLife({ k: serial.current, kind: LIFE_KINDS[li] });
       playSfx('correct');
       moves.hop();
-      showText(text, FOUND_PAUSE_MS);
+      showText(text, FOUND_PAUSE_MS + 700);
       if (voice) say(voice);
-      later(next, FOUND_PAUSE_MS);
+      later(next, FOUND_PAUSE_MS + 700);
     };
     if (prompt?.kind === 'swap') {
       // Edyta guesses wrong first (gently funny), then right
@@ -206,6 +255,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   };
 
   const again = () => {
+    setRoundNo((n) => n + 1);
     busy.current = false;
     stopVoice();
     timers.current.forEach(clearTimeout);
@@ -230,7 +280,8 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
 
   return (
     <View style={styles.root}>
-      <Backdrop palette={scene.palette} />
+      <Backdrop palette={scene.palette} tilt={tilt} />
+      {sensor}
       <SafeAreaView style={styles.fill} edges={['top', 'bottom', 'left', 'right']}>
         <View style={styles.top}>
           <RoundButton label={t('ui.home')} onPress={() => router.replace('/')} size={48}>
@@ -245,49 +296,44 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
         </View>
         <View style={styles.boardArea} onLayout={(e) => setBoard({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}>
           {bw > 0 ? (
-            <View style={{ width: bw, height: bh }}>
-              {scene.items.map((pl) => {
+            <Animated.View style={[{ width: bw, height: bh }, boardShift]}>
+              {scene.items.map((pl, i) => {
                 const px = pl.size * bw;
                 const cx = pl.x * bw;
                 const cy = pl.y * bh;
                 const item = ITEMS[pl.item];
                 return (
-                  <View key={pl.item} style={{ position: 'absolute', left: cx - px / 2, top: cy - px / 2, width: px, height: px }}>
+                  <Animated.View key={pl.item} entering={ZoomIn.delay(120 + i * 80).springify().damping(13).mass(0.8)} style={{ position: 'absolute', left: cx - px / 2, top: cy - px / 2, width: px, height: px }}>
+                    {item.floats ? null : <View pointerEvents="none" style={[styles.shadow, { width: px * 0.62, height: px * 0.1, borderRadius: px * 0.05, left: px * 0.19, bottom: px * 0.02 }]} />}
                     <ItemView
                       slug={item.slug}
                       size={px}
                       reaction={item.reaction}
                       react={reacts[pl.item] ?? 0}
                       hint={hintItem === pl.item}
+                      win={win?.item === pl.item ? win : null}
                       label={itemName(namesOf(item.slug), lang)}
                       onTap={() => tapItem(pl, px, cx, cy)}
                     />
-                    {hiddenItem === pl.item ? (
-                      <Animated.View exiting={FadeOut.duration(400)} pointerEvents="none" style={[styles.cover, { borderRadius: px * 0.3 }]} />
-                    ) : null}
-                  </View>
+                    {hiddenItem === pl.item ? <Cover kind={coverKind} width={px} height={px} /> : null}
+                  </Animated.View>
                 );
               })}
               <Sparkle burst={burst} />
-            </View>
+            </Animated.View>
           ) : null}
         </View>
         {phase !== 'end' ? (
           <View style={styles.modes}>
             {MODES.map((m) => (
-              <RoundButton
-                key={m.id}
-                label={t(`mode.${m.id}`)}
-                size={44}
-                tint={!freeMode && mode === m.id ? TONE.sunSoft : TONE.white}
-                onPress={() => updateSettings({ mode: m.id, freeMode: false })}
-              >
-                {m.icon({ size: 26 })}
-              </RoundButton>
+              <ModeButton key={m} mode={m} label={t(`mode.${m}`)} selected={!freeMode && mode === m} onPress={() => updateSettings({ mode: m, freeMode: false })} />
             ))}
           </View>
         ) : null}
       </SafeAreaView>
+      <WorldLife trigger={life} quiet={phase === 'end' || mode === 'hidden' && stage < 2} />
+      <Confetti k={confetti} />
+      <RainbowMist k={hideKey === null ? 0 : roundNo * 100 + idx + 1} />
       <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: TONE.night }, nightStyle]} />
       {phase === 'end' ? (
         <SafeAreaView style={styles.endBar} edges={['bottom']} pointerEvents="box-none">
@@ -309,7 +355,7 @@ const styles = StyleSheet.create({
   top: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 12, paddingTop: 4 },
   bubbleWrap: { flex: 1 },
   boardArea: { flex: 1, alignItems: 'center', justifyContent: 'center' },
-  modes: { flexDirection: 'row', justifyContent: 'center', gap: 10, paddingBottom: 6 },
-  cover: { position: 'absolute', left: '-8%', right: '-8%', bottom: '-4%', height: '66%', backgroundColor: TONE.leafSoft, borderWidth: 3, borderColor: TONE.leaf },
+  shadow: { position: 'absolute', backgroundColor: 'rgba(54,80,66,0.16)' },
+  modes: { flexDirection: 'row', justifyContent: 'center', gap: 16, paddingBottom: 10, paddingTop: 14 },
   endBar: { position: 'absolute', left: 0, right: 0, bottom: 24, flexDirection: 'row', justifyContent: 'center', gap: 28 },
 });

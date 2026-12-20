@@ -11,6 +11,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { playSfx } from '@/audio/sound';
 import { AppText } from '@/components/app-text';
+import { sharedTilt } from '@/hooks/use-tilt';
 import { Backdrop } from '@/components/backdrop';
 import { EdytaBubble, useEdyta } from '@/components/bubble';
 import { HandIcon } from '@/components/icons';
@@ -99,7 +100,7 @@ export default function Tutorial() {
 
   return (
     <View style={styles.root}>
-      <Backdrop palette={PALETTE} />
+      <Backdrop tilt={sharedTilt()} palette={PALETTE} />
       <SafeAreaView style={styles.fill}>
         <View style={styles.top}>
           <View style={styles.bubble}>

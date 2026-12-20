@@ -75,5 +75,9 @@
  "mode.where": "どこかな？",
  "mode.count": "数えよう",
  "mode.hidden": "かくれんぼ",
- "mode.swap": "Edytaに当ててね"
+ "mode.swap": "Edytaに当ててね",
+ "ui.unlockAll": "すべてのシーンを開く",
+ "ui.unlockAllDetail": "おうちの方へ：まだ制作中のシーンも表示されます。中をのぞいてみてください。",
+ "group.party": "パーティーの持ち物",
+ "group.home": "おうちの持ち物"
 }

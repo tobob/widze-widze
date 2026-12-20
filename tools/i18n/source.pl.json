@@ -75,5 +75,9 @@
  "mode.where": "Gdzie jest…?",
  "mode.count": "Liczymy",
  "mode.hidden": "Ukryte",
- "mode.swap": "Zgaduje Edyta"
+ "mode.swap": "Zgaduje Edyta",
+ "ui.unlockAll": "Pokaż wszystkie sceny",
+ "ui.unlockAllDetail": "Dla rodzica: otwiera też sceny, które jeszcze powstają, żeby się rozejrzeć.",
+ "group.party": "rzeczy na przyjęcie",
+ "group.home": "rzeczy w domu"
 }

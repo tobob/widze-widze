@@ -75,5 +75,9 @@
  "mode.where": "Where is…?",
  "mode.count": "Counting",
  "mode.hidden": "Hide and seek",
- "mode.swap": "Edyta guesses"
+ "mode.swap": "Edyta guesses",
+ "ui.unlockAll": "Open all scenes",
+ "ui.unlockAllDetail": "For grown-ups: also opens scenes that are still being built, so you can look around.",
+ "group.party": "party things",
+ "group.home": "things at home"
 }

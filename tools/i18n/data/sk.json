@@ -75,5 +75,9 @@
  "mode.where": "Kde je...?",
  "mode.count": "Počítame",
  "mode.hidden": "Skrývačky",
- "mode.swap": "Edyta uhádne"
+ "mode.swap": "Edyta uhádne",
+ "ui.unlockAll": "Odomknúť všetky scény",
+ "ui.unlockAllDetail": "Pre dospelých: odomknúť aj scény, ktoré sa stále stavajú, aby ste sa mohli pozrieť okolo.",
+ "group.party": "veci na oslavinu",
+ "group.home": "veci doma"
 }
