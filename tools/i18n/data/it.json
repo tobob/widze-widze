@@ -150,5 +150,7 @@
  "group.wind": "strumenti a fiato",
  "group.drums": "tamburi",
  "group.summer": "cose estive",
- "group.shoe": "scarpe"
+ "group.shoe": "scarpe",
+ "mode.album": "Il mio album",
+ "album.empty": "Qui appariranno le cose che trovi nelle scene."
 }

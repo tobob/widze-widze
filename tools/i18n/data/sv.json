@@ -150,5 +150,7 @@
  "group.wind": "blåsinstrument",
  "group.drums": "trummor",
  "group.summer": "sommarsaker",
- "group.shoe": "skor"
+ "group.shoe": "skor",
+ "mode.album": "Mitt album",
+ "album.empty": "Här dyker sakerna upp som du hittar i scenerna."
 }

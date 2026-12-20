@@ -150,5 +150,7 @@
  "group.wind": "instruments à vent",
  "group.drums": "batteries",
  "group.summer": "choses d'été",
- "group.shoe": "chaussures"
+ "group.shoe": "chaussures",
+ "mode.album": "Mon album",
+ "album.empty": "Ici apparaîtront les choses que tu trouves dans les scènes."
 }

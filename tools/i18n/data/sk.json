@@ -150,5 +150,7 @@
  "group.wind": "dýchacie nástroje",
  "group.drums": "bubny",
  "group.summer": "letné veci",
- "group.shoe": "obuv"
+ "group.shoe": "obuv",
+ "mode.album": "Moje album",
+ "album.empty": "Tu sa objavia veci, ktoré nájdeš v scénach."
 }

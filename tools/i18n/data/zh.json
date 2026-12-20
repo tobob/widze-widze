@@ -150,5 +150,7 @@
  "group.wind": "管乐器",
  "group.drums": "鼓类",
  "group.summer": "夏日用品",
- "group.shoe": "鞋子"
+ "group.shoe": "鞋子",
+ "mode.album": "我的相册",
+ "album.empty": "你在场景里找到的东西会出现在这里。"
 }

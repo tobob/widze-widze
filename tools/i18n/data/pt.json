@@ -150,5 +150,7 @@
  "group.wind": "instrumentos de sopro",
  "group.drums": "tambores",
  "group.summer": "coisas de verão",
- "group.shoe": "sapatos"
+ "group.shoe": "sapatos",
+ "mode.album": "Meu álbum",
+ "album.empty": "Aqui vão aparecer as coisas que você encontrar nas cenas."
 }

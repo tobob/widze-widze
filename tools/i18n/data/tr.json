@@ -150,5 +150,7 @@
  "group.wind": "üflemeli çalgılar",
  "group.drums": "davullar",
  "group.summer": "yazlık şeyler",
- "group.shoe": "ayakkabılar"
+ "group.shoe": "ayakkabılar",
+ "mode.album": "Albümüm",
+ "album.empty": "Sahnelerde bulduğun şeyler burada görünecek."
 }

@@ -150,5 +150,7 @@
  "group.wind": "dýchací nástroje",
  "group.drums": "bubny",
  "group.summer": "letní věci",
- "group.shoe": "boty"
+ "group.shoe": "boty",
+ "mode.album": "Moje album",
+ "album.empty": "Tady se objeví věci, které najdeš ve scénách."
 }

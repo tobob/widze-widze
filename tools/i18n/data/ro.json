@@ -150,5 +150,7 @@
  "group.wind": "instrumente de suflat",
  "group.drums": "tobe",
  "group.summer": "lucruri de vară",
- "group.shoe": "pantofi"
+ "group.shoe": "pantofi",
+ "mode.album": "Albumul meu",
+ "album.empty": "Aici vor apărea lucrurile pe care le găsești în scene."
 }

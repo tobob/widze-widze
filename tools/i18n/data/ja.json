@@ -150,5 +150,7 @@
  "group.wind": "管楽器",
  "group.drums": "太鼓",
  "group.summer": "夏のもの",
- "group.shoe": "靴"
+ "group.shoe": "靴",
+ "mode.album": "マイアルバム",
+ "album.empty": "シーンで見つけたものがここに入るよ。"
 }

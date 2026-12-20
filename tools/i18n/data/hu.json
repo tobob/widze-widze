@@ -150,5 +150,7 @@
  "group.wind": "fújós hangszerek",
  "group.drums": "dobozok",
  "group.summer": "nyári dolgok",
- "group.shoe": "cipők"
+ "group.shoe": "cipők",
+ "mode.album": "Az albumom",
+ "album.empty": "Itt jelennek meg a jelenetekben talált dolgok."
 }
