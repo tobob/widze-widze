@@ -77,7 +77,6 @@
  "mode.hidden": "Esconde-esconde",
  "mode.swap": "A Edyta adivinha",
  "ui.unlockAll": "Abrir todas as cenas",
- "ui.unlockAllDetail": "Para os adultos: também abre cenas que ainda estão sendo construídas, para você poder dar uma olhadinha.",
  "group.party": "coisas de festa",
  "group.home": "coisas de casa",
  "group.wild": "animais da floresta",
@@ -152,5 +151,7 @@
  "group.summer": "coisas de verão",
  "group.shoe": "sapatos",
  "mode.album": "Meu álbum",
- "album.empty": "Aqui vão aparecer as coisas que você encontrar nas cenas."
+ "album.empty": "Aqui vão aparecer as coisas que você encontrar nas cenas.",
+ "ui.unlockAllDetail": "Para os adultos: abre todas as cenas de uma vez para você poder explorar. Caso contrário, a próxima cena abre após cada rodada.",
+ "ui.clearAlbum": "Limpar o álbum"
 }

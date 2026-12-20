@@ -77,7 +77,6 @@
  "mode.hidden": "かくれんぼ",
  "mode.swap": "Edytaに当ててね",
  "ui.unlockAll": "すべてのシーンを開く",
- "ui.unlockAllDetail": "おうちの方へ：まだ制作中のシーンも表示されます。中をのぞいてみてください。",
  "group.party": "パーティーの持ち物",
  "group.home": "おうちの持ち物",
  "group.wild": "森の動物たち",
@@ -152,5 +151,7 @@
  "group.summer": "夏のもの",
  "group.shoe": "靴",
  "mode.album": "マイアルバム",
- "album.empty": "シーンで見つけたものがここに入るよ。"
+ "album.empty": "シーンで見つけたものがここに入るよ。",
+ "ui.unlockAllDetail": "おうちの方へ：すべてのシーンを一度に開いて、じっくり見渡すことができます。それ以外は、1ラウンドごとに次のシーンが開きます。",
+ "ui.clearAlbum": "アルバムを空にする"
 }

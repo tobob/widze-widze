@@ -77,7 +77,6 @@
  "mode.hidden": "Rejtőzködés",
  "mode.swap": "Edyta tippeci",
  "ui.unlockAll": "Összefuttasd az összes jelenetet",
- "ui.unlockAllDetail": "Szülőknek: megnyitja az olyan jeleneteket is, amelyek még építés alatt vannak, hogy körültekintsék.",
  "group.party": "szerekkek a bulizón",
  "group.home": "házatájándi tárgyak",
  "group.wild": "erdői állatok",
@@ -152,5 +151,7 @@
  "group.summer": "nyári dolgok",
  "group.shoe": "cipők",
  "mode.album": "Az albumom",
- "album.empty": "Itt jelennek meg a jelenetekben talált dolgok."
+ "album.empty": "Itt jelennek meg a jelenetekben talált dolgok.",
+ "ui.unlockAllDetail": "Szülőkre: megnyitja egyszerre minden jelenetet, hogy körülnézhettek. Máskülön, a következő jelenet egy forduló után nyílik meg.",
+ "ui.clearAlbum": "Törlés az albumból"
 }

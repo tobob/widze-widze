@@ -63,6 +63,7 @@ export default function Parents() {
               <Row label={t('ui.freeMode')} detail={t('ui.freeModeDetail')} k="freeMode" />
               <Row label={t('ui.music')} k="music" />
               <Row label={t('ui.unlockAll')} detail={t('ui.unlockAllDetail')} k="unlockAll" />
+              <Pill label={t('ui.clearAlbum')} onPress={() => updateSettings({ found: [] })} />
               <Pill
                 label={t('ui.guideAgain')}
                 onPress={() => {

@@ -77,7 +77,7 @@
  "mode.hidden": "Hide and seek",
  "mode.swap": "Edyta guesses",
  "ui.unlockAll": "Open all scenes",
- "ui.unlockAllDetail": "For grown-ups: also opens scenes that are still being built, so you can look around.",
+ "ui.unlockAllDetail": "For grown-ups: opens every scene at once, so you can look around. Otherwise the next scene opens after a round.",
  "group.party": "party things",
  "group.home": "things at home",
  "group.wild": "forest animals",
@@ -152,5 +152,6 @@
  "group.summer": "summer things",
  "group.shoe": "shoes",
  "mode.album": "My album",
- "album.empty": "Things you find in the scenes will come here."
+ "album.empty": "Things you find in the scenes will come here.",
+ "ui.clearAlbum": "Clear the album"
 }

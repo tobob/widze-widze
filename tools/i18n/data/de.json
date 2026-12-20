@@ -77,7 +77,6 @@
  "mode.hidden": "Verstecken",
  "mode.swap": "Edyta rät",
  "ui.unlockAll": "Alle Szenen freischalten",
- "ui.unlockAllDetail": "Für die Eltern: Schaltet auch Szenen frei, die noch gebaut werden, damit ihr euch umschauen könnt.",
  "group.party": "Party-Sachen",
  "group.home": "Sachen zu Hause",
  "group.wild": "Waldtiere",
@@ -152,5 +151,7 @@
  "group.summer": "Sommerdinge",
  "group.shoe": "Schuhe",
  "mode.album": "Mein Album",
- "album.empty": "Hier erscheinen die Dinge, die du in den Szenen findest."
+ "album.empty": "Hier erscheinen die Dinge, die du in den Szenen findest.",
+ "ui.unlockAllDetail": "Für die Eltern: Öffnet alle Szenen auf einmal, damit ihr euch umschauen könnt. Ansonsten öffnet sich die nächste Szene nach jeder Runde.",
+ "ui.clearAlbum": "Album leeren"
 }

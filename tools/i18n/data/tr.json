@@ -77,7 +77,6 @@
  "mode.hidden": "Saklambaç",
  "mode.swap": "Edyta tahmin ediyor",
  "ui.unlockAll": "Tüm sahneleri aç",
- "ui.unlockAllDetail": "Ebeveynler için: Henüz yapım aşamasında olan sahneleri de açar, böylece etrafa göz atabilirsiniz.",
  "group.party": "parti eşyaları",
  "group.home": "evdeki eşyalar",
  "group.wild": "orman hayvanları",
@@ -152,5 +151,7 @@
  "group.summer": "yazlık şeyler",
  "group.shoe": "ayakkabılar",
  "mode.album": "Albümüm",
- "album.empty": "Sahnelerde bulduğun şeyler burada görünecek."
+ "album.empty": "Sahnelerde bulduğun şeyler burada görünecek.",
+ "ui.unlockAllDetail": "Ebeveynler için: her sahneyi aynı anda açar, böylece etrafa bakabilirsiniz. Aksi takdirde sonraki sahne her turdan sonra açılır.",
+ "ui.clearAlbum": "Albümü temizle"
 }

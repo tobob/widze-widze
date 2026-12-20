@@ -77,7 +77,6 @@
  "mode.hidden": "Verstoppertje",
  "mode.swap": "Edyta raadt",
  "ui.unlockAll": "Open alle scènes",
- "ui.unlockAllDetail": "Voor de ouders: dit opent ook scènes die nog in ontwikkeling zijn, zodat je even kunt rondkijken.",
  "group.party": "feestdingen",
  "group.home": "dingen in huis",
  "group.wild": "bosdieren",
@@ -152,5 +151,7 @@
  "group.summer": "summer things",
  "group.shoe": "shoes",
  "mode.album": "Mijn album",
- "album.empty": "Hier komen de dingen die je in de scènes vindt."
+ "album.empty": "Hier komen de dingen die je in de scènes vindt.",
+ "ui.unlockAllDetail": "Voor de ouders: hiermee worden alle scènes tegelijk geopend, zodat je even kunt rondkijken. Anders wordt de volgende scène pas na een ronde geopend.",
+ "ui.clearAlbum": "Album wissen"
 }

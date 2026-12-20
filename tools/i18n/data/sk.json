@@ -77,7 +77,6 @@
  "mode.hidden": "Skrývačky",
  "mode.swap": "Edyta uhádne",
  "ui.unlockAll": "Odomknúť všetky scény",
- "ui.unlockAllDetail": "Pre dospelých: odomknúť aj scény, ktoré sa stále stavajú, aby ste sa mohli pozrieť okolo.",
  "group.party": "veci na oslavinu",
  "group.home": "veci doma",
  "group.wild": "lesné zvieratá",
@@ -152,5 +151,7 @@
  "group.summer": "letné veci",
  "group.shoe": "obuv",
  "mode.album": "Moje album",
- "album.empty": "Tu sa objavia veci, ktoré nájdeš v scénach."
+ "album.empty": "Tu sa objavia veci, ktoré nájdeš v scénach.",
+ "ui.unlockAllDetail": "Pre rodičov: odomkne všetky scény naraz, aby ste sa mohli rozhliadať. Inakli sa ďalšia scéna otvorí až po každom kole.",
+ "ui.clearAlbum": "Vymazať album"
 }

@@ -77,7 +77,6 @@
  "mode.hidden": "Escondite",
  "mode.swap": "Edyta adivina",
  "ui.unlockAll": "Abrir todas las escenas",
- "ui.unlockAllDetail": "Para los adultos: también abre escenas que aún se están construyendo, para que puedan echar un vistazo.",
  "group.party": "cosas de fiesta",
  "group.home": "cosas de casa",
  "group.wild": "animales del bosque",
@@ -152,5 +151,7 @@
  "group.summer": "cosas de verano",
  "group.shoe": "zapatos",
  "mode.album": "Mi álbum",
- "album.empty": "Aquí aparecerán las cosas que encuentres en las escenas."
+ "album.empty": "Aquí aparecerán las cosas que encuentres en las escenas.",
+ "ui.unlockAllDetail": "Para los adultos: abre todas las escenas a la vez para que puedan explorar. De lo contrario, la siguiente escena se abrirá después de cada ronda.",
+ "ui.clearAlbum": "Borrar el álbum"
 }

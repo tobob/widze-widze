@@ -77,7 +77,6 @@
  "mode.hidden": "Încăapat",
  "mode.swap": "Edyta ghicește",
  "ui.unlockAll": "Deschide toate scenele",
- "ui.unlockAllDetail": "Pentru părinți: deschide și scenele care sunt încă în construcție, pentru a vă putea uita în jur.",
  "group.party": "lucruri de petrecere",
  "group.home": "lucruri de acasă",
  "group.wild": "animale de pădure",
@@ -152,5 +151,7 @@
  "group.summer": "lucruri de vară",
  "group.shoe": "pantofi",
  "mode.album": "Albumul meu",
- "album.empty": "Aici vor apărea lucrurile pe care le găsești în scene."
+ "album.empty": "Aici vor apărea lucrurile pe care le găsești în scene.",
+ "ui.unlockAllDetail": "Pentru părinți: deschide toate scenele deodată, pentru a putea vedea tot. În caz contrar, următoarea scenă se deschide după fiecare rundă.",
+ "ui.clearAlbum": "Șterge albumul"
 }

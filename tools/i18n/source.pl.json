@@ -77,7 +77,7 @@
  "mode.hidden": "Ukryte",
  "mode.swap": "Zgaduje Edyta",
  "ui.unlockAll": "Pokaż wszystkie sceny",
- "ui.unlockAllDetail": "Dla rodzica: otwiera też sceny, które jeszcze powstają, żeby się rozejrzeć.",
+ "ui.unlockAllDetail": "Dla rodzica: otwiera od razu wszystkie sceny, żeby się rozejrzeć. Inaczej kolejna scena otwiera się po rundzie.",
  "group.party": "rzeczy na przyjęcie",
  "group.home": "rzeczy w domu",
  "group.wild": "zwierzęta z lasu",
@@ -152,5 +152,6 @@
  "group.summer": "letnie rzeczy",
  "group.shoe": "buty",
  "mode.album": "Album",
- "album.empty": "Tu pojawią się rzeczy, które znajdziesz w scenach."
+ "album.empty": "Tu pojawią się rzeczy, które znajdziesz w scenach.",
+ "ui.clearAlbum": "Wyczyść album"
 }

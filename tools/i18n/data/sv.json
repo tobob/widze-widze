@@ -77,7 +77,6 @@
  "mode.hidden": "Kurka",
  "mode.swap": "Edyta gissar",
  "ui.unlockAll": "Lås upp alla scener",
- "ui.unlockAllDetail": "För vuxna: öppnar även scener som fortfarande byggs, så att ni kan titta runt.",
  "group.party": "festingssaker",
  "group.home": "saker hemma",
  "group.wild": "skogsdjur",
@@ -152,5 +151,7 @@
  "group.summer": "sommarsaker",
  "group.shoe": "skor",
  "mode.album": "Mitt album",
- "album.empty": "Här dyker sakerna upp som du hittar i scenerna."
+ "album.empty": "Här dyker sakerna upp som du hittar i scenerna.",
+ "ui.unlockAllDetail": "För vuxna: öppnar alla scener samtidigt så att ni kan titta runt. Annars öppnas nästa scen efter varje runda.",
+ "ui.clearAlbum": "Rensa albumet"
 }

@@ -77,7 +77,6 @@
  "mode.hidden": "Cache-cache",
  "mode.swap": "Edyta devine",
  "ui.unlockAll": "Débloquer toutes les scènes",
- "ui.unlockAllDetail": "Pour les parents : débloque aussi les scènes en cours de création pour pouvoir explorer.",
  "group.party": "choses de fête",
  "group.home": "choses à la maison",
  "group.wild": "animaux de la forêt",
@@ -152,5 +151,7 @@
  "group.summer": "choses d'été",
  "group.shoe": "chaussures",
  "mode.album": "Mon album",
- "album.empty": "Ici apparaîtront les choses que tu trouves dans les scènes."
+ "album.empty": "Ici apparaîtront les choses que tu trouves dans les scènes.",
+ "ui.unlockAllDetail": "Pour les parents : ouvre toutes les scènes d'un coup pour pouvoir explorer. Sinon, la scène suivante s'ouvre après chaque tour.",
+ "ui.clearAlbum": "Effacer l'album"
 }

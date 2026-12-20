@@ -77,7 +77,6 @@
  "mode.hidden": "躲猫猫",
  "mode.swap": "Edyta 来猜",
  "ui.unlockAll": "解锁所有场景",
- "ui.unlockAllDetail": "给家长的话：也会打开正在建设中的场景，方便您到处看看。",
  "group.party": "派对上的物品",
  "group.home": "家里的物品",
  "group.wild": "森林小动物",
@@ -152,5 +151,7 @@
  "group.summer": "夏日用品",
  "group.shoe": "鞋子",
  "mode.album": "我的相册",
- "album.empty": "你在场景里找到的东西会出现在这里。"
+ "album.empty": "你在场景里找到的东西会出现在这里。",
+ "ui.unlockAllDetail": "给家长：一次解锁所有场景，方便您到处看看。否则，每轮结束后才会解锁下一个场景。",
+ "ui.clearAlbum": "清空相册"
 }

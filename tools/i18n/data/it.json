@@ -77,7 +77,6 @@
  "mode.hidden": "Nascondino",
  "mode.swap": "Edyta indovina",
  "ui.unlockAll": "Sblocca tutte le scene",
- "ui.unlockAllDetail": "Per i genitori: sblocca anche le scene in costruzione, così potete dare un'occhiata.",
  "group.party": "cose per la festa",
  "group.home": "cose di casa",
  "group.wild": "animali del bosco",
@@ -152,5 +151,7 @@
  "group.summer": "cose estive",
  "group.shoe": "scarpe",
  "mode.album": "Il mio album",
- "album.empty": "Qui appariranno le cose che trovi nelle scene."
+ "album.empty": "Qui appariranno le cose che trovi nelle scene.",
+ "ui.unlockAllDetail": "Per i genitori: apre tutte le scene insieme, così potete guardarvi intorno. Altrimenti la scena successiva si apre dopo ogni turno.",
+ "ui.clearAlbum": "Svuota l'album"
 }
