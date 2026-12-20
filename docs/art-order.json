@@ -1,0 +1,143 @@
+{
+ "_note": "Gotowe do POST /api/admin/generate (panel: Generuj) albo engine /api/engine/generate. NIE wysłane. Kolejka Boba ma limit 40 do oceny: wysyłać partiami.",
+ "subjects": [
+  {
+   "name": "Edyta z lupą",
+   "name_en": "Edyta the sheep with a magnifying glass",
+   "category": "zwierzeta",
+   "brief": "owieczka Edyta (jak obrazek sheep, biała, kremowa pyszczek) patrzy przez dużą lupę, uśmiech, pk-* części na lupę, głowę i uszy"
+  },
+  {
+   "name": "Edyta macha",
+   "name_en": "Edyta the sheep waving",
+   "category": "zwierzeta",
+   "brief": "ta sama owieczka Edyta stoi i macha kopytkiem na pożegnanie, uśmiech"
+  },
+  {
+   "name": "Edyta ziewa",
+   "name_en": "Edyta the sheep yawning",
+   "category": "zwierzeta",
+   "brief": "ta sama owieczka Edyta ziewa, oczy przymknięte, mała chmurka snu; do sceny „zasypia”"
+  },
+  {
+   "name": "Edyta śpi",
+   "name_en": "Edyta the sheep asleep",
+   "category": "zwierzeta",
+   "brief": "ta sama owieczka Edyta śpi zwinięta w kłębek, oczy zamknięte, spokojna"
+  },
+  {
+   "name": "Rączka wskazująca",
+   "name_en": "pointing hand",
+   "category": "dom",
+   "brief": "dziecięca rączka z wyciągniętym palcem wskazującym (jak podpowiedź dotknięcia), ciepły beż, bez rękawa, 100x100"
+  },
+  {
+   "name": "Kwadratowe okno",
+   "name_en": "square window",
+   "category": "dom",
+   "brief": "kwadratowe okno z firanką i parapetem, widać błękitne niebo, drewniana brązowa ramka"
+  },
+  {
+   "name": "Kawałek pizzy",
+   "name_en": "slice of pizza",
+   "category": "jedzenie",
+   "brief": "trójkątny kawałek pizzy z serem i jedną oliwką, żółty, wyraźny trójkąt"
+  },
+  {
+   "name": "Kawałek arbuza",
+   "name_en": "slice of watermelon",
+   "category": "jedzenie",
+   "brief": "trójkątny klin arbuza: czerwony miąższ, zielona skórka, czarne pestki"
+  },
+  {
+   "name": "Garnek",
+   "name_en": "cooking pot",
+   "category": "dom",
+   "brief": "garnek z pokrywką i dwoma uszkami, niebieski, para w kształcie serduszka"
+  },
+  {
+   "name": "Czajnik",
+   "name_en": "kettle",
+   "category": "dom",
+   "brief": "czajnik z dzióbkiem i gwizdkiem, czerwony, lekka para"
+  },
+  {
+   "name": "Wanna z pianą",
+   "name_en": "bathtub with bubbles",
+   "category": "dom",
+   "brief": "biała wanna na łapkach z pianą i bańkami mydlanymi, bez dziecka"
+  },
+  {
+   "name": "Kołderka w kratkę",
+   "name_en": "patchwork blanket",
+   "category": "dom",
+   "brief": "złożona kołderka w kolorowe kwadraty, do chowania rzeczy pod spodem (scena: ukryte)"
+  },
+  {
+   "name": "Drabina",
+   "name_en": "ladder",
+   "category": "dom",
+   "brief": "drewniana drabina z kilkoma szczeblami, brązowa"
+  },
+  {
+   "name": "Taczka",
+   "name_en": "wheelbarrow",
+   "category": "dom",
+   "brief": "mała czerwona taczka z jedną kolorową kupką siana albo jabłek"
+  },
+  {
+   "name": "Konewka",
+   "name_en": "watering can",
+   "category": "dom",
+   "brief": "zielona konewka z kropelkami wody"
+  },
+  {
+   "name": "Strach na wróble",
+   "name_en": "friendly scarecrow",
+   "category": "dom",
+   "brief": "przyjazny strach na wróble w kapeluszu z łatką, uśmiechnięty, wcale nie straszny, wróbelek na ramieniu"
+  },
+  {
+   "name": "Orzeł",
+   "name_en": "eagle",
+   "category": "zwierzeta",
+   "brief": "przyjazny orzeł z rozpostartymi skrzydłami, brązowy z białą głową"
+  },
+  {
+   "name": "Parasol plażowy",
+   "name_en": "beach umbrella",
+   "category": "dom",
+   "brief": "duży parasol plażowy w czerwono-białe paski wbity w piasek"
+  },
+  {
+   "name": "Boja",
+   "name_en": "buoy",
+   "category": "domki",
+   "brief": "czerwono-biała boja na falach, pływa"
+  },
+  {
+   "name": "Kałuża",
+   "name_en": "puddle",
+   "category": "natura",
+   "brief": "błękitna kałuża z kółkami na wodzie i odbiciem chmurki, kropla spada"
+  },
+  {
+   "name": "Sygnalizacja świetlna",
+   "name_en": "traffic light",
+   "category": "pojazdy",
+   "brief": "pionowa sygnalizacja z trzema kolorowymi światłami: czerwone, żółte, zielone, na szarym słupku"
+  },
+  {
+   "name": "Fontanna",
+   "name_en": "fountain",
+   "category": "domki",
+   "brief": "niska parkowa fontanna z tryskającą wodą i kropelkami, jasnoniebieska"
+  },
+  {
+   "name": "Trzcina",
+   "name_en": "reeds",
+   "category": "natura",
+   "brief": "kępa trzcin z brązowymi kolbami, nad wodą"
+  }
+ ]
+}

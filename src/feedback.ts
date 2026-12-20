@@ -8,7 +8,7 @@ const SITE_LANGS = ['pl', 'en', 'de', 'fr', 'it', 'es', 'pt', 'nl', 'cs', 'sk', 
 const lang = () => (SITE_LANGS.includes(getLang()) ? getLang() : 'en');
 
 export const APP_SLUG = 'widze-widze';
-/** TODO: the app's pages on pastelki.club do not exist yet (see STUDIO.md). */
+/** Support, privacy and terms live on pastelki.club (pl/en; other languages redirect to en). */
 export const appPageUrl = (page: 'support' | 'privacy' | 'terms') => `https://pastelki.club/${lang()}/apps/${APP_SLUG}/${page}`;
 export const feedbackUrl = () => `https://pastelki.club/${lang()}/feedback?app=${APP_SLUG}&utm_source=${APP_SLUG}&utm_medium=app`;
 export const siteUrl = () => `https://pastelki.club/${lang()}/?utm_source=${APP_SLUG}`;
