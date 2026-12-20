@@ -130,6 +130,16 @@
       "reactCompiler": true
     },
     "owner": "tobobu",
-    "backgroundColor": "#FFF8EC"
+    "backgroundColor": "#FFF8EC",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "d785a168-c4d8-4dcb-81c4-13d9483c7978"
+      }
+    }
   }
 }
