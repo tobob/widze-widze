@@ -30,6 +30,8 @@ const png = (xml, file, width = 1024) => fs.writeFileSync(path.join(out, file), 
 
 png(svg(art(0.86, -2, 2), CREAM), 'icon.png');
 png(svg(art(1.0, -2, 2), null), 'splash-icon.png', 1024);
+// Android 12+ draws the splash icon inside a circle (about 2/3 of the 288 dp box): the picture must sit well inside it
+png(svg(art(0.56, -1, 1), null), 'splash-android.png', 1024);
 png(svg(art(0.62, -1, 1), null), 'android-icon-foreground.png');
 png(svg('', CREAM).replace('<circle cx="50" cy="50" r="44" fill="#FEF6D8"/>', ''), 'android-icon-background.png');
 png(svg(`<g fill="none" stroke="#000" stroke-linecap="round"><circle cx="45" cy="45" r="22" stroke-width="9"/><path d="M62 62 L80 80" stroke-width="13"/></g>`, null), 'android-icon-monochrome.png');
