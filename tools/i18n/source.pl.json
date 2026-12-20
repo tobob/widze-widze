@@ -150,5 +150,7 @@
  "group.wind": "instrumenty dęte",
  "group.drums": "bębenki",
  "group.summer": "letnie rzeczy",
- "group.shoe": "buty"
+ "group.shoe": "buty",
+ "mode.album": "Album",
+ "album.empty": "Tu pojawią się rzeczy, które znajdziesz w scenach."
 }

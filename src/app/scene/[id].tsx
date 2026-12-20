@@ -203,6 +203,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
 
   const tapItem = (pl: (typeof scene.items)[number], px: number, cx: number, cy: number) => {
     setAwake(pl.item);
+    if (!settingsStore.get().found.includes(pl.item)) updateSettings({ found: [...settingsStore.get().found, pl.item] });
     setPokes((p) => ({ ...p, [pl.item]: (p[pl.item] ?? 0) + 1 }));
     if (phase === 'found' || busy.current || (mode === 'hidden' && stage < 2)) return;
     const item = ITEMS[pl.item];

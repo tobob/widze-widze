@@ -61,6 +61,13 @@ function Cloud({ x, y, s, t, w }: { x: number; y: number; s: number; t: ReturnTy
   );
 }
 
+/** A grey sky (rain, fog): no sun rays. */
+function isGrey(hex: string): boolean {
+  const n = parseInt(hex.slice(1), 16);
+  const c = [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+  return Math.max(...c) - Math.min(...c) < 40;
+}
+
 /** Soft sun rays: a fan of long pale wedges from the sun that sways a few degrees about once a minute (0.02 Hz). */
 function SunRays({ w, h, t }: { w: number; h: number; t: SharedValue<number> }) {
   const cx = w * 0.82;
@@ -188,9 +195,11 @@ function OutdoorBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: S
               <RadialGradient c={vec(w * 0.82, h * 0.1)} r={w * 0.55} colors={['rgba(255,244,204,0.75)', 'rgba(255,244,204,0)']} />
             </Circle>
           </Layer>
-          <Layer tilt={tilt} depth={DEPTH.sky}>
-            <SunRays w={w} h={h} t={drift} />
-          </Layer>
+          {isGrey(palette.skyTop) ? null : (
+            <Layer tilt={tilt} depth={DEPTH.sky}>
+              <SunRays w={w} h={h} t={drift} />
+            </Layer>
+          )}
           <Layer tilt={tilt} depth={DEPTH.farClouds}>
             <Cloud x={w * 0.1} y={h * 0.16} s={1.1} t={drift} w={w} />
             <Cloud x={w * 0.55} y={h * 0.27} s={0.8} t={drift} w={w} />

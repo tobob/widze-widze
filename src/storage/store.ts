@@ -14,12 +14,14 @@ export type Settings = {
   unlockAll: boolean;
   /** Scenes whose round the child has played to the end (only used to open the next scene; never shown as a score). */
   done: string[];
+  /** Things the child has found (tapped) in scenes: only used by the quiet Album. */
+  found: string[];
   tutorialSeen: boolean;
   lang: string | null;
 };
 
 const KEY = 'widzewidze.settings.v1';
-const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, mode: 'spy', unlockAll: false, done: [], tutorialSeen: false, lang: null };
+const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, mode: 'spy', unlockAll: false, done: [], found: [], tutorialSeen: false, lang: null };
 
 let state: Settings | null = null;
 const listeners = new Set<() => void>();

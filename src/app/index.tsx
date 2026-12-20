@@ -127,16 +127,16 @@ export default function Start() {
               </Animated.View>
             );
           })}
-          {(['room', 'walk'] as const).map((k, j) => (
+          {(['room', 'walk', 'album'] as const).map((k, j) => (
             <Animated.View key={k} entering={FadeInDown.delay(300 + (SCENES.length + j) * 120).springify().damping(14)}>
               <Pressable
                 onPress={() => router.push(`/${k}`)}
                 accessibilityRole="button"
                 accessibilityLabel={t(`mode.${k}`)}
-                style={({ pressed }) => [styles.card, { width: card, height: card, backgroundColor: k === 'room' ? '#FDEBDB' : '#E3F4E5' }, pressed && styles.pressed]}
+                style={({ pressed }) => [styles.card, { width: card, height: card, backgroundColor: k === 'room' ? '#FDEBDB' : k === 'walk' ? '#E3F4E5' : '#F0E8F8' }, pressed && styles.pressed]}
               >
                 <View style={styles.row}>
-                  {(k === 'room' ? ['ball', 'apple', 'teddy'] : ['dog', 'cloud', 'tree']).map((id) => (
+                  {(k === 'room' ? ['ball', 'apple', 'teddy'] : k === 'walk' ? ['dog', 'cloud', 'tree'] : ['cow', 'sun', 'cat']).map((id) => (
                     <Art key={id} slug={ITEMS[id].slug} size={card * 0.3} />
                   ))}
                 </View>
