@@ -13,6 +13,7 @@ import { DEPTH, tiltShift, useTilt } from '@/hooks/use-tilt';
 import { EdytaBubble, useEdyta } from '@/components/bubble';
 import { EyeIcon, GridIcon, HomeIcon, ReplayIcon } from '@/components/icons';
 import { ModeButton } from '@/components/mode-button';
+import { BigNumber, NumberBadge, type CountShow } from '@/components/count-number';
 import { Confetti } from '@/components/confetti';
 import { LIFE_KINDS, WorldLife, type LifeTrigger } from '@/components/world-life';
 import { ItemView, WIN_KINDS, type Win } from '@/components/item-view';
@@ -51,6 +52,10 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   const scene = sceneById(sceneId)!;
   const { lang, t, tf } = useT();
   const { freeMode } = useSettings();
+  // every visit starts with the classic "I spy" (a grown-up's last choice does not surprise the child)
+  useEffect(() => {
+    updateSettings({ mode: 'spy', freeMode: false });
+  }, []);
   useMusic('play_loop_calm');
   const { width } = useWindowDimensions();
   const edyta = useEdyta();
@@ -79,6 +84,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   const lastWin = useRef(-1);
   const [win, setWin] = useState<(Win & { item: string }) | null>(null);
   const [confetti, setConfetti] = useState(0);
+  const [bigNum, setBigNum] = useState<CountShow>(null);
   const [life, setLife] = useState<LifeTrigger>(null);
   const lastLife = useRef(-1);
   const countedRef = useRef<string[]>([]);
@@ -235,9 +241,12 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
         serial.current += 1;
         setBurst({ k: serial.current, x: cx, y: cy });
         playSfx('pop');
+        setBigNum({ k: serial.current, n: now.length, last: false });
         say(`item.${item.slug}`);
         showText(String(now.length), 2400);
       } else {
+        serial.current += 1;
+        setBigNum({ k: serial.current, n: now.length, last: true });
         celebrate(tf('count.done', { n: String(now.length), x: t(`group.${prompt.key}`) }));
       }
       return;
@@ -284,13 +293,13 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
       {sensor}
       <SafeAreaView style={styles.fill} edges={['top', 'bottom', 'left', 'right']}>
         <View style={styles.top}>
-          <RoundButton label={t('ui.home')} onPress={() => router.replace('/')} size={48}>
+          <RoundButton label={t('ui.home')} onPress={() => router.replace('/')} size={60}>
             <HomeIcon />
           </RoundButton>
           <View style={styles.bubbleWrap}>
             <EdytaBubble text={bubbleText || t('ui.freeMode')} state={edyta} size={width > 700 ? 110 : 84} onPress={repeat} />
           </View>
-          <RoundButton label={t('ui.freeMode')} onPress={() => updateSettings({ freeMode: !freeMode })} size={48} tint={freeMode ? TONE.sunSoft : TONE.white}>
+          <RoundButton label={t('ui.freeMode')} onPress={() => updateSettings({ freeMode: !freeMode })} size={60} tint={freeMode ? TONE.sunSoft : TONE.white}>
             <EyeIcon off={freeMode} />
           </RoundButton>
         </View>
@@ -315,6 +324,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
                       label={itemName(namesOf(item.slug), lang)}
                       onTap={() => tapItem(pl, px, cx, cy)}
                     />
+                    {prompt?.kind === 'count' && counted.includes(pl.item) ? <NumberBadge n={counted.indexOf(pl.item) + 1} size={px} /> : null}
                     {hiddenItem === pl.item ? <Cover kind={coverKind} width={px} height={px} /> : null}
                   </Animated.View>
                 );
@@ -332,6 +342,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
         ) : null}
       </SafeAreaView>
       <WorldLife trigger={life} quiet={phase === 'end' || mode === 'hidden' && stage < 2} />
+      <BigNumber show={bigNum} />
       <Confetti k={confetti} />
       <RainbowMist k={hideKey === null ? 0 : roundNo * 100 + idx + 1} />
       <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: TONE.night }, nightStyle]} />

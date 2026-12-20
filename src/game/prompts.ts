@@ -67,7 +67,10 @@ export function countRound(scene: Scene, length = ROUND_LENGTH): Prompt[] {
 
 /** "Somebody is hiding!": one item peeks out from behind a bush; touching it says peekaboo. */
 export function hiddenRound(scene: Scene, length = ROUND_LENGTH): Prompt[] {
-  return shuffle(scene.items.map((p) => p.item))
+  // only things that can sensibly hide: not the barn, the tree, the sun, a lamp (they cannot move), nor floating things
+  const FIXED = new Set(['tree', 'barn', 'tractor', 'sun', 'cloud', 'rainbow', 'balloon', 'lamp', 'clock']);
+  const movable = scene.items.map((p) => p.item).filter((i) => !FIXED.has(i));
+  return shuffle(movable)
     .slice(0, length)
     .map((item) => ({ kind: 'hidden' as const, key: item, id: `hidden.${item}`, targets: [item] }));
 }

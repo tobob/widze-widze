@@ -27,9 +27,9 @@ export const ITEMS: Record<string, Item> = {
   book: { slug: 'book', group: 'home', colours: ['green'], shapes: ['square'], reaction: 'squish' },
   lamp: { slug: 'lamp', group: 'home', colours: ['orange'], reaction: 'wiggle' },
   'heart-toy': { slug: 'heart-toy', group: 'party', colours: ['pink'], shapes: ['heart'], reaction: 'squish' },
-  star: { slug: 'star', floats: true, group: 'party', colours: ['yellow'], shapes: ['star'], reaction: 'spin' },
+  star: { slug: 'star', group: 'party', colours: ['yellow'], shapes: ['star'], reaction: 'spin' },
   'party-hat': { slug: 'party-hat', group: 'party', colours: ['blue'], shapes: ['triangle'], reaction: 'wiggle' },
-  clock: { slug: 'clock', floats: true, group: 'home', colours: ['blue'], shapes: ['round'], reaction: 'wiggle' },
+  clock: { slug: 'clock', group: 'home', colours: ['blue'], shapes: ['round'], reaction: 'wiggle' },
   // garden
   bee: { slug: 'bee', floats: true, group: 'bug', colours: ['yellow'], sound: 'bzz', reaction: 'sway' },
   butterfly: { slug: 'butterfly', floats: true, group: 'bug', colours: ['purple'], reaction: 'sway' },

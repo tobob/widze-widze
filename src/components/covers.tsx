@@ -200,8 +200,8 @@ function Puff({ w, h }: { w: number; h: number }) {
 const DRAW: Record<CoverKind, (p: { w: number; h: number }) => React.ReactElement> = { bush: Bush, rock: Rock, crate: Crate, log: Log, blanket: Blanket, box: Box, bag: Bag, puff: Puff };
 
 export const Cover = memo(function Cover({ kind, width, height }: { kind: CoverKind; width: number; height: number }) {
-  const w = width * 1.3;
-  const h = height * 0.86;
+  const w = width * 1.4;
+  const h = height * 1.0;
   const Draw = DRAW[kind];
   return (
     <Animated.View

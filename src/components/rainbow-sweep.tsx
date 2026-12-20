@@ -10,9 +10,9 @@ import { useEffect } from 'react';
 import { StyleSheet, useWindowDimensions } from 'react-native';
 import { Easing, ReduceMotion, useDerivedValue, useSharedValue, withTiming } from 'react-native-reanimated';
 
-export const MIST_MS = 2600;
+export const MIST_MS = 2200;
 /** the veil is thickest at this point of the pass */
-export const MIST_COVER_MS = 1250;
+export const MIST_COVER_MS = 1000;
 
 const SRC = Skia.RuntimeEffect.Make(`
 uniform float2 size;
