@@ -101,19 +101,12 @@ KIDS CATEGORY (GUIDELINE 1.3)
 - Other user/device data: none. Progress and settings stay on the device; no accounts, IDs or IDFA.
 ```
 
-## 3. Zrzuty ekranu (do zrobienia: osobna ścieżka)
+## 3. Zrzuty ekranu
 
-Rozmiary: **iPhone 6.9"** (1320×2868, `APP_IPHONE_67`) i **iPad 13"** (2064×2752, `APP_IPAD_PRO_3GEN_129`); 6 sztuk na rozmiar,
-po jednym zestawie na język (pl, en, a reszta wg możliwości). W `store.config.json` nie ma jeszcze wpisów `screenshots`
-(plików nie ma; dodaj ścieżki `store/screenshots/<loc>/iphone69_*.png` i `ipad13_*.png` po wygenerowaniu, jak w Pasujkach).
-Proponowana kolejność (marka Pastelek, `pastelki/docs/BRAND.md`, Nunito, pastelowe tło):
-1. Scena „Podwórko” z dymkiem Edyty „Widzę, widzę coś czerwonego” (tryb Widzę, widzę)
-2. Scena „Kuchnia” w trybie Liczymy
-3. Scena „Staw” w trybie Gdzie jest…?
-4. Scena „Plaża” w trybie Ukryte (odkrywanie)
-5. Edyta zgaduje (zabawa dla rodzica i dziecka razem)
-6. Ekran startowy z kartami scen oraz „W pokoju / Spacer / Album”
-Podpisy na zrzutach bez długiego myślnika, ton spokojny; bez gwiazdek i nagród na obrazkach (aplikacja ich nie ma).
+Rozmiary: **iPhone 6.9"** (1320×2868, `APP_IPHONE_67`) i **iPad 13"** (2064×2752, `APP_IPAD_PRO_3GEN_129`). Zestawy 6 + 6 w `store/screenshots/pl` i
+`store/screenshots/en` (od innej ścieżki, są też `store/marketing/`); w `store.config.json` podpięte dla pl, en-US i en-GB
+(kolejność: home, farm, counting, underwater, room, christmas). Pozostałe 18 lokalizacji nie ma własnych zrzutów: ASC pokaże
+zrzuty języka głównego (pl), albo trzeba je dorobić. Podpisy na zrzutach bez długiego myślnika, ton spokojny.
 
 ## 4. Lista przed „Add for Review” (`docs/RELEASE_CHECKLIST.md` + `STORE_REVIEW_LESSONS.md`)
 
@@ -137,7 +130,7 @@ Sklep
 - [ ] **Strony na pastelki.club** `/{lang}/apps/widze-widze/support|privacy|terms`: kod jest, ale na produkcji dziś **404** (deploy zablokowany, szkic czeka na zatwierdzenie Boba). Privacy URL jest wymagany przez ASC: to blokuje „Add for Review” (osobna ścieżka)
 - [ ] Strona marketingowa `/{lang}/apps/widze-widze` (Marketing URL; opcjonalne, po wydaniu)
 - [x] Teksty sklepowe w 21 lokalizacjach (`store.config.json`), limity sprawdzone skryptem; [ ] 15 języków z Jacka wymaga przeglądu
-- [ ] Zrzuty iPhone 6.9" i iPad 13" (osobna ścieżka)
+- [x] Zrzuty iPhone 6.9" i iPad 13" dla pl i en (podpięte w config); [ ] Bob ogląda zestaw
 - [x] App Privacy = Data Not Collected (odpowiedź wyżej); [ ] kliknąć w ASC (Bob)
 - [x] Review Notes z sekcją „KIDS CATEGORY (GUIDELINE 1.3)” od pierwszego zgłoszenia
 - [ ] Nagranie ekranu z fizycznego iPhone'a (uruchomienie, przewodnik Edyty, scena, bramka rodzica, obszar rodzica) jako Attachment (Bob)

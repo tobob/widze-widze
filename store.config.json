@@ -65,7 +65,25 @@
         "promoText": "Spokojna zabawa w „widzę, widzę” dla rodzica i dziecka od 2 do 5 lat. 36 scen, owieczka Edyta czyta zagadki. Bez reklam, bez internetu, bez zbierania danych.",
         "supportUrl": "https://pastelki.club/pl/apps/widze-widze/support",
         "privacyPolicyUrl": "https://pastelki.club/pl/apps/widze-widze/privacy",
-        "marketingUrl": "https://pastelki.club/pl/apps/widze-widze?utm_source=widze-widze&utm_medium=appstore"
+        "marketingUrl": "https://pastelki.club/pl/apps/widze-widze?utm_source=widze-widze&utm_medium=appstore",
+        "screenshots": {
+          "APP_IPHONE_67": [
+            "store/screenshots/pl/iphone69_1home.png",
+            "store/screenshots/pl/iphone69_2farm.png",
+            "store/screenshots/pl/iphone69_3counting.png",
+            "store/screenshots/pl/iphone69_4underwater.png",
+            "store/screenshots/pl/iphone69_5room.png",
+            "store/screenshots/pl/iphone69_6christmas.png"
+          ],
+          "APP_IPAD_PRO_3GEN_129": [
+            "store/screenshots/pl/ipad13_1home.png",
+            "store/screenshots/pl/ipad13_2farm.png",
+            "store/screenshots/pl/ipad13_3counting.png",
+            "store/screenshots/pl/ipad13_4underwater.png",
+            "store/screenshots/pl/ipad13_5room.png",
+            "store/screenshots/pl/ipad13_6christmas.png"
+          ]
+        }
       },
       "en-US": {
         "title": "I Spy with Edyta",
@@ -88,7 +106,25 @@
         "promoText": "A calm game of \"I spy\" for a grown-up and a child aged 2 to 5. 36 scenes, and Edyta the sheep reads the riddles. No ads, no internet needed, no data collected.",
         "supportUrl": "https://pastelki.club/en/apps/widze-widze/support",
         "privacyPolicyUrl": "https://pastelki.club/en/apps/widze-widze/privacy",
-        "marketingUrl": "https://pastelki.club/en/apps/widze-widze?utm_source=widze-widze&utm_medium=appstore"
+        "marketingUrl": "https://pastelki.club/en/apps/widze-widze?utm_source=widze-widze&utm_medium=appstore",
+        "screenshots": {
+          "APP_IPHONE_67": [
+            "store/screenshots/en/iphone69_1home.png",
+            "store/screenshots/en/iphone69_2farm.png",
+            "store/screenshots/en/iphone69_3counting.png",
+            "store/screenshots/en/iphone69_4underwater.png",
+            "store/screenshots/en/iphone69_5room.png",
+            "store/screenshots/en/iphone69_6christmas.png"
+          ],
+          "APP_IPAD_PRO_3GEN_129": [
+            "store/screenshots/en/ipad13_1home.png",
+            "store/screenshots/en/ipad13_2farm.png",
+            "store/screenshots/en/ipad13_3counting.png",
+            "store/screenshots/en/ipad13_4underwater.png",
+            "store/screenshots/en/ipad13_5room.png",
+            "store/screenshots/en/ipad13_6christmas.png"
+          ]
+        }
       },
       "en-GB": {
         "title": "I Spy with Edyta",
@@ -111,7 +147,25 @@
         "promoText": "A calm game of \"I spy\" for a grown-up and a child aged 2 to 5. 36 scenes, and Edyta the sheep reads the riddles. No ads, no internet needed, no data collected.",
         "supportUrl": "https://pastelki.club/en/apps/widze-widze/support",
         "privacyPolicyUrl": "https://pastelki.club/en/apps/widze-widze/privacy",
-        "marketingUrl": "https://pastelki.club/en/apps/widze-widze?utm_source=widze-widze&utm_medium=appstore"
+        "marketingUrl": "https://pastelki.club/en/apps/widze-widze?utm_source=widze-widze&utm_medium=appstore",
+        "screenshots": {
+          "APP_IPHONE_67": [
+            "store/screenshots/en/iphone69_1home.png",
+            "store/screenshots/en/iphone69_2farm.png",
+            "store/screenshots/en/iphone69_3counting.png",
+            "store/screenshots/en/iphone69_4underwater.png",
+            "store/screenshots/en/iphone69_5room.png",
+            "store/screenshots/en/iphone69_6christmas.png"
+          ],
+          "APP_IPAD_PRO_3GEN_129": [
+            "store/screenshots/en/ipad13_1home.png",
+            "store/screenshots/en/ipad13_2farm.png",
+            "store/screenshots/en/ipad13_3counting.png",
+            "store/screenshots/en/ipad13_4underwater.png",
+            "store/screenshots/en/ipad13_5room.png",
+            "store/screenshots/en/ipad13_6christmas.png"
+          ]
+        }
       },
       "de-DE": {
         "title": "Ich sehe was mit Edyta",

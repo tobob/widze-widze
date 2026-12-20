@@ -55,6 +55,11 @@ def main():
         e = entry(loc, key, site)
         rn = old.get('apple', {}).get('info', {}).get(loc, {}).get('releaseNotes')
         if rn: e['releaseNotes'] = rn
+        shots = {'pl': 'pl', 'en-US': 'en', 'en-GB': 'en'}.get(loc)  # other locales fall back to the primary language's screenshots in ASC
+        if shots:
+            names = {'APP_IPHONE_67': 'iphone69', 'APP_IPAD_PRO_3GEN_129': 'ipad13'}
+            e['screenshots'] = {dev: [f'store/screenshots/{shots}/{pre}_{n}.png' for n in ['1home', '2farm', '3counting', '4underwater', '5room', '6christmas']] for dev, pre in names.items()}
+            assert all((ROOT / f).exists() for v in e['screenshots'].values() for f in v), loc
         info[loc] = e
     cfg = {'configVersion': 0, 'apple': {
         'copyright': '2026 tobob',
