@@ -127,6 +127,23 @@ export default function Start() {
               </Animated.View>
             );
           })}
+          {(['room', 'walk'] as const).map((k, j) => (
+            <Animated.View key={k} entering={FadeInDown.delay(300 + (SCENES.length + j) * 120).springify().damping(14)}>
+              <Pressable
+                onPress={() => router.push(`/${k}`)}
+                accessibilityRole="button"
+                accessibilityLabel={t(`mode.${k}`)}
+                style={({ pressed }) => [styles.card, { width: card, height: card, backgroundColor: k === 'room' ? '#FDEBDB' : '#E3F4E5' }, pressed && styles.pressed]}
+              >
+                <View style={styles.row}>
+                  {(k === 'room' ? ['ball', 'apple', 'teddy'] : ['dog', 'cloud', 'tree']).map((id) => (
+                    <Art key={id} slug={ITEMS[id].slug} size={card * 0.3} />
+                  ))}
+                </View>
+                <AppText style={styles.cardTitle}>{t(`mode.${k}`)}</AppText>
+              </Pressable>
+            </Animated.View>
+          ))}
         </ScrollView>
       </SafeAreaView>
     </View>

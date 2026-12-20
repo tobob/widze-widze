@@ -86,5 +86,11 @@
  "scene.forest": "Las",
  "scene.spring": "Wiosna",
  "scene.autumn": "Jesień",
- "scene.winter": "Zima"
+ "scene.winter": "Zima",
+ "room.ask": "Znajdź w swoim pokoju coś {x}!",
+ "room.hint": "Odłóżcie telefon i rozejrzyjcie się razem.",
+ "room.found": "Znaleźliśmy!",
+ "walk.hint": "Wypatrujcie tego na spacerze albo z okna. Dotknij każdą rzecz, którą zobaczycie.",
+ "mode.room": "W pokoju",
+ "mode.walk": "Spacer"
 }

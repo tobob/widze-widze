@@ -86,5 +86,11 @@
  "scene.forest": "Forest",
  "scene.spring": "Spring",
  "scene.autumn": "Autumn",
- "scene.winter": "Winter"
+ "scene.winter": "Winter",
+ "room.ask": "Find something {x} in your room!",
+ "room.hint": "Put the phone down and look around together.",
+ "room.found": "We found it!",
+ "walk.hint": "Look out for these on your walk, or from the window. Tap each one you spot.",
+ "mode.room": "In your room",
+ "mode.walk": "A walk"
 }
