@@ -39,6 +39,10 @@ export default function SceneScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const scene = sceneById(id);
   const { mode, unlockAll, done } = useSettings();
+  // every visit starts with the classic "I spy" (a grown-up's last choice does not surprise the child); once per visit
+  useEffect(() => {
+    updateSettings({ mode: 'spy', freeMode: false });
+  }, [id]);
   if (!scene || !isOpen(scene.id, done, unlockAll)) return null;
   // changing the mode starts a fresh round
   return <Play key={`${scene.id}.${mode}`} sceneId={scene.id} mode={mode} />;
@@ -53,10 +57,6 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   const scene = sceneById(sceneId)!;
   const { lang, t, tf } = useT();
   const { freeMode } = useSettings();
-  // every visit starts with the classic "I spy" (a grown-up's last choice does not surprise the child)
-  useEffect(() => {
-    updateSettings({ mode: 'spy', freeMode: false });
-  }, []);
   useMusic('play_loop_calm');
   const { width } = useWindowDimensions();
   const edyta = useEdyta();

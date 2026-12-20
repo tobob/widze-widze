@@ -99,11 +99,28 @@ export default function Start() {
           </View>
         </View>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.cards} style={styles.cardsScroll}>
+          {(['room', 'walk', 'album'] as const).map((k, j) => (
+            <Animated.View key={k} entering={FadeInDown.delay(300 + j * 120).springify().damping(14)}>
+              <Pressable
+                onPress={() => router.push(`/${k}`)}
+                accessibilityRole="button"
+                accessibilityLabel={t(`mode.${k}`)}
+                style={({ pressed }) => [styles.card, { width: card, height: card, backgroundColor: k === 'room' ? '#FDEBDB' : k === 'walk' ? '#E3F4E5' : '#F0E8F8' }, pressed && styles.pressed]}
+              >
+                <View style={styles.row}>
+                  {(k === 'room' ? ['ball', 'apple', 'teddy'] : k === 'walk' ? ['dog', 'cloud', 'tree'] : ['cow', 'sun', 'cat']).map((id) => (
+                    <Art key={id} slug={ITEMS[id].slug} size={card * 0.3} />
+                  ))}
+                </View>
+                <AppText style={styles.cardTitle}>{t(`mode.${k}`)}</AppText>
+              </Pressable>
+            </Animated.View>
+          ))}
           {SCENES.map((s, i) => {
             const slugs = s.items.slice(0, 3).map((p) => ITEMS[p.item].slug);
             const open = isOpen(s.id, done, unlockAll);
             return (
-              <Animated.View key={s.id} entering={FadeInDown.delay(300 + i * 120).springify().damping(14)}>
+              <Animated.View key={s.id} entering={FadeInDown.delay(300 + Math.min(i, 8) * 120).springify().damping(14)}>
                 <Pressable
                   disabled={!open}
                   onPress={() => router.push(`/scene/${s.id}`)}
@@ -127,23 +144,6 @@ export default function Start() {
               </Animated.View>
             );
           })}
-          {(['room', 'walk', 'album'] as const).map((k, j) => (
-            <Animated.View key={k} entering={FadeInDown.delay(300 + (SCENES.length + j) * 120).springify().damping(14)}>
-              <Pressable
-                onPress={() => router.push(`/${k}`)}
-                accessibilityRole="button"
-                accessibilityLabel={t(`mode.${k}`)}
-                style={({ pressed }) => [styles.card, { width: card, height: card, backgroundColor: k === 'room' ? '#FDEBDB' : k === 'walk' ? '#E3F4E5' : '#F0E8F8' }, pressed && styles.pressed]}
-              >
-                <View style={styles.row}>
-                  {(k === 'room' ? ['ball', 'apple', 'teddy'] : k === 'walk' ? ['dog', 'cloud', 'tree'] : ['cow', 'sun', 'cat']).map((id) => (
-                    <Art key={id} slug={ITEMS[id].slug} size={card * 0.3} />
-                  ))}
-                </View>
-                <AppText style={styles.cardTitle}>{t(`mode.${k}`)}</AppText>
-              </Pressable>
-            </Animated.View>
-          ))}
         </ScrollView>
       </SafeAreaView>
     </View>
