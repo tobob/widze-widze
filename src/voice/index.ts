@@ -11,6 +11,7 @@ import { createAudioPlayer, type AudioPlayer } from 'expo-audio';
 import { out } from '@/audio/sound';
 import { getLang, hasVoice } from '@/i18n';
 import { settingsStore } from '@/storage/store';
+import { ITEMS } from '@/game/items';
 import type { Prompt } from '@/game/types';
 
 type Clips = Record<string, number>;
@@ -61,9 +62,28 @@ export function say(id: string) {
   if (voiceEnabled()) playClip(id);
 }
 
-/** Speak a riddle: the opening "I spy something..." clip, then the trait clip. */
+/** Clip ids (opening, then the rest) for a riddle. Item names reuse the `item.<slug>` clips. */
+function promptClips(p: Prompt): [string, string | undefined] {
+  switch (p.kind) {
+    case 'sound':
+      return ['lead.sound', p.id];
+    case 'where':
+      return ['lead.where', `item.${ITEMS[p.key].slug}`];
+    case 'count':
+      return ['lead.count', undefined];
+    case 'hidden':
+      return ['lead.hidden', undefined];
+    case 'swap':
+      return ['lead.swap', undefined];
+    default:
+      return ['lead', p.id];
+  }
+}
+
+/** Speak a riddle: the opening clip, then the trait (or item name) clip. */
 export function sayPrompt(p: Prompt) {
   if (!voiceEnabled()) return;
-  playClip(p.kind === 'sound' ? 'lead.sound' : 'lead');
-  timer = setTimeout(() => playClip(p.id), LEAD_GAP_MS);
+  const [lead, rest] = promptClips(p);
+  playClip(lead);
+  if (rest) timer = setTimeout(() => playClip(rest), LEAD_GAP_MS);
 }

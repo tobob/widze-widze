@@ -8,12 +8,14 @@ export type Settings = {
   edytaReads: boolean;
   /** Parent mode: scenes are only for free tapping, no riddles. */
   freeMode: boolean;
+  /** Last chosen play mode (riddle type); free play is `freeMode`. */
+  mode: 'spy' | 'where' | 'count' | 'hidden' | 'swap';
   tutorialSeen: boolean;
   lang: string | null;
 };
 
 const KEY = 'widzewidze.settings.v1';
-const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, tutorialSeen: false, lang: null };
+const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, mode: 'spy', tutorialSeen: false, lang: null };
 
 let state: Settings | null = null;
 const listeners = new Set<() => void>();

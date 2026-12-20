@@ -1,24 +1,25 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
-import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
+import Animated, { FadeOut, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { namesOf } from '@/art/art';
 import { playSfx } from '@/audio/sound';
 import { Backdrop } from '@/components/backdrop';
 import { EdytaBubble, useEdyta } from '@/components/bubble';
-import { EyeIcon, GridIcon, HomeIcon, ReplayIcon } from '@/components/icons';
+import { CountIcon, EyeIcon, GridIcon, HiddenIcon, HomeIcon, ReplayIcon, SwapIcon, WhereIcon } from '@/components/icons';
 import { ItemView } from '@/components/item-view';
 import { RoundButton } from '@/components/round-button';
 import { Sparkle, type Burst } from '@/components/sparkle';
 import { TONE } from '@/constants/ui';
 import { ITEMS } from '@/game/items';
-import { makeRound } from '@/game/prompts';
+import { makeRound, swapDecoy } from '@/game/prompts';
+import type { Mode, Prompt } from '@/game/types';
 import { sceneById } from '@/game/scenes';
 import { useEdytaMoves } from '@/game/use-edyta-moves';
 import { useMusic } from '@/hooks/use-music';
-import { itemName, promptText, useT } from '@/i18n';
+import { itemName, promptText, useT, type Lang } from '@/i18n';
 import { updateSettings, useSettings } from '@/storage/store';
 import { say, sayPrompt, stopVoice } from '@/voice';
 
@@ -29,23 +30,37 @@ const HINT_AFTER_MISSES = 3;
 export default function SceneScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const scene = sceneById(id);
+  const { mode } = useSettings();
   if (!scene || !scene.ready) return null;
-  return <Play key={scene.id} sceneId={scene.id} />;
+  // changing the mode starts a fresh round
+  return <Play key={`${scene.id}.${mode}`} sceneId={scene.id} mode={mode} />;
 }
 
-function Play({ sceneId }: { sceneId: string }) {
+const MODES: { id: Mode; icon: (p: { size: number }) => React.ReactElement }[] = [
+  { id: 'spy', icon: (p) => <EyeIcon {...p} /> },
+  { id: 'where', icon: (p) => <WhereIcon {...p} /> },
+  { id: 'count', icon: (p) => <CountIcon {...p} /> },
+  { id: 'hidden', icon: (p) => <HiddenIcon {...p} /> },
+  { id: 'swap', icon: (p) => <SwapIcon {...p} /> },
+];
+
+/** Lower-case name for use inside a sentence ("Where is the cat?"). */
+const nameInSentence = (slug: string, lang: Lang) => itemName(namesOf(slug), lang).toLocaleLowerCase(lang === 'tr' ? 'tr' : undefined);
+
+function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   const scene = sceneById(sceneId)!;
-  const { lang, t } = useT();
+  const { lang, t, tf } = useT();
   const { freeMode } = useSettings();
   useMusic('play_loop_calm');
   const { width } = useWindowDimensions();
   const edyta = useEdyta();
   const moves = useEdytaMoves(edyta);
 
-  const [round, setRound] = useState(() => makeRound(scene));
+  const [round, setRound] = useState(() => makeRound(scene, mode));
   const [idx, setIdx] = useState(0);
   const [misses, setMisses] = useState(0);
   const [phase, setPhase] = useState<'ask' | 'found' | 'end'>('ask');
+  const [counted, setCounted] = useState<string[]>([]);
   const [override, setOverride] = useState<string | null>(null);
   const [reacts, setReacts] = useState<Record<string, number>>({});
   const [burst, setBurst] = useState<Burst | null>(null);
@@ -77,8 +92,24 @@ function Play({ sceneId }: { sceneId: string }) {
     return () => clearTimeout(tm);
   }, [prompt, phase, moves]);
 
-  const bubbleText = override ?? (phase === 'end' ? t('end.text') : prompt ? promptText(prompt.kind, prompt.key, lang) : '');
-  const hintItem = prompt && phase === 'ask' && misses >= HINT_AFTER_MISSES ? prompt.targets[0] : null;
+  const bubbleText = override ?? (phase === 'end' ? t('end.text') : prompt ? riddleText(prompt) : '');
+  const hintItem = prompt && phase === 'ask' && prompt.kind !== 'swap' && misses >= HINT_AFTER_MISSES ? (prompt.targets.find((x) => !counted.includes(x)) ?? null) : null;
+  const hiddenItem = prompt?.kind === 'hidden' && phase === 'ask' ? prompt.key : null;
+
+  function riddleText(p: Prompt): string {
+    switch (p.kind) {
+      case 'where':
+        return tf('frame.where', { x: nameInSentence(ITEMS[p.key].slug, lang) });
+      case 'count':
+        return tf('frame.count', { x: t(`group.${p.key}`) });
+      case 'hidden':
+        return t('frame.hidden');
+      case 'swap':
+        return t('frame.swap');
+      default:
+        return promptText(p.kind, p.key, lang);
+    }
+  }
 
   const showText = useCallback(
     (text: string, ms = NAME_MS) => {
@@ -90,6 +121,7 @@ function Play({ sceneId }: { sceneId: string }) {
 
   const next = useCallback(() => {
     setMisses(0);
+    setCounted([]);
     setOverride(null);
     setPhase('ask');
     if (idx + 1 >= round.length) {
@@ -107,17 +139,56 @@ function Play({ sceneId }: { sceneId: string }) {
     if (phase === 'found') return;
     const item = ITEMS[pl.item];
     setReacts((r) => ({ ...r, [pl.item]: (r[pl.item] ?? 0) + 1 }));
-    const right = prompt && prompt.targets.includes(pl.item);
-    if (right) {
+    const celebrate = (text: string, voice?: string) => {
       setPhase('found');
       serial.current += 1;
       setBurst({ k: serial.current, x: cx, y: cy });
       playSfx('correct');
       moves.hop();
-      const n = serial.current % 3;
-      showText(t(`praise.${n}`), FOUND_PAUSE_MS);
-      say(`praise.${n}`);
+      showText(text, FOUND_PAUSE_MS);
+      if (voice) say(voice);
       later(next, FOUND_PAUSE_MS);
+    };
+    if (prompt?.kind === 'swap') {
+      // Edyta guesses wrong first (gently funny), then right
+      const wrong = swapDecoy(scene, pl.item);
+      const wrongName = nameInSentence(ITEMS[wrong].slug, lang);
+      setPhase('found');
+      moves.talk();
+      showText(tf('swap.guess', { x: wrongName }), 1700);
+      say('swap.guess');
+      later(() => {
+        setReacts((r) => ({ ...r, [pl.item]: (r[pl.item] ?? 0) + 1 }));
+        serial.current += 1;
+        setBurst({ k: serial.current, x: cx, y: cy });
+        playSfx('correct');
+        moves.hop();
+        showText(tf('swap.right', { x: nameInSentence(item.slug, lang) }), FOUND_PAUSE_MS);
+        say('swap.right');
+        say(`item.${item.slug}`);
+        later(next, FOUND_PAUSE_MS + 200);
+      }, 1800);
+      return;
+    }
+    if (prompt?.kind === 'count' && prompt.targets.includes(pl.item)) {
+      if (counted.includes(pl.item)) return;
+      const now = [...counted, pl.item];
+      setCounted(now);
+      if (now.length < prompt.targets.length) {
+        serial.current += 1;
+        setBurst({ k: serial.current, x: cx, y: cy });
+        playSfx('pop');
+        say(`item.${item.slug}`);
+        showText(String(now.length), 2400);
+      } else {
+        celebrate(tf('count.done', { n: String(now.length), x: t(`group.${prompt.key}`) }));
+      }
+      return;
+    }
+    const right = prompt && prompt.kind !== 'count' && prompt.targets.includes(pl.item);
+    if (right) {
+      if (prompt.kind === 'hidden') celebrate(tf('hidden.found', { x: nameInSentence(item.slug, lang) }), 'hidden.found');
+      else celebrate(t(`praise.${(serial.current + 1) % 3}`), `praise.${(serial.current + 1) % 3}`);
       return;
     }
     playSfx('pop');
@@ -130,7 +201,8 @@ function Play({ sceneId }: { sceneId: string }) {
     stopVoice();
     timers.current.forEach(clearTimeout);
     night.set(withTiming(0, { duration: 600 }));
-    setRound(makeRound(scene));
+    setRound(makeRound(scene, mode));
+    setCounted([]);
     setIdx(0);
     setMisses(0);
     setOverride(null);
@@ -180,6 +252,9 @@ function Play({ sceneId }: { sceneId: string }) {
                       label={itemName(namesOf(item.slug), lang)}
                       onTap={() => tapItem(pl, px, cx, cy)}
                     />
+                    {hiddenItem === pl.item ? (
+                      <Animated.View exiting={FadeOut.duration(400)} pointerEvents="none" style={[styles.cover, { borderRadius: px * 0.3 }]} />
+                    ) : null}
                   </View>
                 );
               })}
@@ -187,6 +262,21 @@ function Play({ sceneId }: { sceneId: string }) {
             </View>
           ) : null}
         </View>
+        {phase !== 'end' ? (
+          <View style={styles.modes}>
+            {MODES.map((m) => (
+              <RoundButton
+                key={m.id}
+                label={t(`mode.${m.id}`)}
+                size={44}
+                tint={!freeMode && mode === m.id ? TONE.sunSoft : TONE.white}
+                onPress={() => updateSettings({ mode: m.id, freeMode: false })}
+              >
+                {m.icon({ size: 26 })}
+              </RoundButton>
+            ))}
+          </View>
+        ) : null}
       </SafeAreaView>
       <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: TONE.night }, nightStyle]} />
       {phase === 'end' ? (
@@ -209,5 +299,7 @@ const styles = StyleSheet.create({
   top: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 12, paddingTop: 4 },
   bubbleWrap: { flex: 1 },
   boardArea: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  modes: { flexDirection: 'row', justifyContent: 'center', gap: 10, paddingBottom: 6 },
+  cover: { position: 'absolute', left: '-8%', right: '-8%', bottom: '-4%', height: '66%', backgroundColor: TONE.leafSoft, borderWidth: 3, borderColor: TONE.leaf },
   endBar: { position: 'absolute', left: 0, right: 0, bottom: 24, flexDirection: 'row', justifyContent: 'center', gap: 28 },
 });

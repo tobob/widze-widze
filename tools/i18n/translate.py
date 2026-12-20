@@ -7,9 +7,11 @@ OLLAMA = os.environ.get('OLLAMA', 'http://192.168.0.47:11434'); MODEL = os.envir
 EN = json.load(open(H + '/source.en.json')); PL = json.load(open(H + '/source.pl.json'))
 NAMES = {'de':'German','fr':'French','it':'Italian','es':'Spanish','pt':'Portuguese','nl':'Dutch','sv':'Swedish','tr':'Turkish','ja':'Japanese','zh':'Simplified Chinese','uk':'Ukrainian','cs':'Czech','sk':'Slovak','ro':'Romanian','hu':'Hungarian'}
 slots = lambda s: sorted(set(re.findall(r'\{[a-z]+\}', s)))
+FORCE = False
 def run(code):
-    out = {}
-    keys = list(EN)
+    path = f'{H}/data/{code}.json'
+    out = json.load(open(path)) if os.path.exists(path) else {}
+    keys = [k for k in EN if k not in out or FORCE]
     for i in range(0, len(keys), 30):
         chunk = {k: EN[k] for k in keys[i:i+30]}
         prompt = (f"Translate these UI strings of a calm \"I spy\" game for toddlers (2-5) and their parents into {NAMES[code]}. Warm, simple, natural. "
@@ -27,4 +29,5 @@ def run(code):
             except Exception as e: print(code, 'err', e, flush=True)
         else: raise SystemExit(f'{code}: stage failed')
     json.dump(out, open(f'{H}/data/{code}.json', 'w'), ensure_ascii=False, indent=1); print(code, 'done', flush=True)
-for c in (sys.argv[1:] or list(NAMES)): run(c)
+FORCE = '--all' in sys.argv
+for c in ([a for a in sys.argv[1:] if a != '--all'] or list(NAMES)): run(c)

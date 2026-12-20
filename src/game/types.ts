@@ -2,6 +2,8 @@ export type ColourId = 'red' | 'yellow' | 'blue' | 'green' | 'orange' | 'purple'
 export type ShapeId = 'round' | 'square' | 'triangle' | 'heart' | 'star';
 export type SizeId = 'big' | 'small';
 export type SoundId = 'moo' | 'baa' | 'meow' | 'woof' | 'quack' | 'cluck' | 'oink' | 'bzz' | 'ribbit';
+export type GroupId = 'pet' | 'farm' | 'bug' | 'toy' | 'plant' | 'sky';
+export type Mode = 'spy' | 'where' | 'count' | 'hidden' | 'swap';
 /** The small funny move an item makes when touched (sound/animation names, see components/item-view.tsx). */
 export type ReactionId = 'wiggle' | 'hop' | 'sway' | 'squish' | 'spin';
 
@@ -11,6 +13,8 @@ export type Item = {
   colours?: ColourId[];
   shapes?: ShapeId[];
   sound?: SoundId;
+  /** Kind of thing, for "how many" riddles (2-5 of a group in a scene). */
+  group?: GroupId;
   reaction: ReactionId;
 };
 
@@ -28,6 +32,13 @@ export type Scene = {
   items: Placement[];
 };
 
-export type PromptKind = 'colour' | 'sound' | 'shape' | 'size';
+export type PromptKind = 'colour' | 'sound' | 'shape' | 'size' | 'where' | 'count' | 'hidden' | 'swap';
 /** `key` is the colour / sound / shape / size id; `id` = `<kind>.<key>` (also the voice clip id). */
-export type Prompt = { kind: PromptKind; key: string; id: string; targets: string[] };
+export type Prompt = {
+  kind: PromptKind;
+  key: string;
+  id: string;
+  targets: string[];
+  /** swap mode: the funny wrong guess Edyta makes first (an item id). */
+  decoy?: string;
+};
