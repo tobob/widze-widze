@@ -139,3 +139,7 @@ Bez sieci. Publiczne repo MIT.
 
 Nagrywanie głosu rodzica jako zagadki (dane tylko na urządzeniu), rysunki dziecka jako scena, nowe światy w
 aktualizacjach. Zawsze darmowe, bez płatnych pakietów.
+
+## Nazwa angielska (Bob, 2026-12-20)
+
+„I Spy with Edyta” (strony, sklepy, README). Polska nazwa zostaje „Widzę, widzę”.

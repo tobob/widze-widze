@@ -2,7 +2,7 @@
   <img src="docs/images/icon.png" width="96" height="96" alt="I Spy app icon" />
 </p>
 
-<h1 align="center">Widzę, widzę (I Spy)</h1>
+<h1 align="center">Widzę, widzę (I Spy with Edyta)</h1>
 
 <p align="center">
   A calm game of "I spy" for a grown-up and a child (2–5) to play together. Offline, no ads, no purchases, no data collected.<br/>
