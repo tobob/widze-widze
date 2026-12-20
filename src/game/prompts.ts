@@ -90,7 +90,16 @@ export function swapDecoy(scene: Scene, picked: string): string {
   return others[Math.floor(Math.random() * others.length)];
 }
 
+let lastId = '';
+/** Never open a round with the riddle that closed the previous one. */
 export function makeRound(scene: Scene, mode: Mode = 'spy', length = ROUND_LENGTH): Prompt[] {
+  const r = buildRound(scene, mode, length);
+  if (r.length > 1 && r[0].id === lastId) [r[0], r[r.length - 1]] = [r[r.length - 1], r[0]];
+  if (r.length) lastId = r[r.length - 1].id;
+  return r;
+}
+
+function buildRound(scene: Scene, mode: Mode, length: number): Prompt[] {
   switch (mode) {
     case 'where':
       return whereRound(scene, length);

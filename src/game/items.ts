@@ -314,7 +314,7 @@ export const ITEMS: Record<string, Item> = {
   trabka: { slug: 'trabka', group: 'wind', colours: ['yellow'], reaction: 'wiggle' },
   flet: { slug: 'flet', group: 'wind', colours: ['yellow'], reaction: 'wiggle' },
   'bebenek-z-kokarda': { slug: 'bebenek-z-kokarda', group: 'drums', colours: ['red'], reaction: 'squish' },
-  drum: { slug: 'drum', group: 'drums', colours: ['red'], reaction: 'squish' },
+  drum: { slug: 'drum', group: 'drums', reaction: 'squish' },
   'bebenek-tamburyn': { slug: 'bebenek-tamburyn', group: 'drums', shapes: ['round'], reaction: 'spin' },
   marakasy: { slug: 'marakasy', colours: ['red'], reaction: 'wiggle' },
   radio: { slug: 'radio', reaction: 'wiggle' },
