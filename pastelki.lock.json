@@ -1,0 +1,137 @@
+{
+  "source": "https://pastelki.club",
+  "items": {
+    "apple": {
+      "version": 3,
+      "sha256": "9631f7857c77abbc46c9e2fbe4e924a9454fbc43677af78aba3da22405ca4ba1"
+    },
+    "ball": {
+      "version": 3,
+      "sha256": "ec7cb426b6e858180ca8792bc33e45167301076e901f69fed63065065fce9d01"
+    },
+    "balloon": {
+      "version": 3,
+      "sha256": "4229e09b700db18361ce3aa5e4251c3300b2aec9185f8cec5331342e130d95b4"
+    },
+    "banana": {
+      "version": 3,
+      "sha256": "985428bad05623873e5198a9e4772c1b466346b936fbb4c1a99ac921e3583e66"
+    },
+    "barn": {
+      "version": 1,
+      "sha256": "6c0984868c15a2f96ea812bc1d8713cbb4144f539115b32c5a30b7864e0ba618"
+    },
+    "bee": {
+      "version": 4,
+      "sha256": "25625d04313d504baaec6b031b908492546e18c2e498f06221b16dedb7479810"
+    },
+    "block": {
+      "version": 1,
+      "sha256": "0ca54d4224564233034061c361a6bfdb84153b3ae60afe8790b350ec78a23c23"
+    },
+    "book": {
+      "version": 1,
+      "sha256": "7f9dd99bccbc4abd48db38e05bc6940afd7e034d145c47cfcea28bb871762ec9"
+    },
+    "butterfly": {
+      "version": 3,
+      "sha256": "695f260b469c8598e4d5aaa0cae9709bfc35aa7a708ab966fe529f264791edc1"
+    },
+    "car": {
+      "version": 1,
+      "sha256": "85dd56c42385e5496c2adf56bcb305564ce75053f3c9dd665d7f96beef53f065"
+    },
+    "cat": {
+      "version": 6,
+      "sha256": "0b2abf4fbc4400df4b2ff0e45caf47abb0e4d219daa76556352b03faeba19211"
+    },
+    "clock": {
+      "version": 1,
+      "sha256": "e53d9bc51d357a46961a08227954b878201bbc150e675f7082820776677b7280"
+    },
+    "cloud": {
+      "version": 3,
+      "sha256": "346558e6e15fd0cf59be556b0ec1c4e4fc4582d95ef9e492d2d7a350cfe0799c"
+    },
+    "cow": {
+      "version": 5,
+      "sha256": "212c44426a301133e7967b05cbc17f9be3a1274e1bc7735eafc71166a26c1cbf"
+    },
+    "dog": {
+      "version": 8,
+      "sha256": "90918a373427d77ac22e181d49e15b6269802e82e2a3f77095daccdff65704bb"
+    },
+    "duck": {
+      "version": 5,
+      "sha256": "af9cb3a36eaed139707ad53bd3e51e206ca1ce9ea30c7f6b22e5df93d690f4bc"
+    },
+    "flower": {
+      "version": 1,
+      "sha256": "55412cbb6d4a98b21d0623b6249323ca0cc5b1ab1085eda4a008e28c12f227e8"
+    },
+    "frog": {
+      "version": 4,
+      "sha256": "9e23a079172ebf3f7ec8f3f7207cc4432d15ac44df0dc6c4ae87730083e264eb"
+    },
+    "heart-toy": {
+      "version": 3,
+      "sha256": "937cb75f6697c30b8e03a1bcf22b000e0861ab9d53bbb61a2b8acbe59af0893e"
+    },
+    "hen": {
+      "version": 5,
+      "sha256": "693d4f3f2922131ca066b36ddf2fe207cb5466546a486252f97815afb4fa9a1e"
+    },
+    "ladybug": {
+      "version": 5,
+      "sha256": "06a8add2f3e86f159627514fecd6e26ec6ddf6b5941d7e0b6756d893fbdf678d"
+    },
+    "lamb": {
+      "version": 3,
+      "sha256": "6b881ab1f04f85d5fcc2025bae0e65280d0d09eb4c57fb206dc891db176bf8c9"
+    },
+    "lamp": {
+      "version": 1,
+      "sha256": "88cb2b5cd0cda63e0e4e3238964cee03dcc2e055206aa2969ce228a223c52722"
+    },
+    "mushroom": {
+      "version": 3,
+      "sha256": "0f8b0c5744e1a05860032a2e78e7dfc9cabb17ae17d7ad033021c452798583b6"
+    },
+    "party-hat": {
+      "version": 2,
+      "sha256": "2cf7bace4281739812bfe2fd9d65961bae6c89024633c64194bfd8a0042dc193"
+    },
+    "pig": {
+      "version": 5,
+      "sha256": "8d1de9c7e88d5d2206ea46e8a09812db5fd688a1369e246239cf7ebef09842ff"
+    },
+    "rainbow": {
+      "version": 1,
+      "sha256": "2d04ebb40942898a76ff75ed488da245822a21c5ab09fd5ffc371cba3e13b21a"
+    },
+    "snail": {
+      "version": 4,
+      "sha256": "e2a977de0724b8c96f34be614042091808e28b2d81f3226e67a29d6990c11b4d"
+    },
+    "star": {
+      "version": 1,
+      "sha256": "5f6f8a0ff62d6b3ea915cdc3163646cc7eda4495e047c5b334f108ad80c252d2"
+    },
+    "sun": {
+      "version": 3,
+      "sha256": "c0ffe40b5a760b687a4d61a768b6513369adf58e36a9a8fb725b7eae4bdad03e"
+    },
+    "teddy": {
+      "version": 3,
+      "sha256": "d7c75068b3d6513208fcfc5c1c985f41d9affb73bfc9d4ae09f503fa2bdf09e2"
+    },
+    "traktor": {
+      "version": 1,
+      "sha256": "790583e12f87a9da44f84de1f0ca953f1b88b4c4c41507dbd88026fd0edee644"
+    },
+    "tree": {
+      "version": 3,
+      "sha256": "53d684857311831aabf2edeb70c5a9b778a2bcf807e841aeec28326345b5ef2e"
+    }
+  }
+}

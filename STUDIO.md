@@ -8,16 +8,34 @@ Plik studia: czytaj go zanim zaczniesz pracę nad aplikacją, a po każdej istot
 | iOS bundle ID | `com.tobob.widzewidze` |
 | Android package | `com.tobob.widzewidze` |
 | EAS | konto `tobobu`, projectId w `app.json` → `extra.eas.projectId` (`studio link widze-widze`) |
-| Repo | `github.com/tobob/widze-widze` (do założenia) |
+| Repo | `github.com/tobob/widze-widze` (publiczne, MIT) |
 | Utworzona | 2026-12-20 |
 
 ## Co robi
 
-TODO: 2–3 zdania. Dla kogo, główny ekran, co jest offline / co wymaga sieci.
+Spokojna zabawa „Widzę, widzę coś…” dla maluchów (2–5) i rodzica: scena z obrazków Pastelek, owieczka Edyta zadaje zagadkę
+w dymku (kolor, odgłos, kształt, rozmiar), dziecko pokazuje palcem. Bez punktów, liczników i nagród; runda = 5 zagadek,
+potem koniec. W pełni darmowa, offline, zero danych. **Plan całej aplikacji i etapy: `docs/DESIGN.md` (źródło prawdy,
+zmiany zakresu ustala Bob).** Ten stan = etap 1 z 5 (scaffold); kolejne etapy robi osobna grupa agentów.
 
 ## Architektura i pułapki
 
-TODO: kluczowe pliki, uprawnienia (lokalizacja, powiadomienia…), widgety, natywne moduły.
+Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTapGesture`), expo-audio, expo-sqlite (kv), expo-device.
+
+- `src/game/items.ts` (obrazki Pastelek + tagi: kolor, kształt, odgłos, reakcja), `scenes.ts` (dane scen: paleta tła, rzeczy,
+  pozycje jako ułamki planszy, `tag: big|small`, `ready`), `prompts.ts` (generator zagadek z tagów, runda = 5). Nowa scena
+  = dopisać dane, `npm run sync-art`, `npm run check-game`, `ready: true`.
+- `src/app`: `index` (Start), `scene/[id]` (zabawa, koniec rundy bez autoplay, tryb „bez zagadek” = oko w rogu),
+  `tutorial` (przewodnik Edyty, 3 kroki, `tutorialSeen`), `parents` (bramka + ustawienia + linki). Linki wychodzące
+  tylko za bramką i z komunikatem „otwiera się w przeglądarce”.
+- Skia tylko: tło sceny (`backdrop.tsx`), iskierki (`sparkle.tsx`), poświata podpowiedzi (`glow.tsx`). Reakcje rzeczy:
+  Reanimated (`item-view.tsx`), ≤ 2 Hz.
+- Głos: `src/voice` (tylko pl/en, ciche, dopóki `VOICE_FILES` puste); lista klipów: `docs/VOICE-LINES.md`. Dla zagadek
+  odgłosu klip cechy musi zawierać „co mówi …” (dziś tylko sam odgłos): ustalić przy nagraniach.
+- i18n: `tools/i18n` (źródło pl/en ręcznie, 15 języków przez Jacka `translate.py`, wspólne teksty bramki i linków z
+  Pasujek `shared.json`), `npm run build-i18n` buduje `src/i18n/strings.json`. Tłumaczenia z Jacka do przeglądu.
+- Dźwięki to zestaw z Pasujek (zsyntezowany w studiu); własne reakcje rzeczy (odgłosy zwierząt) do zrobienia.
+- Ikona/splash: `tools/art/icons.mjs` (Edyta z lupą, kompozycja; docelowo obrazek z Pastelek, `docs/ART-TODO.md`).
 
 ## Sklepy
 
@@ -25,3 +43,4 @@ TODO: kluczowe pliki, uprawnienia (lokalizacja, powiadomienia…), widgety, naty
 - **Android:** nie wydana
 
 ## Historia
+- 2026-12-20: scaffold (etap 1 z `docs/DESIGN.md`): Start, przewodnik Edyty, panel rodzica z bramką, scena „Podwórko” grywalna (5 zagadek, swobodne dotykanie, podpowiedź po 3 pudłach, spokojny koniec), sceny „Pokój zabaw” i „Ogród” jako szkielety danych (`ready: false`), 17 języków dymków, warstwa głosu pl/en bez nagrań. **Dalej (etapy 2-5 w `docs/DESIGN.md`):** tryby, 24 sceny, nagrania, zabawy poza scenami, strony na pastelki.club (support/privacy/terms: TODO, nie istnieją, linki w aplikacji prowadzą do nich), e2e Argent, wydanie. Nic nie wydane, `studio link` nie wykonane.

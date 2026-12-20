@@ -41,3 +41,7 @@ example
 # generated native folders
 /ios
 /android
+
+# local
+/tools/i18n/translate.log
+.claude/settings.local.json
