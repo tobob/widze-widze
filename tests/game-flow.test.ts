@@ -124,3 +124,9 @@ describe('helpers', () => {
     assert.deepEqual([0, 3, 6, 9, 11].map(season), ['winter', 'spring', 'summer', 'autumn', 'winter']);
   });
 });
+
+describe('release gate', () => {
+  it('every scene a child can reach is ready (skeleton scenes must never ship)', () => {
+    for (const s of SCENES) assert.ok(s.ready, `${s.id} is not ready but is in the list`);
+  });
+});
