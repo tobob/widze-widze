@@ -34,6 +34,7 @@ Licznik nie istnieje w aplikacji: 8 h to cel projektowy treści, nie metryka zaa
   robi swoją małą reakcję i tyle.
 - Reszta jak w `studio/docs/KIDS_APPS.md`: bramka rodzica, offline, zero danych, 17 języków, tylko obrazki Pastelek,
   cisza na symulatorze (`SILENT`).
+- **Nagrody są spokojne (Bob, 2026-12-20).** Po trafieniu: jedna łagodna, zabawna reakcja samej rzeczy (jej własny ruch z `reaction`) i Edyty (podskok, słowo), krótkie iskierki. Bez losowych animacji, bez konfetti i spadających rzeczy, także na końcu rundy (spokojne zakończenie). Dziecko ma się cieszyć, nie dostawać palpitacji. Spokojnie żyje za to samo tło (chmury, rzadko spadająca gwiazda lub motyle, oddychanie rysunków).
 
 ## Ekrany
 

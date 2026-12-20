@@ -14,9 +14,8 @@ import { EdytaBubble, useEdyta } from '@/components/bubble';
 import { EyeIcon, GridIcon, HomeIcon, ReplayIcon } from '@/components/icons';
 import { ModeButton } from '@/components/mode-button';
 import { BigNumber, NumberBadge, type CountShow } from '@/components/count-number';
-import { Confetti } from '@/components/confetti';
-import { LIFE_KINDS, WorldLife, type LifeTrigger } from '@/components/world-life';
-import { ItemView, WIN_KINDS, type Win } from '@/components/item-view';
+import { WorldLife } from '@/components/world-life';
+import { ItemView } from '@/components/item-view';
 import { RoundButton } from '@/components/round-button';
 import { Sparkle, type Burst } from '@/components/sparkle';
 import { TONE } from '@/constants/ui';
@@ -81,12 +80,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   const serial = useRef(0);
   /** set the moment a riddle is answered, so a double tap in the same frame cannot answer twice */
   const busy = useRef(false);
-  const lastWin = useRef(-1);
-  const [win, setWin] = useState<(Win & { item: string }) | null>(null);
-  const [confetti, setConfetti] = useState(0);
   const [bigNum, setBigNum] = useState<CountShow>(null);
-  const [life, setLife] = useState<LifeTrigger>(null);
-  const lastLife = useRef(-1);
   const countedRef = useRef<string[]>([]);
   const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const night = useSharedValue(0);
@@ -193,22 +187,11 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
       setPhase('found');
       serial.current += 1;
       setBurst({ k: serial.current, x: cx, y: cy });
-      // one of five celebrations, never the same twice in a row, plus a rain of confetti
-      let kind = Math.floor(Math.random() * WIN_KINDS);
-      if (kind === lastWin.current) kind = (kind + 1 + Math.floor(Math.random() * (WIN_KINDS - 1))) % WIN_KINDS;
-      lastWin.current = kind;
-      setWin({ kind, k: serial.current, item: pl.item });
-      setConfetti(serial.current);
-      // and the world answers too: something different each time (flowers to pick, a shooting star, butterflies, bees)
-      let li = Math.floor(Math.random() * LIFE_KINDS.length);
-      if (li === lastLife.current) li = (li + 1) % LIFE_KINDS.length;
-      lastLife.current = li;
-      setLife({ k: serial.current, kind: LIFE_KINDS[li] });
       playSfx('correct');
       moves.hop();
-      showText(text, FOUND_PAUSE_MS + 700);
+      showText(text, FOUND_PAUSE_MS);
       if (voice) say(voice);
-      later(next, FOUND_PAUSE_MS + 700);
+      later(next, FOUND_PAUSE_MS);
     };
     if (prompt?.kind === 'swap') {
       // Edyta guesses wrong first (gently funny), then right
@@ -320,7 +303,6 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
                       reaction={item.reaction}
                       react={reacts[pl.item] ?? 0}
                       hint={hintItem === pl.item}
-                      win={win?.item === pl.item ? win : null}
                       label={itemName(namesOf(item.slug), lang)}
                       onTap={() => tapItem(pl, px, cx, cy)}
                     />
@@ -341,9 +323,8 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
           </View>
         ) : null}
       </SafeAreaView>
-      <WorldLife trigger={life} quiet={phase === 'end' || mode === 'hidden' && stage < 2} />
+      <WorldLife trigger={null} quiet={phase === 'end' || mode === 'hidden' && stage < 2} />
       <BigNumber show={bigNum} />
-      <Confetti k={confetti} />
       <RainbowMist k={hideKey === null ? 0 : roundNo * 100 + idx + 1} />
       <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: TONE.night }, nightStyle]} />
       {phase === 'end' ? (
