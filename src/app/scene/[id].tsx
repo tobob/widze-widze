@@ -66,6 +66,9 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   const [burst, setBurst] = useState<Burst | null>(null);
   const [board, setBoard] = useState({ w: 0, h: 0 });
   const serial = useRef(0);
+  /** set the moment a riddle is answered, so a double tap in the same frame cannot answer twice */
+  const busy = useRef(false);
+  const countedRef = useRef<string[]>([]);
   const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const night = useSharedValue(0);
   const nightStyle = useAnimatedStyle(() => ({ opacity: night.value }));
@@ -120,7 +123,9 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   );
 
   const next = useCallback(() => {
+    busy.current = false;
     setMisses(0);
+    countedRef.current = [];
     setCounted([]);
     setOverride(null);
     setPhase('ask');
@@ -136,10 +141,11 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   }, [idx, round.length, night, moves]);
 
   const tapItem = (pl: (typeof scene.items)[number], px: number, cx: number, cy: number) => {
-    if (phase === 'found') return;
+    if (phase === 'found' || busy.current) return;
     const item = ITEMS[pl.item];
     setReacts((r) => ({ ...r, [pl.item]: (r[pl.item] ?? 0) + 1 }));
     const celebrate = (text: string, voice?: string) => {
+      busy.current = true;
       setPhase('found');
       serial.current += 1;
       setBurst({ k: serial.current, x: cx, y: cy });
@@ -153,6 +159,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
       // Edyta guesses wrong first (gently funny), then right
       const wrong = swapDecoy(scene, pl.item);
       const wrongName = nameInSentence(ITEMS[wrong].slug, lang);
+      busy.current = true;
       setPhase('found');
       moves.talk();
       showText(tf('swap.guess', { x: wrongName }), 1700);
@@ -171,8 +178,9 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
       return;
     }
     if (prompt?.kind === 'count' && prompt.targets.includes(pl.item)) {
-      if (counted.includes(pl.item)) return;
-      const now = [...counted, pl.item];
+      if (countedRef.current.includes(pl.item)) return;
+      const now = [...countedRef.current, pl.item];
+      countedRef.current = now;
       setCounted(now);
       if (now.length < prompt.targets.length) {
         serial.current += 1;
@@ -198,10 +206,12 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   };
 
   const again = () => {
+    busy.current = false;
     stopVoice();
     timers.current.forEach(clearTimeout);
     night.set(withTiming(0, { duration: 600 }));
     setRound(makeRound(scene, mode));
+    countedRef.current = [];
     setCounted([]);
     setIdx(0);
     setMisses(0);
