@@ -143,3 +143,10 @@ aktualizacjach. Zawsze darmowe, bez płatnych pakietów.
 ## Nazwa angielska (Bob, 2026-12-20)
 
 „I Spy with Edyta” (strony, sklepy, README). Polska nazwa zostaje „Widzę, widzę”.
+
+## Głos Edyty: tylko pl i en (Bob, 2026-12-21)
+
+Nagrania są tylko po polsku i angielsku. W pozostałych 15 językach aplikacja działa normalnie, Edyta zadaje pytania w dymku
+w danym języku, ale bez żadnego dźwięku głosu (angielski nigdy nie jest zapasem). Kod: `VOICE_LANGS` w `src/i18n/index.ts`,
+`hasClip`/`say` w `src/voice/index.ts` szukają klipów tylko dla `pl` i `en`; test `tests/game-flow.test.ts` pilnuje tego.
+Opisy sklepowe innych języków (1.0.1) nie obiecują głosu.

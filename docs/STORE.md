@@ -146,3 +146,7 @@ Wydanie
 
 Uwaga o wersji: `studio build` w trybie produkcyjnym podbija wersję x.y.z+1 i przenosi `whats-new.unreleased` do `versions`. Przy
 pierwszym buildzie lokalnym omiń to (build ręczny z `version` 1.0.0), a `unreleased` zostaje na 1.0.1.
+
+## Note for 1.0.1 (other languages)
+
+The voice exists only in Polish and English. In the other languages the description must say the riddle appears in a speech bubble and the grown-up reads it, never promise a voice (Bob, 2026-12-21). Check this in every translation before adding a locale to ACTIVE in tools/store/listings.py.

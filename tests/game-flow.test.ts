@@ -130,3 +130,22 @@ describe('release gate', () => {
     for (const s of SCENES) assert.ok(s.ready, `${s.id} is not ready but is in the list`);
   });
 });
+
+describe('Edyta speaks only Polish and English', () => {
+  const src = readFileSync(join(__dirname, '../src/voice/index.ts'), 'utf8');
+  const i18n = readFileSync(join(__dirname, '../src/i18n/index.ts'), 'utf8');
+  it('VOICE_LANGS is exactly pl and en', () => {
+    assert.match(i18n, /VOICE_LANGS: readonly Lang\[\] = \['pl', 'en'\]/);
+  });
+  it('the voice layer never falls back to another language\'s clips', () => {
+    // both lookups are guarded by lang === pl|en and index only VOICE_FILES[lang]
+    assert.equal((src.match(/lang === 'pl' \|\| lang === 'en'/g) ?? []).length, 2);
+    assert.ok(!/VOICE_FILES\.en|VOICE_FILES\['en'\]/.test(src), 'no hard-wired English fallback');
+    assert.match(src, /edytaReads && hasVoice\(getLang\(\)\)/);
+  });
+  it('the other 15 languages still have every riddle word as text (speech bubble)', () => {
+    for (const l of Object.keys(STRINGS).filter((x) => x !== 'pl' && x !== 'en')) {
+      for (const k of ['frame.count', 'guide.hello', 'guide.ask', 'guide.found']) assert.ok(STRINGS[l][k]?.trim(), `${l}.${k}`);
+    }
+  });
+});
