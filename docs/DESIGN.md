@@ -150,3 +150,12 @@ Nagrania są tylko po polsku i angielsku. W pozostałych 15 językach aplikacja 
 w danym języku, ale bez żadnego dźwięku głosu (angielski nigdy nie jest zapasem). Kod: `VOICE_LANGS` w `src/i18n/index.ts`,
 `hasClip`/`say` w `src/voice/index.ts` szukają klipów tylko dla `pl` i `en`; test `tests/game-flow.test.ts` pilnuje tego.
 Opisy sklepowe innych języków (1.0.1) nie obiecują głosu.
+
+## Plan 1.0.1
+
+- **Jakość nagrań Edyty** (zatwierdzone do 1.0.0 przez Boba, 2026-12-21: 734 klipy pl/en). Do poprawy: 5 klipów z flagą weryfikatora
+  „extra words” (pl: `item.butterfly`, `item.bicycle`; en: `item.hay`, `item.jelen`, `item.kometa`), odsłuch całości, ewentualne
+  ponowne nagrania (`KEYS=… FRESH=… tools/voice/build.sh`, patrz nagłówek skryptu). Angielskie „red” jest nagrane jako „Red one.”
+  (analizator nie radzi sobie z jednowyrazowym klipem); warto je odsłuchać.
+- Listing: dodać pozostałe 18 lokalizacji (ACTIVE w `tools/store/listings.py`), po przeglądzie 15 języków, bez obietnicy głosu.
+- Otwarte uwagi z przeglądu: hit targety małych rzeczy, wskaźnik postępu bramki rodzica, podpisy ikon trybów, tło sceny underwater.

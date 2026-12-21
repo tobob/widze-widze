@@ -6,6 +6,8 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+<!-- Plan 1.0.1 (a task, not a change; no entry until it is done): improve the quality of Edyta's recordings, including the 5 clips flagged "extra words" by the verifier (pl: butterfly, bicycle; en: hay, jelen, kometa). -->
+
 ## [1.0.0] - 2026-12-21
 
 ### Added
