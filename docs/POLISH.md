@@ -30,6 +30,12 @@ Oceny 0-3 są wstępne; pełny audyt na iPhonie i Tab S6 Lite (device-qa, zrzuty
 6. Spójność trybów (ModeScreen zrobione dla spaceru, pokoju i albumu); sprawdzić scenę, tutorial, rodzica, koniec sceny.
 7. Z review 1.0.0: pusty ekran dla deep linku do zablokowanej sceny, plakietka licznika na iPadzie, małe ikony trybów na iPadzie.
 
+## Pomiar na Galaxy Tab S6 Lite (2026-12-21, build Release, `dumpsys gfxinfo`, mediana czasu klatki)
+- Start (przed zmianami): ekran główny 73-81 ms (~13 fps), scena 69 ms. Dla porównania Pasujki 42 ms na tym samym tablecie.
+- Bisekcja: bez tła Skia 42 ms; bez chmur 61 ms; bez ruchu Edyty bez zmiany. Winowajca: shader chmur (fbm x2 na piksel, co klatkę).
+- Zmiana: chmury raz do tekstury w połowie rozdzielczości (`useTexture`), dryf = przesuwanie obrazu. Wynik: ekran główny ~57-61 ms, scena ~57 ms. `opaque` na Canvas bez efektu (wycofane).
+- Nadal daleko od 60 fps (H1 = 0-1). Podłoga ~42 ms bez tła: reszta UI (RN/Reanimated/SVG) też ciężka na tym tablecie. Dalsze kroki: profil JS/UI wątku (Perfetto ze stosami), tilt/SunRays bez ciągłego przerysowania, mniej węzłów SVG, ewentualnie niższa rozdzielczość całego Canvas.
+
 ## Runda 2
 (po audycie na urządzeniu i wdrożeniu)
 
