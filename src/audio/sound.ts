@@ -17,6 +17,7 @@ import { AppState, type AppStateStatus } from 'react-native';
 
 import { MUSIC, SFX, VOLUME } from '@/audio';
 import type { MusicId, SfxId } from '@/audio';
+import { feel } from '@/audio/haptics';
 import { settingsStore } from '@/storage/store';
 
 /**
@@ -172,6 +173,7 @@ export function playSfx(id: SfxId) {
   const source = SFX[id];
   if (source === undefined) return;
   lastSfxAt = now;
+  feel(id);
   const duckMs = DUCKING[id];
   if (duckMs !== undefined) duck(duckMs);
   safe(() => {

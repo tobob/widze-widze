@@ -1,0 +1,36 @@
+# POLISH widze-widze (cel 1.0.1)
+
+## Runda 1 (2026-12-21): wstępny audyt z KODU, bez urządzenia
+Oceny 0-3 są wstępne; pełny audyt na iPhonie i Tab S6 Lite (device-qa, zrzuty ogląda agent-pomocnik) po przejściu review.
+
+| ID | K | Wstępnie | Uwagi |
+|---|---|---|---|
+| A1 | K | 2-3 | `LivePuppet` (rig pk-*): oddech, mruganie |
+| A2 |   | 2 | `world-life.tsx`, `backdrop.tsx` (SkSL) |
+| A4 |   | 2 | `use-tilt.tsx` |
+| B1 | K | 2 | Stack fade 400 ms, `rainbow-sweep` |
+| C1 | K | 1 -> 2 | **brak haptyki** (naprawione w tej rundzie: `src/audio/haptics.ts`) |
+| C2 |   | 2 | `mode-button` sprężyna |
+| C4 |   | ? | sprawdzić na urządzeniu: pudło / pusty dotyk |
+| D1 | K | ? | hero effect na tryb: do ustalenia z urządzeniem (spy/where/count/hidden/swap + spacer/pokój/album) |
+| E1 |   | 1 | muzyka to dwie pętle m4a (menu, play), nie generatywna |
+| E3 | K | 3 | cisza na symulatorze (`SILENT`) |
+| E5 |   | 3 | głos Edyty pl+en |
+| F1 | K | 2-3 | samouczek Edyty (`tutorial.tsx`) |
+| H1 | K | ? | pomiar 60 fps na Tab S6 Lite |
+| H2 | K | ? | warm-up shaderów za splashem: brak w kodzie (do sprawdzenia) |
+| H3 |   | 2 | `useReducedMotion` w 12 plikach |
+
+## Top luki (kolejność wdrażania)
+1. C1 haptyka przy dotyku: **zrobione** (lekka, tylko towarzyszy dźwiękom; wymaga nowego buildu natywnego, expo-haptics).
+2. H2 warm-up shaderów + H1 pomiar fps na Tab S6 Lite (device-qa).
+3. D1 jeden efekt hero na tryb (po audycie na urządzeniu).
+4. E1 muzyka: dłuższe/generatywne pętle zamiast dwóch krótkich.
+5. C4 łagodna odpowiedź na pudło/pusty dotyk.
+6. Spójność trybów (ModeScreen zrobione dla spaceru, pokoju i albumu); sprawdzić scenę, tutorial, rodzica, koniec sceny.
+7. Z review 1.0.0: pusty ekran dla deep linku do zablokowanej sceny, plakietka licznika na iPadzie, małe ikony trybów na iPadzie.
+
+## Runda 2
+(po audycie na urządzeniu i wdrożeniu)
+
+## Uwagi Boba
