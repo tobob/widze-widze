@@ -50,3 +50,4 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 - 2026-12-21: Edyta voice only pl/en (no English fallback); tested in tests/game-flow.test.ts; other-language store texts must not promise voice.
 - Plan 1.0.1: jakość nagrań Edyty (5 klipów z flagą extra words), reszta języków w listingu, uwagi z przeglądu (docs/DESIGN.md "Plan 1.0.1").
 - 2026-12-21: ASC record created (ascAppId 6850113472, SKU widze-widze, version 1.0). Archive 1.0.0 build 4 exported to .ipa (Transporter upload by Bob).
+- 2026-12-21: iOS 1.0.0 submitted to App Review (ascAppId 6850113472), build 1 (CFBundleVersion comes from app.json ios.buildNumber, not from xcodebuild CURRENT_PROJECT_VERSION): bump ios.buildNumber before the next upload (1 = in review). China mainland removed from availability (no Security Assessment/AIGC).
