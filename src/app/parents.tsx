@@ -47,7 +47,7 @@ export default function Parents() {
     <View style={styles.root}>
       <SafeAreaView style={styles.fill}>
         <View style={styles.top}>
-          <RoundButton label={t('ui.home')} onPress={() => router.back()} size={48}>
+          <RoundButton label={t('ui.home')} onPress={() => router.back()} size={60}>
             <HomeIcon />
           </RoundButton>
         </View>
