@@ -1,7 +1,7 @@
 I Spy with Edyta (Polish name "Widzę, widzę") is a calm, fully offline "I spy" game for children aged 2-5 and a grown-up (Made for Kids, 5 and under). No ads, no accounts, no purchases, no network requests, no data collection, no permission prompts.
 
 NO LOGIN NEEDED
-Launch the app. On first launch a short interactive guide with Edyta the sheep runs (3 steps; "Skip" is always available). Afterwards the home screen has a large play button (starts the next scene), cards for the scenes, and cards for "In your room", "A walk" and "My album".
+Launch the app. On first launch a short interactive guide with Edyta the sheep runs (3 steps; "Skip" is always available). Afterwards the home screen shows Edyta with cards for the scenes and for "In your room", "A walk" and "My album".
 
 HOW TO PLAY
 - A scene is a picture full of friendly objects. Edyta's speech bubble asks a riddle ("I spy with my little eye something red"). The child taps the right object and it makes its own small, funny move. A wrong tap is not a failure: the tapped object makes its reaction and Edyta says what it is. After 3 misses the right object glows softly. No timers, scores, stars or streaks.
