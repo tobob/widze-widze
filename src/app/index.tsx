@@ -67,7 +67,7 @@ export default function Start() {
   const [bubH, setBubH] = useState(0);
   const playH = compact ? 84 : 120;
   const roomLeft = heroH > 0 && bubH > 0 ? heroH - bubH - playH - 16 : 9999;
-  const edytaSize = Math.max(56, Math.min(landscape ? height * 0.5 : width * 0.78, roomLeft, 520));
+  const edytaSize = Math.max(44, Math.min(landscape ? height * 0.5 : width * 0.78, roomLeft, 520));
   const playScale = compact ? 0.7 : 1;
   // the scene to play now: the first one not yet finished that is open, else the first
   const next = SCENES.find((s) => isOpen(s.id, done, unlockAll) && !done.includes(s.id)) ?? SCENES[0];
@@ -86,7 +86,7 @@ export default function Start() {
           </RoundButton>
         </View>
         <View style={styles.hero} onLayout={(e) => setHeroH(e.nativeEvent.layout.height)}>
-          <Animated.View entering={ZoomIn.delay(200).springify().damping(14)} style={styles.bubble} onLayout={(e) => setBubH(e.nativeEvent.layout.height)}>
+          <Animated.View entering={ZoomIn.delay(200).springify().damping(14)} style={[styles.bubble, compact && styles.bubbleSmall]} onLayout={(e) => setBubH(e.nativeEvent.layout.height)}>
             <AppText style={[styles.bubbleText, compact && styles.bubbleTextSmall]} numberOfLines={compact ? 3 : undefined} adjustsFontSizeToFit={compact} minimumFontScale={0.7}>{t('guide.hello')}</AppText>
             <View style={styles.bubbleTail} />
           </Animated.View>
@@ -165,7 +165,8 @@ const styles = StyleSheet.create({
   hero: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 4 },
   bubble: { maxWidth: '86%', backgroundColor: TONE.white, borderRadius: 32, paddingVertical: 18, paddingHorizontal: 28, boxShadow: SHADOW.lifted },
   bubbleText: { fontSize: 30, lineHeight: 38, fontWeight: '800', textAlign: 'center', color: TONE.ink },
-  bubbleTextSmall: { fontSize: 22, lineHeight: 28 },
+  bubbleTextSmall: { fontSize: 20, lineHeight: 25 },
+  bubbleSmall: { paddingVertical: 10, paddingHorizontal: 20 },
   bubbleTail: { position: 'absolute', alignSelf: 'center', bottom: -10, width: 24, height: 24, backgroundColor: TONE.white, transform: [{ rotate: '45deg' }], borderRadius: 5 },
   playWrap: { marginTop: 2, alignItems: 'center', justifyContent: 'center', width: 140, height: 120 },
   ring: { position: 'absolute', width: 104, height: 104, borderRadius: 52, borderWidth: 5, borderColor: TONE.sun },

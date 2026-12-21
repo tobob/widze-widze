@@ -3,7 +3,7 @@
  * season (from the month on the device). Nothing is stored; a new visit shows the next five.
  */
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Pressable, StyleSheet, useWindowDimensions, View } from "react-native";
+import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from "react-native";
 import Animated, { FadeInDown } from "react-native-reanimated";
 
 import { playSfx } from "@/audio/sound";
@@ -91,7 +91,7 @@ export default function Walk() {
           size={96}
         />
       </View>
-      <View style={styles.list}>
+      <ScrollView style={styles.listScroll} contentContainerStyle={styles.list} showsVerticalScrollIndicator={false}>
         {list.map((id, n) => {
           const item = ITEMS[id];
           const name = itemName(namesOf(item.slug), lang);
@@ -117,7 +117,7 @@ export default function Walk() {
             </Animated.View>
           );
         })}
-      </View>
+      </ScrollView>
     </ModeScreen>
   );
 }
@@ -127,7 +127,8 @@ const styles = StyleSheet.create({
   fill: { flex: 1 },
   top: { paddingHorizontal: 16, paddingTop: 4 },
   bubble: { paddingHorizontal: 16, paddingTop: 8 },
-  list: { flex: 1, justifyContent: "center", gap: 14, paddingHorizontal: 24 },
+  listScroll: { flex: 1 },
+  list: { flexGrow: 1, justifyContent: "center", gap: 14, paddingHorizontal: 24, paddingVertical: 12 },
   card: {
     flexDirection: "row",
     alignItems: "center",
