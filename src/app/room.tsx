@@ -17,6 +17,8 @@ import { RoundButton } from '@/components/round-button';
 import { SHADOW, TONE } from '@/constants/ui';
 import { SCENES } from '@/game/scenes';
 import type { ColourId } from '@/game/types';
+import { useEdytaMoves } from '@/game/use-edyta-moves';
+import { say } from '@/voice';
 import { useMusic } from '@/hooks/use-music';
 import { useTilt } from '@/hooks/use-tilt';
 import { trf, useT } from '@/i18n';
@@ -42,8 +44,11 @@ export default function Room() {
   const colour = ASK[i % ASK.length];
   useMusic('play_loop_calm');
   const { tilt, sensor } = useTilt();
+  const moves = useEdytaMoves(edyta);
   const next = () => {
     playSfx('correct');
+    say(`praise.${i % 3}`);
+    moves.hop();
     setI((n) => n + 1);
   };
   return (

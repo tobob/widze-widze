@@ -98,24 +98,23 @@ export default function Start() {
             </Animated.View>
           </View>
         </View>
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.cards} style={styles.cardsScroll}>
-          {(['room', 'walk', 'album'] as const).map((k, j) => (
-            <Animated.View key={k} entering={FadeInDown.delay(300 + j * 120).springify().damping(14)}>
-              <Pressable
-                onPress={() => router.push(`/${k}`)}
-                accessibilityRole="button"
-                accessibilityLabel={t(`mode.${k}`)}
-                style={({ pressed }) => [styles.card, { width: card, height: card, backgroundColor: k === 'room' ? '#FDEBDB' : k === 'walk' ? '#E3F4E5' : '#F0E8F8' }, pressed && styles.pressed]}
-              >
-                <View style={styles.row}>
-                  {(k === 'room' ? ['ball', 'apple', 'teddy'] : k === 'walk' ? ['dog', 'cloud', 'tree'] : ['cow', 'sun', 'cat']).map((id) => (
-                    <Art key={id} slug={ITEMS[id].slug} size={card * 0.3} />
-                  ))}
-                </View>
-                <AppText style={styles.cardTitle}>{t(`mode.${k}`)}</AppText>
-              </Pressable>
-            </Animated.View>
+        <View style={styles.extras}>
+          {(['room', 'walk', 'album'] as const).map((k) => (
+            <Pressable
+              key={k}
+              onPress={() => router.push(`/${k}`)}
+              accessibilityRole="button"
+              accessibilityLabel={t(`mode.${k}`)}
+              style={({ pressed }) => [styles.chip, pressed && styles.pressed]}
+            >
+              {(k === 'room' ? ['ball', 'teddy'] : k === 'walk' ? ['dog', 'tree'] : ['cow', 'cat']).map((id) => (
+                <Art key={id} slug={ITEMS[id].slug} size={30} />
+              ))}
+              <AppText style={styles.chipText}>{t(`mode.${k}`)}</AppText>
+            </Pressable>
           ))}
+        </View>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.cards} style={styles.cardsScroll}>
           {SCENES.map((s, i) => {
             const slugs = s.items.slice(0, 3).map((p) => ITEMS[p.item].slug);
             const open = isOpen(s.id, done, unlockAll);
@@ -162,6 +161,9 @@ const styles = StyleSheet.create({
   playWrap: { marginTop: 2, alignItems: 'center', justifyContent: 'center', width: 140, height: 120 },
   ring: { position: 'absolute', width: 104, height: 104, borderRadius: 52, borderWidth: 5, borderColor: TONE.sun },
   play: { width: 104, height: 104, borderRadius: 52, backgroundColor: TONE.berry, borderWidth: 5, borderColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center', boxShadow: SHADOW.lifted },
+  extras: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 10, paddingHorizontal: 16, paddingTop: 6 },
+  chip: { flexDirection: 'row', alignItems: 'center', gap: 4, minHeight: 56, paddingHorizontal: 14, borderRadius: 28, backgroundColor: 'rgba(255,255,255,0.92)', boxShadow: SHADOW.soft },
+  chipText: { fontSize: 16, fontWeight: '800', color: TONE.ink, marginLeft: 4 },
   cardsScroll: { flexGrow: 0 },
   cards: { flexGrow: 1, justifyContent: 'center', paddingHorizontal: 24, paddingVertical: 14, gap: 18, alignItems: 'center' },
   lock: { position: 'absolute', top: 8, right: 8, width: 32, height: 32, borderRadius: 16, backgroundColor: 'rgba(255,255,255,0.85)', alignItems: 'center', justifyContent: 'center' },
