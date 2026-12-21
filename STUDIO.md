@@ -49,3 +49,4 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 - 2026-12-20 22:43 — 2026-12-20 noc: projekt EAS zlinkowany (tobobu/widze-widze, projectId w app.json). Build chmurowy zablokowany (limit kredytów EAS), lokalny non-interactive wymaga logowania Apple (klucz ASC w ~/.secrets to tylko Sales and Reports). Do TestFlight: Bob uruchamia interaktywnie eas build --local + eas submit (patrz raport).
 - 2026-12-21: Edyta voice only pl/en (no English fallback); tested in tests/game-flow.test.ts; other-language store texts must not promise voice.
 - Plan 1.0.1: jakość nagrań Edyty (5 klipów z flagą extra words), reszta języków w listingu, uwagi z przeglądu (docs/DESIGN.md "Plan 1.0.1").
+- 2026-12-21: ASC record created (ascAppId 6850113472, SKU widze-widze, version 1.0). Archive 1.0.0 build 4 exported to .ipa (Transporter upload by Bob).
