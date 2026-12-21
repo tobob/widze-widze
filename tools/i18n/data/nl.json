@@ -153,5 +153,21 @@
  "mode.album": "Mijn album",
  "album.empty": "Hier komen de dingen die je in de scènes vindt.",
  "ui.unlockAllDetail": "Voor de ouders: hiermee worden alle scènes tegelijk geopend, zodat je even kunt rondkijken. Anders wordt de volgende scène pas na een ronde geopend.",
- "ui.clearAlbum": "Album wissen"
+ "ui.clearAlbum": "Album wissen",
+ "room.q.round": "Zoek iets ronds!",
+ "room.q.square": "Zoek iets vierkants!",
+ "room.q.triangle": "Zoek iets driehoekigs!",
+ "room.q.long": "Zoek ietsnogs!",
+ "room.q.big": "Zoek iets groots!",
+ "room.q.tiny": "Zoek iets heel kleins!",
+ "room.q.wood": "Zoek iets van hout!",
+ "room.q.metal": "Zoek iets van metaal!",
+ "room.q.glass": "Zoek iets van glas!",
+ "room.q.cloth": "Zoek iets van stof!",
+ "room.q.plush": "Zoek een knuffel!",
+ "room.q.rolls": "Zoek iets wat kan rollen!",
+ "room.q.sound": "Zoek iets wat een geluid maakt!",
+ "room.q.warm": "Zoek iets warms!",
+ "room.q.buttons": "Zoek iets met knopen!",
+ "walk.shuffle": "Kies nieuwe dingen"
 }

@@ -153,5 +153,21 @@
  "mode.album": "Mitt album",
  "album.empty": "Här dyker sakerna upp som du hittar i scenerna.",
  "ui.unlockAllDetail": "För vuxna: öppnar alla scener samtidigt så att ni kan titta runt. Annars öppnas nästa scen efter varje runda.",
- "ui.clearAlbum": "Rensa albumet"
+ "ui.clearAlbum": "Rensa albumet",
+ "room.q.round": "Hitta något runt!",
+ "room.q.square": "Hitta något fyrkantigt!",
+ "room.q.triangle": "Hitta något triangelformat!",
+ "room.q.long": "Hitta något långt!",
+ "room.q.big": "Hitta något stort!",
+ "room.q.tiny": "Hitta något litet!",
+ "room.q.wood": "Hitta något av trä!",
+ "room.q.metal": "Hitta något av metall!",
+ "room.q.glass": "Hitta något av glas!",
+ "room.q.cloth": "Hitta något av tyg!",
+ "room.q.plush": "Hitta en mjuk gosedjursfigur!",
+ "room.q.rolls": "Hitta något som rullar!",
+ "room.q.sound": "Hitta något som låter!",
+ "room.q.warm": "Hitta något varmt!",
+ "room.q.buttons": "Hitta något med knappar!",
+ "walk.shuffle": "Välj nya saker"
 }

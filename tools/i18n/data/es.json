@@ -153,5 +153,21 @@
  "mode.album": "Mi álbum",
  "album.empty": "Aquí aparecerán las cosas que encuentres en las escenas.",
  "ui.unlockAllDetail": "Para los adultos: abre todas las escenas a la vez para que puedan explorar. De lo contrario, la siguiente escena se abrirá después de cada ronda.",
- "ui.clearAlbum": "Borrar el álbum"
+ "ui.clearAlbum": "Borrar el álbum",
+ "room.q.round": "¡Busca algo redondo!",
+ "room.q.square": "¡Busca algo cuadrado!",
+ "room.q.triangle": "¡Busca algo triangular!",
+ "room.q.long": "¡Busca algo largo!",
+ "room.q.big": "¡Busca algo grande!",
+ "room.q.tiny": "¡Busca algo pequeñito!",
+ "room.q.wood": "¡Busca algo de madera!",
+ "room.q.metal": "¡Busca algo de metal!",
+ "room.q.glass": "¡Busca algo de cristal!",
+ "room.q.cloth": "¡Busca algo de tela!",
+ "room.q.plush": "¡Busca un peluche suave!",
+ "room.q.rolls": "¡Busca algo que ruede!",
+ "room.q.sound": "¡Busca algo que haga sonido!",
+ "room.q.warm": "¡Busca algo calientito!",
+ "room.q.buttons": "¡Busca algo con botones!",
+ "walk.shuffle": "Elegir cosas nuevas"
 }

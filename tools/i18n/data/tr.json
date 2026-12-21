@@ -153,5 +153,21 @@
  "mode.album": "Albümüm",
  "album.empty": "Sahnelerde bulduğun şeyler burada görünecek.",
  "ui.unlockAllDetail": "Ebeveynler için: her sahneyi aynı anda açar, böylece etrafa bakabilirsiniz. Aksi takdirde sonraki sahne her turdan sonra açılır.",
- "ui.clearAlbum": "Albümü temizle"
+ "ui.clearAlbum": "Albümü temizle",
+ "room.q.round": "Yuvarlak bir şey bul!",
+ "room.q.square": "Kare bir şey bul!",
+ "room.q.triangle": "Üçgen bir şey bul!",
+ "room.q.long": "Uzun bir şey bul!",
+ "room.q.big": "Büyük bir şey bul!",
+ "room.q.tiny": "Küçücük bir şey bul!",
+ "room.q.wood": "Ahşaptan bir şey bul!",
+ "room.q.metal": "Metalden bir şey bul!",
+ "room.q.glass": "Camdan bir şey bul!",
+ "room.q.cloth": "Kumaştan bir şey bul!",
+ "room.q.plush": "Yumuşacık bir oyuncak bul!",
+ "room.q.rolls": "Yuvarlanan bir şey bul!",
+ "room.q.sound": "Ses çıkaran bir şey bul!",
+ "room.q.warm": "Sıcak bir şey bul!",
+ "room.q.buttons": "Düğmesi olan bir şey bul!",
+ "walk.shuffle": "Yeni şeyler seç"
 }

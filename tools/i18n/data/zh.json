@@ -153,5 +153,21 @@
  "mode.album": "我的相册",
  "album.empty": "你在场景里找到的东西会出现在这里。",
  "ui.unlockAllDetail": "给家长：一次解锁所有场景，方便您到处看看。否则，每轮结束后才会解锁下一个场景。",
- "ui.clearAlbum": "清空相册"
+ "ui.clearAlbum": "清空相册",
+ "room.q.round": "找一个圆圆的东西！",
+ "room.q.square": "找一个方方的东西！",
+ "room.q.triangle": "找一个三角形的东西！",
+ "room.q.long": "找一个长长的东西！",
+ "room.q.big": "找一个大大的东西！",
+ "room.q.tiny": "找一个小小的东西！",
+ "room.q.wood": "找一个木头做的东西！",
+ "room.q.metal": "找一个金属做的东西！",
+ "room.q.glass": "找一个玻璃做的东西！",
+ "room.q.cloth": "找一个布做的东西！",
+ "room.q.plush": "找一个软绵绵的毛绒玩具！",
+ "room.q.rolls": "找一个会滚动的物体！",
+ "room.q.sound": "找一个会发出声音的东西！",
+ "room.q.warm": "找一个暖和的东西！",
+ "room.q.buttons": "找一个带扣子的东西！",
+ "walk.shuffle": "换一些新东西"
 }

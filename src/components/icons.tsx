@@ -55,3 +55,16 @@ export const EyeIcon = ({ size = 28, off = false }: { size?: number; off?: boole
     {off ? <Path d="M10 40 L38 8" {...S} /> : null}
   </Svg>
 );
+
+export const LoupeIcon = ({ size = 30 }: { size?: number }) => (
+  <Svg width={size} height={size} viewBox="0 0 48 48">
+    <Circle cx={20} cy={20} r={11} {...S} fill="#FFFFFF" />
+    <Path d="M28.5 28.5 L40 40" {...S} strokeWidth={5} />
+    <Path d="M14 17 C15 14 17 13 20 13" {...S} strokeWidth={2.4} />
+  </Svg>
+);
+export const TickIcon = ({ size = 30 }: { size?: number }) => (
+  <Svg width={size} height={size} viewBox="0 0 48 48">
+    <Path d="M11 25 L21 35 L38 14" fill="none" stroke="#FFFFFF" strokeWidth={6.5} strokeLinecap="round" strokeLinejoin="round" />
+  </Svg>
+);

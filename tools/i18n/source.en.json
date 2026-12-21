@@ -153,5 +153,21 @@
  "group.shoe": "shoes",
  "mode.album": "My album",
  "album.empty": "Things you find in the scenes will come here.",
- "ui.clearAlbum": "Clear the album"
+ "ui.clearAlbum": "Clear the album",
+ "room.q.round": "Find something round!",
+ "room.q.square": "Find something square!",
+ "room.q.triangle": "Find something triangular!",
+ "room.q.long": "Find something long!",
+ "room.q.big": "Find something big!",
+ "room.q.tiny": "Find something tiny!",
+ "room.q.wood": "Find something made of wood!",
+ "room.q.metal": "Find something made of metal!",
+ "room.q.glass": "Find something made of glass!",
+ "room.q.cloth": "Find something made of cloth!",
+ "room.q.plush": "Find a cuddly plush toy!",
+ "room.q.rolls": "Find something that rolls!",
+ "room.q.sound": "Find something that makes a sound!",
+ "room.q.warm": "Find something warm!",
+ "room.q.buttons": "Find something with buttons!",
+ "walk.shuffle": "Pick new things"
 }

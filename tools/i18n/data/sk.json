@@ -153,5 +153,21 @@
  "mode.album": "Moje album",
  "album.empty": "Tu sa objavia veci, ktoré nájdeš v scénach.",
  "ui.unlockAllDetail": "Pre rodičov: odomkne všetky scény naraz, aby ste sa mohli rozhliadať. Inakli sa ďalšia scéna otvorí až po každom kole.",
- "ui.clearAlbum": "Vymazať album"
+ "ui.clearAlbum": "Vymazať album",
+ "room.q.round": "Nájdi niečo okrúhle!",
+ "room.q.square": "Nájdi niečo hranaté!",
+ "room.q.triangle": "Nájdi niečo trojuholné!",
+ "room.q.long": "Nájdi niečo dlhé!",
+ "room.q.big": "Nájdi niečo veľké!",
+ "room.q.tiny": "Nájdi niečo malinkové!",
+ "room.q.wood": "Nájdi niečo drevené!",
+ "room.q.metal": "Nájdi niečo kovové!",
+ "room.q.glass": "Nájdi niečo sklenené!",
+ "room.q.cloth": "Nájdi niečo látkové!",
+ "room.q.plush": "Nájdi niečo plyšové!",
+ "room.q.rolls": "Nájdi niečo, čo sa kotúľa!",
+ "room.q.sound": "Nájdi niečo, čo vydáva zvuk!",
+ "room.q.warm": "Nájdi niečo teplé!",
+ "room.q.buttons": "Nájdi niečo s gombičkami!",
+ "walk.shuffle": "Vyber nové veci"
 }

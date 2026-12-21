@@ -20,7 +20,7 @@ import {
   useTexture,
   vec,
 } from '@shopify/react-native-skia';
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { Easing, ReduceMotion, useDerivedValue, useSharedValue, withRepeat, withTiming, type SharedValue } from 'react-native-reanimated';
 
@@ -190,9 +190,11 @@ function SunRays({ w, h, t }: { w: number; h: number; t: SharedValue<number> }) 
 }
 
 /** A child's room: striped wallpaper with dots, a window with a bit of sky, a baseboard, wooden floor planks and a round rug. */
-function RoomBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: SharedValue<Tilt> }) {
+function RoomBackdrop({ palette, tilt, ground }: { palette: Scene['palette']; tilt: SharedValue<Tilt>; ground?: GroundRect }) {
   const [{ w, h }, setSize] = useState({ w: 0, h: 0 });
-  const floorY = h * 0.42;
+  // with a board rect the floor line sits at .30 of the board (old .42-1.0 of the screen -> .30-1.0 of the board)
+  const RY = (f: number) => (ground ? ground.top + ground.height * (0.3 + (f - 0.42) * 1.207) : h * f);
+  const floorY = RY(0.42);
   const stripes = useMemo(() => {
     const b = Skia.PathBuilder.Make();
     const n = 9;
@@ -245,23 +247,27 @@ function RoomBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: Shar
           </Rect>
           <Path path={planks} style="stroke" strokeWidth={2} color="rgba(150,96,52,0.3)" />
           <Rect x={0} y={floorY - 10} width={w} height={4} color="rgba(0,0,0,0.06)" />
-          <Oval x={w * 0.06} y={h * 0.6} width={w * 0.88} height={h * 0.34}>
-            <LinearGradient start={vec(0, h * 0.6)} end={vec(0, h * 0.94)} colors={['#B9DDF3', '#9CCBEA']} />
+          <Oval x={w * 0.06} y={RY(0.6)} width={w * 0.88} height={RY(0.94) - RY(0.6)}>
+            <LinearGradient start={vec(0, RY(0.6))} end={vec(0, RY(0.94))} colors={['#B9DDF3', '#9CCBEA']} />
           </Oval>
-          <Oval x={w * 0.12} y={h * 0.64} width={w * 0.76} height={h * 0.26} color="#FFFFFF" style="stroke" strokeWidth={5} />
-          <Oval x={w * 0.18} y={h * 0.68} width={w * 0.64} height={h * 0.18} color="#F6B8CB" style="stroke" strokeWidth={4} />
+          <Oval x={w * 0.12} y={RY(0.64)} width={w * 0.76} height={RY(0.9) - RY(0.64)} color="#FFFFFF" style="stroke" strokeWidth={5} />
+          <Oval x={w * 0.18} y={RY(0.68)} width={w * 0.64} height={RY(0.86) - RY(0.68)} color="#F6B8CB" style="stroke" strokeWidth={4} />
         </Canvas>
       ) : null}
     </View>
   );
 }
 
-export function Backdrop({ palette, tilt }: { palette: Scene['palette']; tilt: SharedValue<Tilt> }) {
-  if (palette.room) return <RoomBackdrop palette={palette} tilt={tilt} />;
-  return <OutdoorBackdrop palette={palette} tilt={tilt} />;
+/** The scene board's rectangle (px, in the backdrop's own coordinates): when given, hills and meadow follow it, so
+ *  things standing on the ground stand on it at any screen shape. Without it the hills sit at fixed screen fractions. */
+export type GroundRect = { top: number; height: number };
+
+export function Backdrop({ palette, tilt, ground }: { palette: Scene['palette']; tilt: SharedValue<Tilt>; ground?: GroundRect }) {
+  if (palette.room) return <RoomBackdrop palette={palette} tilt={tilt} ground={ground} />;
+  return <OutdoorBackdrop palette={palette} tilt={tilt} ground={ground} />;
 }
 
-function OutdoorBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: SharedValue<Tilt> }) {
+function OutdoorBackdrop({ palette, tilt, ground }: { palette: Scene['palette']; tilt: SharedValue<Tilt>; ground?: GroundRect }) {
   const [{ w, h }, setSize] = useState({ w: 0, h: 0 });
   const drift = useSharedValue(0);
   useEffect(() => {
@@ -278,13 +284,18 @@ function OutdoorBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: S
     );
   }, [drift]);
 
+  const gTop = ground?.top;
+  const gH = ground?.height;
+  // maps an old "fraction of the screen height" of the ground area to px: with a board rect the old range .46-.72 becomes .32-.75 of the board
+  const Y = useCallback((f: number) => (gTop !== undefined && gH !== undefined ? gTop + gH * (0.32 + (f - 0.46) * 1.654) : h * f), [gTop, gH, h]);
+
   const shapes = useMemo(() => {
     if (!w) return null;
     const tufts = Skia.PathBuilder.Make();
     const flowers: { x: number; y: number; c: string; r: number }[] = [];
     for (let i = 0; i < 46; i++) {
       const x = rnd(i + 1) * w;
-      const y = h * (0.74 + rnd(i + 90) * 0.25);
+      const y = Y(0.74 + rnd(i + 90) * 0.25);
       const s = 5 + rnd(i + 200) * 5;
       tufts.moveTo(x - s, y);
       tufts.quadTo(x - s * 0.4, y - s * 1.6, x - s * 0.2, y);
@@ -296,18 +307,18 @@ function OutdoorBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: S
     for (let i = 0; i < 16; i++)
       flowers.push({
         x: rnd(i + 300) * w,
-        y: h * (0.76 + rnd(i + 400) * 0.22),
+        y: Y(0.76 + rnd(i + 400) * 0.22),
         c: FLOWERS[i % FLOWERS.length],
         r: 3 + rnd(i + 500) * 2.5,
       });
     return {
-      far: hillPath(w, h, h * 0.46, h * 0.02, 0.4),
-      mid: hillPath(w, h, h * 0.55, h * 0.025, 2.1),
-      near: hillPath(w, h, h * 0.66, h * 0.03, 4.0),
+      far: hillPath(w, h, Y(0.46), h * 0.02, 0.4),
+      mid: hillPath(w, h, Y(0.55), h * 0.025, 2.1),
+      near: hillPath(w, h, Y(0.66), h * 0.03, 4.0),
       tufts: tufts.build(),
       flowers,
     };
-  }, [w, h]);
+  }, [w, h, Y]);
 
   return (
     <View
@@ -322,7 +333,7 @@ function OutdoorBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: S
       {w > 0 && shapes ? (
         <Canvas style={StyleSheet.absoluteFill}>
           <Layer tilt={tilt} depth={DEPTH.sky}>
-            <Rect x={-TILT_MARGIN} y={-TILT_MARGIN} width={w + 2 * TILT_MARGIN} height={h * 0.7}>
+            <Rect x={-TILT_MARGIN} y={-TILT_MARGIN} width={w + 2 * TILT_MARGIN} height={h + TILT_MARGIN}>
               <LinearGradient start={vec(0, 0)} end={vec(0, h * 0.62)} colors={[palette.skyTop, palette.skyBottom]} />
             </Rect>
             <Circle cx={w * 0.82} cy={h * 0.1} r={w * 0.55}>
@@ -344,17 +355,17 @@ function OutdoorBackdrop({ palette, tilt }: { palette: Scene['palette']; tilt: S
           </Layer>
           <Layer tilt={tilt} depth={DEPTH.midHill}>
             <Path path={shapes.mid}>
-              <LinearGradient start={vec(0, h * 0.5)} end={vec(0, h * 0.75)} colors={[palette.hillFar, palette.hillNear]} />
+              <LinearGradient start={vec(0, Y(0.5))} end={vec(0, Y(0.75))} colors={[palette.hillFar, palette.hillNear]} />
             </Path>
           </Layer>
           <Layer tilt={tilt} depth={DEPTH.nearHill}>
             <Path path={shapes.near}>
-              <LinearGradient start={vec(0, h * 0.6)} end={vec(0, h * 0.85)} colors={[palette.hillNear, palette.ground]} />
+              <LinearGradient start={vec(0, Y(0.6))} end={vec(0, Y(0.85))} colors={[palette.hillNear, palette.ground]} />
             </Path>
           </Layer>
           <Layer tilt={tilt} depth={DEPTH.meadow}>
-            <Rect x={-TILT_MARGIN} y={h * 0.72} width={w + 2 * TILT_MARGIN} height={h * 0.28 + TILT_MARGIN}>
-              <LinearGradient start={vec(0, h * 0.72)} end={vec(0, h)} colors={[palette.ground, palette.hillNear]} />
+            <Rect x={-TILT_MARGIN} y={Y(0.72)} width={w + 2 * TILT_MARGIN} height={Math.max(h, Y(1)) - Y(0.72) + TILT_MARGIN}>
+              <LinearGradient start={vec(0, Y(0.72))} end={vec(0, Math.max(h, Y(1)))} colors={[palette.ground, palette.hillNear]} />
             </Rect>
             {palette.bare ? null : <Path path={shapes.tufts} style="stroke" strokeWidth={2.4} strokeCap="round" color="rgba(54,120,66,0.45)" />}
             {(palette.bare ? [] : shapes.flowers).map((f, i) => (

@@ -153,5 +153,21 @@
  "mode.album": "Mein Album",
  "album.empty": "Hier erscheinen die Dinge, die du in den Szenen findest.",
  "ui.unlockAllDetail": "Für die Eltern: Öffnet alle Szenen auf einmal, damit ihr euch umschauen könnt. Ansonsten öffnet sich die nächste Szene nach jeder Runde.",
- "ui.clearAlbum": "Album leeren"
+ "ui.clearAlbum": "Album leeren",
+ "room.q.round": "Such etwas Rundes!",
+ "room.q.square": "Such etwas Eckiges!",
+ "room.q.triangle": "Such etwas Dreieckiges!",
+ "room.q.long": "Such etwas Langes!",
+ "room.q.big": "Such etwas Großes!",
+ "room.q.tiny": "Such etwas ganz Kleines!",
+ "room.q.wood": "Such etwas aus Holz!",
+ "room.q.metal": "Such etwas aus Metall!",
+ "room.q.glass": "Such etwas aus Glas!",
+ "room.q.cloth": "Such etwas aus Stoff!",
+ "room.q.plush": "Such ein kuscheliges Stofftier!",
+ "room.q.rolls": "Such etwas, das rollt!",
+ "room.q.sound": "Such etwas, das Geräusche macht!",
+ "room.q.warm": "Such etwas Warmes!",
+ "room.q.buttons": "Such etwas mit Knöpfen!",
+ "walk.shuffle": "Neue Dinge wählen"
 }

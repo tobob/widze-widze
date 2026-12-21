@@ -1,7 +1,7 @@
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
-import Animated, { ZoomIn, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
+import Animated, { FadeIn, FadeOut, ZoomIn, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { namesOf } from '@/art/art';
@@ -12,6 +12,8 @@ import { Cover, OUTDOOR_COVERS, ROOM_COVERS, type CoverKind } from '@/components
 import { MIST_COVER_MS, RainbowMist } from '@/components/rainbow-sweep';
 import { DEPTH, tiltShift, useTilt } from '@/hooks/use-tilt';
 import { EdytaBubble, EdytaFace, SpeechBubble, useEdyta } from '@/components/bubble';
+import { AppText } from '@/components/app-text';
+import type { Badge } from '@/components/status-badge';
 import { EyeIcon, GridIcon, HomeIcon, ReplayIcon } from '@/components/icons';
 import { ModeButton } from '@/components/mode-button';
 import { BigNumber, NumberBadge, type CountShow } from '@/components/count-number';
@@ -20,7 +22,7 @@ import { LIBRARY } from '@/art/library/svgs';
 import { ItemView } from '@/components/item-view';
 import { RoundButton } from '@/components/round-button';
 import { Sparkle, type Burst } from '@/components/sparkle';
-import { TONE } from '@/constants/ui';
+import { SHADOW, TONE } from '@/constants/ui';
 import { ITEMS } from '@/game/items';
 import { makeRound, swapDecoy } from '@/game/prompts';
 import type { Mode, Prompt } from '@/game/types';
@@ -80,7 +82,8 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   const [override, setOverride] = useState<string | null>(null);
   const [reacts, setReacts] = useState<Record<string, number>>({});
   const [burst, setBurst] = useState<Burst | null>(null);
-  const [board, setBoard] = useState({ w: 0, h: 0 });
+  const [tag, setTag] = useState<{ k: number; text: string; x: number; y: number } | null>(null);
+  const [board, setBoard] = useState({ w: 0, h: 0, y: 0 });
   const serial = useRef(0);
   /** set the moment a riddle is answered, so a double tap in the same frame cannot answer twice */
   const busy = useRef(false);
@@ -135,6 +138,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
 
   // every hide and seek riddle opens the same way: a rainbow floats across the screen, then the hider ducks behind a bush
   const bubbleText = override ?? (phase === 'end' ? t('end.text') : prompt ? riddleText(prompt) : '');
+  const badge: Badge = !prompt || prompt.kind === 'swap' ? null : phase === 'found' ? 'found' : 'search';
   const hintItem = prompt && phase === 'ask' && prompt.kind !== 'swap' && misses >= HINT_AFTER_MISSES ? (prompt.targets.find((x) => !counted.includes(x)) ?? null) : null;
   const hideKey = prompt?.kind === 'hidden' ? `${roundNo}.${idx}` : null;
   const covers = scene.palette.room ? ROOM_COVERS : OUTDOOR_COVERS;
@@ -190,6 +194,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
     countedRef.current = [];
     setCounted([]);
     setOverride(null);
+    setTag(null);
     setPhase('ask');
     if (idx + 1 >= round.length) {
       // a calm end: the scene falls asleep, nothing starts by itself
@@ -269,8 +274,16 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
     }
     playSfx(`r_${item.reaction}` as SfxId);
     say(`item.${item.slug}`);
-    showText(itemName(namesOf(item.slug), lang));
-    if (prompt && phase === 'ask') setMisses((m) => m + 1);
+    if (prompt && phase === 'ask') {
+      // the riddle stays in Edyta's bubble (we are still searching); the touched thing's name floats next to it
+      serial.current += 1;
+      const k = serial.current;
+      setTag({ k, text: itemName(namesOf(item.slug), lang), x: cx, y: cy - px / 2 - 34 });
+      later(() => setTag((cur) => (cur && cur.k === k ? null : cur)), NAME_MS);
+      setMisses((m) => m + 1);
+    } else {
+      showText(itemName(namesOf(item.slug), lang));
+    }
   };
 
   const again = () => {
@@ -301,7 +314,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
 
   return (
     <View style={styles.root}>
-      <Backdrop palette={scene.palette} tilt={tilt} />
+      <Backdrop palette={scene.palette} tilt={tilt} ground={bw > 0 ? { top: board.y + (board.h - bh) / 2, height: bh } : undefined} />
       {sensor}
       <SafeAreaView style={styles.fill} edges={['top', 'bottom', 'left', 'right']}>
         <View style={styles.top}>
@@ -314,7 +327,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
                 <EdytaFace state={edyta} size={72} label={bubbleText || t('ui.freeMode')} onPress={repeat} />
               </View>
             ) : (
-              <EdytaBubble text={bubbleText || t('ui.freeMode')} state={edyta} size={width > 700 ? 110 : 84} lines={width > 700 ? 2 : 3} onPress={repeat} />
+              <EdytaBubble text={bubbleText || t('ui.freeMode')} state={edyta} size={width > 700 ? 110 : 84} lines={width > 700 ? 2 : 3} onPress={repeat} badge={badge} />
             )}
           </View>
           <RoundButton label={t('ui.freeMode')} onPress={() => updateSettings({ freeMode: !freeMode })} size={60} tint={freeMode ? TONE.sunSoft : TONE.white}>
@@ -323,10 +336,10 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
         </View>
         {narrow ? (
           <View style={styles.narrowBubble}>
-            <SpeechBubble text={bubbleText || t('ui.freeMode')} lines={3} onPress={repeat} />
+            <SpeechBubble text={bubbleText || t('ui.freeMode')} lines={3} onPress={repeat} badge={badge} />
           </View>
         ) : null}
-        <View style={styles.boardArea} onLayout={(e) => setBoard({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}>
+        <View style={styles.boardArea} onLayout={(e) => setBoard({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height, y: e.nativeEvent.layout.y })}>
           {bw > 0 ? (
             <Animated.View style={[{ width: bw, height: bh }, boardShift]}>
               {scene.items.map((pl, i) => {
@@ -353,6 +366,13 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
                   </Animated.View>
                 );
               })}
+              {tag ? (
+                <Animated.View key={tag.k} pointerEvents="none" entering={FadeIn.duration(160)} exiting={FadeOut.duration(300)} style={[styles.nameTag, { left: Math.min(Math.max(tag.x - 90, 0), Math.max(0, bw - 180)), top: Math.max(0, tag.y) }]}>
+                  <AppText style={styles.nameTagText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7}>
+                    {tag.text}
+                  </AppText>
+                </Animated.View>
+              ) : null}
               <Sparkle burst={burst} />
             </Animated.View>
           ) : null}
@@ -392,6 +412,8 @@ const styles = StyleSheet.create({
   narrowBubble: { paddingHorizontal: 16, paddingTop: 6 },
   boardArea: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   shadow: { position: 'absolute', backgroundColor: 'rgba(54,80,66,0.16)' },
+  nameTag: { position: 'absolute', width: 180, minHeight: 40, borderRadius: 20, paddingHorizontal: 12, paddingVertical: 6, backgroundColor: 'rgba(255,255,255,0.95)', alignItems: 'center', justifyContent: 'center', boxShadow: SHADOW.soft },
+  nameTagText: { fontSize: 20, fontWeight: '800', color: TONE.ink, textAlign: 'center' },
   modes: { flexDirection: 'row', justifyContent: 'center', gap: 8, paddingBottom: 10, paddingTop: 14 },
   endBar: { position: 'absolute', left: 0, right: 0, bottom: 24, flexDirection: 'row', justifyContent: 'center', gap: 28 },
 });

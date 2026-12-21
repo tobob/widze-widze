@@ -153,5 +153,21 @@
  "mode.album": "Il mio album",
  "album.empty": "Qui appariranno le cose che trovi nelle scene.",
  "ui.unlockAllDetail": "Per i genitori: apre tutte le scene insieme, così potete guardarvi intorno. Altrimenti la scena successiva si apre dopo ogni turno.",
- "ui.clearAlbum": "Svuota l'album"
+ "ui.clearAlbum": "Svuota l'album",
+ "room.q.round": "Trova qualcosa di rotondo!",
+ "room.q.square": "Trova qualcosa di quadrato!",
+ "room.q.triangle": "Trova qualcosa di triangolare!",
+ "room.q.long": "Trova qualcosa di lungo!",
+ "room.q.big": "Trova qualcosa di grande!",
+ "room.q.tiny": "Trova qualcosa di piccolissimo!",
+ "room.q.wood": "Trova qualcosa di legno!",
+ "room.q.metal": "Trova qualcosa di metallo!",
+ "room.q.glass": "Trova qualcosa di vetro!",
+ "room.q.cloth": "Trova qualcosa di stoffa!",
+ "room.q.plush": "Trova un peluche morbido!",
+ "room.q.rolls": "Trova qualcosa che rotola!",
+ "room.q.sound": "Trova qualcosa che fa rumore!",
+ "room.q.warm": "Trova qualcosa di caldo!",
+ "room.q.buttons": "Trova qualcosa con i bottoni!",
+ "walk.shuffle": "Scegli nuove cose"
 }

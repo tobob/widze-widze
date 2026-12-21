@@ -153,5 +153,21 @@
  "mode.album": "Albumul meu",
  "album.empty": "Aici vor apărea lucrurile pe care le găsești în scene.",
  "ui.unlockAllDetail": "Pentru părinți: deschide toate scenele deodată, pentru a putea vedea tot. În caz contrar, următoarea scenă se deschide după fiecare rundă.",
- "ui.clearAlbum": "Șterge albumul"
+ "ui.clearAlbum": "Șterge albumul",
+ "room.q.round": "Găsește ceva rotund!",
+ "room.q.square": "Găsește ceva pătrat!",
+ "room.q.triangle": "Găsește ceva triunghiular!",
+ "room.q.long": "Găsește ceva lung!",
+ "room.q.big": "Găsește ceva mare!",
+ "room.q.tiny": "Găsește ceva micuț!",
+ "room.q.wood": "Găsește ceva din lemn!",
+ "room.q.metal": "Găsește ceva din metal!",
+ "room.q.glass": "Găsește ceva din sticlă!",
+ "room.q.cloth": "Găsește ceva din stofă!",
+ "room.q.plush": "Găsește o jucărie de pluș!",
+ "room.q.rolls": "Găsește ceva care se rostogolește!",
+ "room.q.sound": "Găsește ceva care scoate sunete!",
+ "room.q.warm": "Găsește ceva cald!",
+ "room.q.buttons": "Găsește ceva cu nasturi!",
+ "walk.shuffle": "Alege alte obiecte"
 }

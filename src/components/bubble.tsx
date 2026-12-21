@@ -1,11 +1,16 @@
 /** Edyta with her speech bubble. Tap = say the riddle again. The bubble is always visible, in every language. */
 import { useMemo } from 'react';
+import Animated, { Keyframe } from 'react-native-reanimated';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { useSharedValue, type SharedValue } from 'react-native-reanimated';
 
 import { AppText } from '@/components/app-text';
+import { StatusBadge, type Badge } from '@/components/status-badge';
 import { Edyta } from '@/components/tutorial/edyta';
 import { SHADOW, TONE } from '@/constants/ui';
+
+/** A new line of text settles in (never an empty bubble in between). */
+const SETTLE = new Keyframe({ 0: { opacity: 0.35, transform: [{ scale: 0.97 }] }, 100: { opacity: 1, transform: [{ scale: 1 }] } }).duration(240);
 
 export type EdytaState = { mouth: SharedValue<number>; hop: SharedValue<number>; tilt: SharedValue<number>; lookX: SharedValue<number>; lookY: SharedValue<number> };
 
@@ -29,25 +34,31 @@ export function EdytaFace({ state, size, onPress, label }: { state: EdytaState; 
 }
 
 /** A full-width speech bubble of a fixed height (so the board below never moves when the text changes). */
-export function SpeechBubble({ text, lines, onPress }: { text: string; lines: number; onPress?: () => void }) {
+export function SpeechBubble({ text, lines, onPress, badge }: { text: string; lines: number; onPress?: () => void; badge?: Badge }) {
   return (
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={text} style={[styles.bubble, { height: lines * 28 + 28, justifyContent: 'center', width: '100%', flex: 0 }]}>
-      <AppText style={[styles.text, { textAlign: 'center' }]} numberOfLines={lines} adjustsFontSizeToFit minimumFontScale={0.75}>
-        {text}
-      </AppText>
+      <Animated.View key={text} entering={SETTLE}>
+        <AppText style={[styles.text, { textAlign: 'center' }]} numberOfLines={lines} adjustsFontSizeToFit minimumFontScale={0.75}>
+          {text}
+        </AppText>
+      </Animated.View>
+      <StatusBadge kind={badge ?? null} />
     </Pressable>
   );
 }
 
-export function EdytaBubble({ text, state, size = 88, onPress, label, lines }: { text: string; state: EdytaState; size?: number; onPress?: () => void; label?: string; lines?: number }) {
+export function EdytaBubble({ text, state, size = 88, onPress, label, lines, badge }: { text: string; state: EdytaState; size?: number; onPress?: () => void; label?: string; badge?: Badge; lines?: number }) {
   return (
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={label ?? text} style={styles.row}>
       <Edyta size={size} mouth={state.mouth} hop={state.hop} tilt={state.tilt} look={{ x: state.lookX, y: state.lookY }} />
       <View style={[styles.bubble, lines ? { height: lines * 28 + 28, justifyContent: 'center' } : null]}>
         <View style={styles.tail} />
-        <AppText style={styles.text} numberOfLines={lines} adjustsFontSizeToFit={!!lines} minimumFontScale={0.7}>
-          {text}
-        </AppText>
+        <Animated.View key={text} entering={SETTLE}>
+          <AppText style={styles.text} numberOfLines={lines} adjustsFontSizeToFit={!!lines} minimumFontScale={0.7}>
+            {text}
+          </AppText>
+        </Animated.View>
+        <StatusBadge kind={badge ?? null} />
       </View>
     </Pressable>
   );

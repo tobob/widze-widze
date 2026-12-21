@@ -153,5 +153,21 @@
  "mode.album": "Mon album",
  "album.empty": "Ici apparaîtront les choses que tu trouves dans les scènes.",
  "ui.unlockAllDetail": "Pour les parents : ouvre toutes les scènes d'un coup pour pouvoir explorer. Sinon, la scène suivante s'ouvre après chaque tour.",
- "ui.clearAlbum": "Effacer l'album"
+ "ui.clearAlbum": "Effacer l'album",
+ "room.q.round": "Trouve quelque chose de rond !",
+ "room.q.square": "Trouve quelque chose de carré !",
+ "room.q.triangle": "Trouve quelque chose de triangulaire !",
+ "room.q.long": "Trouve quelque chose de long !",
+ "room.q.big": "Trouve quelque chose de grand !",
+ "room.q.tiny": "Trouve quelque chose de tout petit !",
+ "room.q.wood": "Trouve quelque chose en bois !",
+ "room.q.metal": "Trouve quelque chose en métal !",
+ "room.q.glass": "Trouve quelque chose en verre !",
+ "room.q.cloth": "Trouve quelque chose en tissu !",
+ "room.q.plush": "Trouve une peluche toute douce !",
+ "room.q.rolls": "Trouve quelque chose qui roule !",
+ "room.q.sound": "Trouve quelque chose qui fait du bruit !",
+ "room.q.warm": "Trouve quelque chose de chaud !",
+ "room.q.buttons": "Trouve quelque chose avec des boutons !",
+ "walk.shuffle": "Choisir de nouvelles choses"
 }

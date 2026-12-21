@@ -153,5 +153,21 @@
  "group.shoe": "buty",
  "mode.album": "Album",
  "album.empty": "Tu pojawią się rzeczy, które znajdziesz w scenach.",
- "ui.clearAlbum": "Wyczyść album"
+ "ui.clearAlbum": "Wyczyść album",
+ "room.q.round": "Znajdź coś okrągłego!",
+ "room.q.square": "Znajdź coś kwadratowego!",
+ "room.q.triangle": "Znajdź coś trójkątnego!",
+ "room.q.long": "Znajdź coś długiego!",
+ "room.q.big": "Znajdź coś dużego!",
+ "room.q.tiny": "Znajdź coś malutkiego!",
+ "room.q.wood": "Znajdź coś drewnianego!",
+ "room.q.metal": "Znajdź coś metalowego!",
+ "room.q.glass": "Znajdź coś szklanego!",
+ "room.q.cloth": "Znajdź coś z materiału!",
+ "room.q.plush": "Znajdź coś pluszowego!",
+ "room.q.rolls": "Znajdź coś, co się toczy!",
+ "room.q.sound": "Znajdź coś, co wydaje dźwięk!",
+ "room.q.warm": "Znajdź coś ciepłego!",
+ "room.q.buttons": "Znajdź coś z guzikami!",
+ "walk.shuffle": "Losuj nowe rzeczy"
 }

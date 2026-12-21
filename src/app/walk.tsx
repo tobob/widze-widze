@@ -5,6 +5,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from "react-native";
 import Animated, { FadeInDown } from "react-native-reanimated";
+import Svg, { Circle, Rect } from "react-native-svg";
 
 import { playSfx } from "@/audio/sound";
 import { Art, namesOf } from "@/art/art";
@@ -13,18 +14,19 @@ import { EdytaBubble, useEdyta } from "@/components/bubble";
 import { ModeScreen } from "@/components/mode-screen";
 import { SHADOW, TONE } from "@/constants/ui";
 import { ITEMS } from "@/game/items";
+import { seededPick } from "@/game/shuffle";
 import { season, type Season } from "@/game/season";
 import { useEdytaMoves } from "@/game/use-edyta-moves";
 import { Sparkle, type Burst } from "@/components/sparkle";
 import { say } from "@/voice";
 import { itemName, useT } from "@/i18n";
 
-const EVERYDAY = ["dog", "cat", "tree", "cloud", "sun"];
+const EVERYDAY = ["dog", "cat", "tree", "cloud", "sun", "car", "bicycle", "autobus", "lawka", "golab", "wrobel", "flower", "blok", "hulajnoga", "zjezdzalnia", "bee"];
 const BY_SEASON: Record<Season, string[]> = {
-  winter: ["sikora-bogatka", "snowflake", "fox", "squirrel"],
-  spring: ["bee", "butterfly", "chick", "tulipan", "stokrotka"],
-  summer: ["bee", "butterfly", "ladybug", "snail", "duck"],
-  autumn: ["kasztan", "acorn", "hedgehog", "squirrel", "pumpkin"],
+  winter: ["sikora-bogatka", "snowflake", "fox", "squirrel", "sanki", "mitten", "scarf", "sople"],
+  spring: ["bee", "butterfly", "chick", "tulipan", "stokrotka", "krokus", "bocian", "wazka"],
+  summer: ["bee", "butterfly", "ladybug", "snail", "duck", "slonecznik", "dmuchawiec", "frog"],
+  autumn: ["kasztan", "acorn", "hedgehog", "squirrel", "pumpkin", "mushroom", "umbrella", "boot"],
 };
 
 export default function Walk() {
@@ -43,18 +45,12 @@ export default function Walk() {
     [],
   );
   const list = useMemo(() => {
-    const pool = BY_SEASON[season(new Date().getMonth())].filter(
-      (id) => ITEMS[id],
-    );
+    // five things: two from the season, three from everyday life, picked by a seeded shuffle (the date + the round)
+    const pool = BY_SEASON[season(new Date().getMonth())].filter((id) => ITEMS[id]);
     const every = EVERYDAY.filter((id) => ITEMS[id]);
-    const day = new Date().getDate() + round * 3;
-    return [
-      every[day % every.length],
-      pool[day % pool.length],
-      every[(day + 2) % every.length],
-      pool[(day + 1) % pool.length],
-      every[(day + 4) % every.length],
-    ].filter((v, i, a) => a.indexOf(v) === i);
+    const seed = new Date().getDate() * 31 + round * 7919 + 17;
+    const mix = [...seededPick(pool, 2, seed), ...seededPick(every, 3, seed + 1)];
+    return seededPick(mix, mix.length, seed + 2);
   }, [round]);
   const [seen, setSeen] = useState<string[]>([]);
   const toggle = (id: string) => {
@@ -118,6 +114,29 @@ export default function Walk() {
           );
         })}
       </ScrollView>
+      <View style={styles.shuffleRow}>
+        <Pressable
+          onPress={() => {
+            if (praise !== null) return;
+            playSfx("pop");
+            setRound((r) => r + 1);
+            setSeen([]);
+          }}
+          accessibilityRole="button"
+          accessibilityLabel={t("walk.shuffle")}
+          style={({ pressed }) => [styles.shuffle, pressed && { opacity: 0.85 }]}
+        >
+          <Svg width={30} height={30} viewBox="0 0 48 48">
+            <Rect x={7} y={7} width={34} height={34} rx={9} fill="#FFFFFF" stroke={TONE.ink} strokeWidth={3} strokeLinejoin="round" />
+            <Circle cx={17} cy={17} r={3} fill={TONE.ink} />
+            <Circle cx={24} cy={24} r={3} fill={TONE.ink} />
+            <Circle cx={31} cy={31} r={3} fill={TONE.ink} />
+          </Svg>
+          <AppText style={styles.shuffleText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7}>
+            {t("walk.shuffle")}
+          </AppText>
+        </Pressable>
+      </View>
     </ModeScreen>
   );
 }
@@ -139,6 +158,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 18,
     boxShadow: SHADOW.soft,
   },
+  shuffleRow: { alignItems: "center", paddingTop: 6, paddingBottom: 18 },
+  shuffle: { flexDirection: "row", alignItems: "center", gap: 10, minHeight: 60, maxWidth: "88%", paddingHorizontal: 26, borderRadius: 30, backgroundColor: "rgba(255,255,255,0.95)", boxShadow: SHADOW.soft },
+  shuffleText: { fontSize: 20, fontWeight: "800", color: TONE.ink, flexShrink: 1 },
   cardOn: { backgroundColor: TONE.leafTint },
   name: { flex: 1, fontSize: 30, fontWeight: "800", color: TONE.ink },
   tick: {
