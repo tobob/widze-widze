@@ -36,6 +36,10 @@ Oceny 0-3 są wstępne; pełny audyt na iPhonie i Tab S6 Lite (device-qa, zrzuty
 - Zmiana: chmury raz do tekstury w połowie rozdzielczości (`useTexture`), dryf = przesuwanie obrazu. Wynik: ekran główny ~57-61 ms, scena ~57 ms. `opaque` na Canvas bez efektu (wycofane).
 - Nadal daleko od 60 fps (H1 = 0-1). Podłoga ~42 ms bez tła: reszta UI (RN/Reanimated/SVG) też ciężka na tym tablecie. Dalsze kroki: profil JS/UI wątku (Perfetto ze stosami), tilt/SunRays bez ciągłego przerysowania, mniej węzłów SVG, ewentualnie niższa rozdzielczość całego Canvas.
 
+- Próba (wycofana): upieczenie wzgórz i łąki do jednej tekstury. Tekstura się nie wyrenderowała (zniknęły wzgórza), więc nie wchodzi. Do ponowienia z `drawAsImage` albo osobnym statycznym Canvasem, z kontrolą zrzutem.
+- Tilt zapisuje wartość tylko przy realnej zmianie (>0.004), żeby nieruchomy tablet nie przerysowywał Canvasa 60 razy na sekundę. Efekt w granicach szumu (53-61 ms).
+- Wniosek: największy zysk dały chmury; reszta wymaga profilu z stosami (Perfetto bez stosów nie wystarczył) albo zmniejszenia liczby warstw/overdrawu. Cel dla słabych urządzeń: <= 33 ms (30 fps) jako minimum, 16 ms docelowo.
+
 ## Runda 2
 (po audycie na urządzeniu i wdrożeniu)
 

@@ -70,8 +70,11 @@ function RealTilt({ tilt }: { tilt: SharedValue<Tilt> }) {
     const m = Math.hypot(g.x, g.y, g.z);
     if (m < 0.01) return;
     const st = { ...f.get() };
-    tilt.set(step(st, g.x / m, Math.atan2(g.y, g.z), Math.min(0.1, (fr.timeSincePreviousFrame ?? 16) / 1000)));
+    const next = step(st, g.x / m, Math.atan2(g.y, g.z), Math.min(0.1, (fr.timeSincePreviousFrame ?? 16) / 1000));
     f.set(st);
+    // a held-still phone must not redraw the whole Canvas 60 times a second (weak tablets): write only real changes
+    const cur = tilt.get();
+    if (Math.abs(next.x - cur.x) > 0.004 || Math.abs(next.y - cur.y) > 0.004) tilt.set(next);
   });
   return null;
 }
