@@ -8,6 +8,17 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 <!-- Plan 1.0.1 (a task, not a change; no entry until it is done): improve the quality of Edyta's recordings, including the 5 clips flagged "extra words" by the verifier (pl: butterfly, bicycle; en: hay, jelen, kometa). -->
 
+## [1.0.2] - 2026-12-21
+
+### Added
+- Riddle games: a magnifying glass shows Edyta is waiting for you to search, a green tick shows the answer was found, and the name of a touched picture floats next to it.
+- "Find it in your room": 15 new things to look for (round, wooden, square, plush, metal, big, tiny and more).
+- "A walk": a button to pick new things, a bigger choice of things, and the list now stays on the device until you pick new ones.
+
+### Fixed
+- Pictures no longer float above the ground on some screens.
+- Hungarian: colours, shapes and scene names are now in Hungarian.
+
 ## [1.0.1] - 2026-12-21
 
 ### Added

@@ -2,7 +2,7 @@
  * "A colourful walk": five things to spot outside or from the window, ticked by a grown-up. The set follows the
  * season (from the month on the device). Nothing is stored; a new visit shows the next five.
  */
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from "react-native";
 import Animated, { FadeInDown } from "react-native-reanimated";
 import Svg, { Circle, Rect } from "react-native-svg";
@@ -14,6 +14,7 @@ import { EdytaBubble, useEdyta } from "@/components/bubble";
 import { ModeScreen } from "@/components/mode-screen";
 import { SHADOW, TONE } from "@/constants/ui";
 import { ITEMS } from "@/game/items";
+import { settingsStore, updateSettings } from "@/storage/store";
 import { seededPick } from "@/game/shuffle";
 import { season, type Season } from "@/game/season";
 import { useEdytaMoves } from "@/game/use-edyta-moves";
@@ -28,6 +29,14 @@ const BY_SEASON: Record<Season, string[]> = {
   summer: ["bee", "butterfly", "ladybug", "snail", "duck", "slonecznik", "dmuchawiec", "frog"],
   autumn: ["kasztan", "acorn", "hedgehog", "squirrel", "pumpkin", "mushroom", "umbrella", "boot"],
 };
+
+/** Five things: two from the season, three from everyday life, in a seeded order. */
+function makeWalkList(seed: number): string[] {
+  const pool = BY_SEASON[season(new Date().getMonth())].filter((id) => ITEMS[id]);
+  const every = EVERYDAY.filter((id) => ITEMS[id]);
+  const mix = [...seededPick(pool, 2, seed), ...seededPick(every, 3, seed + 1)];
+  return seededPick(mix, mix.length, seed + 2);
+}
 
 export default function Walk() {
   const { t, lang } = useT();
@@ -44,35 +53,47 @@ export default function Walk() {
     },
     [],
   );
-  const list = useMemo(() => {
-    // five things: two from the season, three from everyday life, picked by a seeded shuffle (the date + the round)
-    const pool = BY_SEASON[season(new Date().getMonth())].filter((id) => ITEMS[id]);
-    const every = EVERYDAY.filter((id) => ITEMS[id]);
-    const seed = new Date().getDate() * 31 + round * 7919 + 17;
-    const mix = [...seededPick(pool, 2, seed), ...seededPick(every, 3, seed + 1)];
-    return seededPick(mix, mix.length, seed + 2);
-  }, [round]);
-  const [seen, setSeen] = useState<string[]>([]);
+  // the list is kept on the device until a grown-up picks new things (the walk may be long, the app closed in between)
+  const [list, setList] = useState<string[]>(() => {
+    const saved = settingsStore.get().walk;
+    const ok = saved?.ids.filter((id) => ITEMS[id]) ?? [];
+    return saved && ok.length === saved.ids.length && ok.length > 0 ? ok : makeWalkList(new Date().getTime());
+  });
+  const [seen, setSeen] = useState<string[]>(() => {
+    const saved = settingsStore.get().walk;
+    return saved ? saved.seen.filter((id) => saved.ids.includes(id)) : [];
+  });
+  useEffect(() => {
+    if (!settingsStore.get().walk) updateSettings({ walk: { ids: list, seen } });
+    // only the first save of a fresh list; later changes are saved where they happen
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const pickNew = () => {
+    if (praise !== null) return;
+    playSfx("pop");
+    const ids = makeWalkList(new Date().getTime());
+    setList(ids);
+    setSeen([]);
+    setRound((r) => r + 1);
+    updateSettings({ walk: { ids, seen: [] } });
+  };
   const toggle = (id: string) => {
     if (praise !== null) return;
     playSfx("pop");
     const on = seen.includes(id);
     const next = on ? seen.filter((x) => x !== id) : [...seen, id];
     setSeen(next);
+    updateSettings({ walk: { ids: list, seen: next } });
     if (on) return;
     if (next.length === list.length) {
-      // all spotted: Edyta praises, a few sparkles, then a fresh five (the walk never ends in a dead screen)
+      // all spotted: Edyta praises and a few sparkles; the list stays (ticked) until a grown-up picks new things
       const k = round % 3;
       setPraise(k);
       say(`praise.${k}`);
       moves.hop();
       moves.talk();
       setBurst({ k: round + 1, x: width / 2, y: height * 0.45 });
-      timer.current = setTimeout(() => {
-        setRound((r) => r + 1);
-        setSeen([]);
-        setPraise(null);
-      }, 3200);
+      timer.current = setTimeout(() => setPraise(null), 3200);
     } else {
       say(`item.${ITEMS[id].slug}`);
       moves.talk();
@@ -116,12 +137,7 @@ export default function Walk() {
       </ScrollView>
       <View style={styles.shuffleRow}>
         <Pressable
-          onPress={() => {
-            if (praise !== null) return;
-            playSfx("pop");
-            setRound((r) => r + 1);
-            setSeen([]);
-          }}
+          onPress={pickNew}
           accessibilityRole="button"
           accessibilityLabel={t("walk.shuffle")}
           style={({ pressed }) => [styles.shuffle, pressed && { opacity: 0.85 }]}

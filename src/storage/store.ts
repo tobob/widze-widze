@@ -1,4 +1,4 @@
-/** Local, offline settings (expo-sqlite/kv-store). Nothing else is stored: no progress, no scores. */
+/** Local, offline settings (expo-sqlite/kv-store). Only on this device: no scores; the walk list (the five things to spot) is kept until a grown-up picks new ones. */
 import Storage from 'expo-sqlite/kv-store';
 import { useSyncExternalStore } from 'react';
 
@@ -16,12 +16,14 @@ export type Settings = {
   done: string[];
   /** Things the child has found (tapped) in scenes: only used by the quiet Album. */
   found: string[];
+  /** "A walk": the five things being looked for and which are ticked; kept until a grown-up taps "pick new things". */
+  walk: { ids: string[]; seen: string[] } | null;
   tutorialSeen: boolean;
   lang: string | null;
 };
 
 const KEY = 'widzewidze.settings.v1';
-const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, mode: 'spy', unlockAll: false, done: [], found: [], tutorialSeen: false, lang: null };
+const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, mode: 'spy', unlockAll: false, done: [], found: [], walk: null, tutorialSeen: false, lang: null };
 
 let state: Settings | null = null;
 const listeners = new Set<() => void>();
