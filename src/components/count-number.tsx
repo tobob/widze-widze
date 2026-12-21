@@ -48,7 +48,7 @@ export function BigNumber({ show }: { show: CountShow }) {
 }
 
 export function NumberBadge({ n, size }: { n: number; size: number }) {
-  const d = Math.max(30, size * 0.26);
+  const d = Math.min(56, Math.max(30, size * 0.26));
   return (
     <Animated.View entering={ZoomIn.springify().damping(8)} pointerEvents="none" style={[styles.badge, { width: d, height: d, borderRadius: d / 2, backgroundColor: numberFill(n), right: size * 0.02, top: -d * 0.2 }]}>
       <Svg width={d} height={d} viewBox="0 0 40 40">

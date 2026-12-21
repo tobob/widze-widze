@@ -1,4 +1,4 @@
-import { router, useLocalSearchParams } from 'expo-router';
+import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import Animated, { ZoomIn, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
@@ -43,7 +43,7 @@ export default function SceneScreen() {
   useEffect(() => {
     updateSettings({ mode: 'spy', freeMode: false });
   }, [id]);
-  if (!scene || !isOpen(scene.id, done, unlockAll)) return null;
+  if (!scene || !isOpen(scene.id, done, unlockAll)) return <Redirect href="/" />; // a stale or locked deep link lands on Home, never a blank screen
   // changing the mode starts a fresh round
   return <Play key={`${scene.id}.${mode}`} sceneId={scene.id} mode={mode} />;
 }
@@ -295,7 +295,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   };
 
   // five buttons (and the 1.16x growth of the chosen one) always fit the width
-  const modeSize = Math.min(76, Math.floor((width - 24 - 4 * 8) / 5 / 1.12));
+  const modeSize = Math.min(width >= 700 ? 104 : 76, Math.floor((width - 24 - 4 * 8) / 5 / 1.12));
   const bw = Math.min(board.w, board.h * scene.aspect);
   const bh = bw / scene.aspect;
 
