@@ -62,9 +62,9 @@ export default function Start() {
   // short screens (small phones): shrink Edyta, the bubble text and the play button so nothing is pushed off or overlaps
   const compact = height < 760;
   const card = Math.min(150, (width - 24 * 4) / 3);
-  const fixed = 64 + (compact ? 96 : 120) + (compact ? 96 : 120) + 130 + card + 28;
-  const edytaSize = Math.max(96, Math.min(landscape ? height * 0.5 : width * 0.78, landscape ? 520 : height - fixed, 520));
-  const playScale = compact ? 0.8 : 1;
+  const fixed = 64 + (compact ? 124 : 120) + (compact ? 80 : 120) + (compact ? 110 : 130) + card + 28;
+  const edytaSize = Math.max(80, Math.min(landscape ? height * 0.5 : width * 0.78, landscape ? 520 : height - fixed, 520));
+  const playScale = compact ? 0.7 : 1;
   // the scene to play now: the first one not yet finished that is open, else the first
   const next = SCENES.find((s) => isOpen(s.id, done, unlockAll) && !done.includes(s.id)) ?? SCENES[0];
 
@@ -83,7 +83,7 @@ export default function Start() {
         </View>
         <View style={styles.hero}>
           <Animated.View entering={ZoomIn.delay(200).springify().damping(14)} style={styles.bubble}>
-            <AppText style={[styles.bubbleText, compact && styles.bubbleTextSmall]}>{t('guide.hello')}</AppText>
+            <AppText style={[styles.bubbleText, compact && styles.bubbleTextSmall]} numberOfLines={compact ? 3 : undefined} adjustsFontSizeToFit={compact} minimumFontScale={0.7}>{t('guide.hello')}</AppText>
             <View style={styles.bubbleTail} />
           </Animated.View>
           <Animated.View entering={FadeInDown.delay(80).duration(600)}>
@@ -91,7 +91,7 @@ export default function Start() {
               <Edyta size={edytaSize} mouth={edyta.mouth} hop={edyta.hop} tilt={edyta.tilt} look={{ x: edyta.lookX, y: edyta.lookY }} />
             </Pressable>
           </Animated.View>
-          <View style={[styles.playWrap, { transform: [{ scale: playScale }], marginVertical: compact ? -12 : 0 }]}>
+          <View style={[styles.playWrap, { transform: [{ scale: playScale }], marginVertical: compact ? -18 : 0 }]}>
             <Animated.View pointerEvents="none" style={[styles.ring, ringStyle]} />
             <Animated.View style={playStyle}>
               <Pressable onPress={() => router.push(`/scene/${next.id}`)} accessibilityRole="button" accessibilityLabel={t('guide.go')} style={({ pressed }) => [styles.play, pressed && styles.pressed]}>
@@ -109,10 +109,10 @@ export default function Start() {
               onPress={() => router.push(`/${k}`)}
               accessibilityRole="button"
               accessibilityLabel={t(`mode.${k}`)}
-              style={({ pressed }) => [styles.chip, pressed && styles.pressed]}
+              style={({ pressed }) => [styles.chip, compact && styles.chipSmall, pressed && styles.pressed]}
             >
-              {(k === 'room' ? ['ball', 'teddy'] : k === 'walk' ? ['dog', 'tree'] : ['cow', 'cat']).map((id) => (
-                <Art key={id} slug={ITEMS[id].slug} size={30} />
+              {(k === 'room' ? ['ball', 'teddy'] : k === 'walk' ? ['dog', 'tree'] : ['cow', 'cat']).slice(0, compact ? 1 : 2).map((id) => (
+                <Art key={id} slug={ITEMS[id].slug} size={compact ? 26 : 30} />
               ))}
               <AppText style={styles.chipText}>{t(`mode.${k}`)}</AppText>
             </Pressable>
@@ -168,6 +168,7 @@ const styles = StyleSheet.create({
   play: { width: 104, height: 104, borderRadius: 52, backgroundColor: TONE.berry, borderWidth: 5, borderColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center', boxShadow: SHADOW.lifted },
   extras: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 10, paddingHorizontal: 16, paddingTop: 6 },
   chip: { flexDirection: 'row', alignItems: 'center', gap: 4, minHeight: 56, paddingHorizontal: 14, borderRadius: 28, backgroundColor: 'rgba(255,255,255,0.92)', boxShadow: SHADOW.soft },
+  chipSmall: { minHeight: 48, paddingHorizontal: 12, borderRadius: 24 },
   chipText: { fontSize: 16, fontWeight: '800', color: TONE.ink, marginLeft: 4 },
   cardsScroll: { flexGrow: 0 },
   cards: { flexGrow: 1, justifyContent: 'center', paddingHorizontal: 24, paddingVertical: 14, gap: 18, alignItems: 'center' },
