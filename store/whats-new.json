@@ -3,25 +3,7 @@
   "unreleased": {
     "pl": "Drobne ulepszenia i poprawki.",
     "en-US": "Small improvements and fixes.",
-    "en-GB": "Small improvements and fixes.",
-    "de-DE": "Kleine Verbesserungen und Fehlerbehebungen.",
-    "fr-FR": "Petites améliorations et corrections.",
-    "fr-CA": "Petites améliorations et corrections.",
-    "es-ES": "Pequeñas mejoras y correcciones.",
-    "es-MX": "Pequeñas mejoras y correcciones.",
-    "it": "Piccoli miglioramenti e correzioni.",
-    "pt-BR": "Pequenas melhorias e correções.",
-    "pt-PT": "Pequenas melhorias e correções.",
-    "nl-NL": "Kleine verbeteringen en oplossingen.",
-    "uk": "Невеликі покращення та виправлення.",
-    "cs": "Drobná vylepšení a opravy.",
-    "sk": "Drobné vylepšenia a opravy.",
-    "sv": "Små förbättringar och rättningar.",
-    "ro": "Mici îmbunătățiri și remedieri.",
-    "hu": "Apró fejlesztések és javítások.",
-    "tr": "Küçük iyileştirmeler ve düzeltmeler.",
-    "ja": "細かな改善と修正を行いました。",
-    "zh-Hans": "一些小改进和修复。"
+    "en-GB": "Small improvements and fixes."
   },
   "versions": {}
 }
