@@ -39,8 +39,8 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 
 ## Sklepy
 
-- **iOS:** nie wydana
-- **Android:** nie wydana
+- **iOS:** 1.0.0 (build 1) w review od 2026-12-21 (po odpowiedzi Kids 1.3, Waiting for Review); ASC app id 6850113472; Marketing URL tymczasowo strona główna pastelki.club (strona aplikacji po premierze, skill app-launch)
+- **Android:** test zamknięty alpha, 1.0.0 (versionCode 4), Changes in review od 2026-12-21; link „Join on the web” po zatwierdzeniu
 
 ## Historia
 - 2026-12-20: scaffold (etap 1 z `docs/DESIGN.md`): Start, przewodnik Edyty, panel rodzica z bramką, scena „Podwórko” grywalna (5 zagadek, swobodne dotykanie, podpowiedź po 3 pudłach, spokojny koniec), sceny „Pokój zabaw” i „Ogród” jako szkielety danych (`ready: false`), 17 języków dymków, warstwa głosu pl/en bez nagrań. **Dalej (etapy 2-5 w `docs/DESIGN.md`):** tryby, 24 sceny, nagrania, zabawy poza scenami, e2e Argent, wydanie. Nic nie wydane, `studio link` nie wykonane.
@@ -51,3 +51,4 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 - Plan 1.0.1: jakość nagrań Edyty (5 klipów z flagą extra words), reszta języków w listingu, uwagi z przeglądu (docs/DESIGN.md "Plan 1.0.1").
 - 2026-12-21: ASC record created (ascAppId 6850113472, SKU widze-widze, version 1.0). Archive 1.0.0 build 4 exported to .ipa (Transporter upload by Bob).
 - 2026-12-21: iOS 1.0.0 submitted to App Review (ascAppId 6850113472), build 1 (CFBundleVersion comes from app.json ios.buildNumber, not from xcodebuild CURRENT_PROJECT_VERSION): bump ios.buildNumber before the next upload (1 = in review). China mainland removed from availability (no Security Assessment/AIGC).
+- 2026-12-21: iOS 1.0.0 i Android alpha (versionCode 4) wysłane do review; Apple zapytało o Kids 1.3, odpowiedź wysłana i ponowne zgłoszenie; docs/PIPELINE.md założony. Następnie 1.0.1: ios.buildNumber 2, android.versionCode 5 ustawione jawnie w app.json.
