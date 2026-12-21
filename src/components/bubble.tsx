@@ -1,4 +1,5 @@
 /** Edyta with her speech bubble. Tap = say the riddle again. The bubble is always visible, in every language. */
+import { useMemo } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { useSharedValue, type SharedValue } from 'react-native-reanimated';
 
@@ -9,16 +10,24 @@ import { SHADOW, TONE } from '@/constants/ui';
 export type EdytaState = { mouth: SharedValue<number>; hop: SharedValue<number>; tilt: SharedValue<number>; lookX: SharedValue<number>; lookY: SharedValue<number> };
 
 export function useEdyta(): EdytaState {
-  return { mouth: useSharedValue(0), hop: useSharedValue(0), tilt: useSharedValue(0), lookX: useSharedValue(0), lookY: useSharedValue(0) };
+  const mouth = useSharedValue(0);
+  const hop = useSharedValue(0);
+  const tilt = useSharedValue(0);
+  const lookX = useSharedValue(0);
+  const lookY = useSharedValue(0);
+  // one stable object: effects that list it as a dependency must not re-run on every render
+  return useMemo(() => ({ mouth, hop, tilt, lookX, lookY }), [mouth, hop, tilt, lookX, lookY]);
 }
 
-export function EdytaBubble({ text, state, size = 88, onPress, label }: { text: string; state: EdytaState; size?: number; onPress?: () => void; label?: string }) {
+export function EdytaBubble({ text, state, size = 88, onPress, label, lines }: { text: string; state: EdytaState; size?: number; onPress?: () => void; label?: string; lines?: number }) {
   return (
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={label ?? text} style={styles.row}>
       <Edyta size={size} mouth={state.mouth} hop={state.hop} tilt={state.tilt} look={{ x: state.lookX, y: state.lookY }} />
-      <View style={styles.bubble}>
+      <View style={[styles.bubble, lines ? { height: lines * 28 + 28, justifyContent: 'center' } : null]}>
         <View style={styles.tail} />
-        <AppText style={styles.text}>{text}</AppText>
+        <AppText style={styles.text} numberOfLines={lines} adjustsFontSizeToFit={!!lines} minimumFontScale={0.7}>
+          {text}
+        </AppText>
       </View>
     </Pressable>
   );

@@ -29,7 +29,7 @@ import { useEdytaMoves } from '@/game/use-edyta-moves';
 import { useMusic } from '@/hooks/use-music';
 import { itemName, promptText, useT, type Lang } from '@/i18n';
 import { settingsStore, updateSettings, useSettings } from '@/storage/store';
-import { say, sayPrompt, stopVoice } from '@/voice';
+import { say, sayChain, sayPrompt, stopVoice } from '@/voice';
 
 const FOUND_PAUSE_MS = 1800;
 const NAME_MS = 1700;
@@ -226,19 +226,18 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
       busy.current = true;
       setPhase('found');
       moves.talk();
-      showText(tf('swap.guess', { x: wrongName }), 1700);
-      say('swap.guess');
+      const guessMs = Math.max(1700, sayChain(['swap.guess', `item.${ITEMS[wrong].slug}`]));
+      showText(tf('swap.guess', { x: wrongName }), guessMs);
       later(() => {
         setReacts((r) => ({ ...r, [pl.item]: (r[pl.item] ?? 0) + 1 }));
         serial.current += 1;
         setBurst({ k: serial.current, x: cx, y: cy });
         playSfx('correct');
         moves.hop();
-        showText(tf('swap.right', { x: nameInSentence(item.slug, lang) }), FOUND_PAUSE_MS);
-        say('swap.right');
-        say(`item.${item.slug}`);
-        later(next, FOUND_PAUSE_MS + 200);
-      }, 1800);
+        const rightMs = Math.max(FOUND_PAUSE_MS, sayChain(['swap.right', `item.${item.slug}`]));
+        showText(tf('swap.right', { x: nameInSentence(item.slug, lang) }), rightMs);
+        later(next, rightMs + 300);
+      }, guessMs + 350);
       return;
     }
     if (prompt?.kind === 'count' && prompt.targets.includes(pl.item)) {
@@ -293,6 +292,8 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
     }
   };
 
+  // five buttons (and the 1.16x growth of the chosen one) always fit the width
+  const modeSize = Math.min(76, Math.floor((width - 24 - 4 * 8) / 5 / 1.12));
   const bw = Math.min(board.w, board.h * scene.aspect);
   const bh = bw / scene.aspect;
 
@@ -306,7 +307,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
             <HomeIcon />
           </RoundButton>
           <View style={styles.bubbleWrap}>
-            <EdytaBubble text={bubbleText || t('ui.freeMode')} state={edyta} size={width > 700 ? 110 : 84} onPress={repeat} />
+            <EdytaBubble text={bubbleText || t('ui.freeMode')} state={edyta} size={width > 700 ? 110 : 84} lines={width > 700 ? 2 : 3} onPress={repeat} />
           </View>
           <RoundButton label={t('ui.freeMode')} onPress={() => updateSettings({ freeMode: !freeMode })} size={60} tint={freeMode ? TONE.sunSoft : TONE.white}>
             <EyeIcon off={freeMode} />
@@ -344,9 +345,9 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
           ) : null}
         </View>
         {phase !== 'end' ? (
-          <View style={styles.modes}>
+          <View style={[styles.modes, width > 700 && { gap: 16 }]}>
             {MODES.map((m) => (
-              <ModeButton key={m} mode={m} label={t(`mode.${m}`)} selected={!freeMode && mode === m} onPress={() => updateSettings({ mode: m, freeMode: false })} />
+              <ModeButton key={m} size={modeSize} mode={m} label={t(`mode.${m}`)} selected={!freeMode && mode === m} onPress={() => updateSettings({ mode: m, freeMode: false })} />
             ))}
           </View>
         ) : null}
@@ -376,6 +377,6 @@ const styles = StyleSheet.create({
   bubbleWrap: { flex: 1 },
   boardArea: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   shadow: { position: 'absolute', backgroundColor: 'rgba(54,80,66,0.16)' },
-  modes: { flexDirection: 'row', justifyContent: 'center', gap: 16, paddingBottom: 10, paddingTop: 14 },
+  modes: { flexDirection: 'row', justifyContent: 'center', gap: 8, paddingBottom: 10, paddingTop: 14 },
   endBar: { position: 'absolute', left: 0, right: 0, bottom: 24, flexDirection: 'row', justifyContent: 'center', gap: 28 },
 });

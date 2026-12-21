@@ -85,6 +85,22 @@ function promptClips(p: Prompt): [string, string | undefined] {
   }
 }
 
+/** Speak clips one after another, each given its full length (no clip cuts the previous one off).
+ * Returns how long the whole chain lasts in ms (0 when nothing will be heard), so the screen can wait for it. */
+export function sayChain(ids: string[]): number {
+  if (!voiceEnabled()) return 0;
+  const have = ids.filter(hasClip);
+  if (!have.length) return 0;
+  const lang = getLang();
+  const len = (id: string) => (DURATIONS as Record<string, Record<string, number>>)[lang]?.[id] ?? 1500;
+  const play = (i: number) => {
+    playClip(have[i]);
+    if (i + 1 < have.length) timer = setTimeout(() => play(i + 1), gapAfter(have[i]));
+  };
+  play(0);
+  return have.slice(0, -1).reduce((t, id) => t + gapAfter(id), 0) + len(have[have.length - 1]);
+}
+
 /** Speak a riddle: the opening clip, then the trait (or item name) clip. */
 export function sayPrompt(p: Prompt) {
   if (!voiceEnabled()) return;

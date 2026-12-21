@@ -66,7 +66,7 @@ function Glyph({ mode }: { mode: Mode }) {
 
 const TINT: Record<Mode, string> = { spy: TONE.skyTint, where: TONE.roseTint, count: TONE.sunTint, hidden: TONE.leafTint, swap: TONE.plumTint };
 
-export function ModeButton({ mode, selected, label, onPress }: { mode: Mode; selected: boolean; label: string; onPress: () => void }) {
+export function ModeButton({ mode, selected, label, onPress, size = 76 }: { mode: Mode; selected: boolean; label: string; onPress: () => void; size?: number }) {
   const grow = useSharedValue(selected ? 1 : 0);
   const breath = useSharedValue(0);
   useEffect(() => {
@@ -76,8 +76,8 @@ export function ModeButton({ mode, selected, label, onPress }: { mode: Mode; sel
   const style = useAnimatedStyle(() => ({ transform: [{ translateY: -grow.value * 6 }, { scale: 1 + grow.value * 0.16 + breath.value * 0.04 }] }));
   return (
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ selected }} hitSlop={6}>
-      <Animated.View style={[styles.chip, { backgroundColor: TINT[mode] }, selected && styles.on, style]}>
-        <Svg width={50} height={50} viewBox="0 0 48 48">
+      <Animated.View style={[styles.chip, { width: size, height: size, borderRadius: size * 0.34, backgroundColor: TINT[mode] }, selected && styles.on, style]}>
+        <Svg width={size * 0.66} height={size * 0.66} viewBox="0 0 48 48">
           <Glyph mode={mode} />
         </Svg>
       </Animated.View>
