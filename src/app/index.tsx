@@ -59,8 +59,12 @@ export default function Start() {
   const ringStyle = useAnimatedStyle(() => ({ opacity: 0.55 - breath.value * 0.45, transform: [{ scale: 1.08 + breath.value * 0.35 }] }));
 
   const landscape = width > height;
-  const edytaSize = Math.min(landscape ? height * 0.5 : width * 0.78, 520);
+  // short screens (small phones): shrink Edyta, the bubble text and the play button so nothing is pushed off or overlaps
+  const compact = height < 760;
   const card = Math.min(150, (width - 24 * 4) / 3);
+  const fixed = 64 + (compact ? 96 : 120) + (compact ? 96 : 120) + 130 + card + 28;
+  const edytaSize = Math.max(96, Math.min(landscape ? height * 0.5 : width * 0.78, landscape ? 520 : height - fixed, 520));
+  const playScale = compact ? 0.8 : 1;
   // the scene to play now: the first one not yet finished that is open, else the first
   const next = SCENES.find((s) => isOpen(s.id, done, unlockAll) && !done.includes(s.id)) ?? SCENES[0];
 
@@ -79,7 +83,7 @@ export default function Start() {
         </View>
         <View style={styles.hero}>
           <Animated.View entering={ZoomIn.delay(200).springify().damping(14)} style={styles.bubble}>
-            <AppText style={styles.bubbleText}>{t('guide.hello')}</AppText>
+            <AppText style={[styles.bubbleText, compact && styles.bubbleTextSmall]}>{t('guide.hello')}</AppText>
             <View style={styles.bubbleTail} />
           </Animated.View>
           <Animated.View entering={FadeInDown.delay(80).duration(600)}>
@@ -87,7 +91,7 @@ export default function Start() {
               <Edyta size={edytaSize} mouth={edyta.mouth} hop={edyta.hop} tilt={edyta.tilt} look={{ x: edyta.lookX, y: edyta.lookY }} />
             </Pressable>
           </Animated.View>
-          <View style={styles.playWrap}>
+          <View style={[styles.playWrap, { transform: [{ scale: playScale }], marginVertical: compact ? -12 : 0 }]}>
             <Animated.View pointerEvents="none" style={[styles.ring, ringStyle]} />
             <Animated.View style={playStyle}>
               <Pressable onPress={() => router.push(`/scene/${next.id}`)} accessibilityRole="button" accessibilityLabel={t('guide.go')} style={({ pressed }) => [styles.play, pressed && styles.pressed]}>
@@ -128,12 +132,12 @@ export default function Start() {
                   style={({ pressed }) => [styles.card, { width: card, height: card, backgroundColor: s.palette.skyTop, opacity: open ? 1 : 0.55 }, pressed && styles.pressed]}
                 >
                   <View style={[styles.hill, { backgroundColor: s.palette.hillNear }]} />
-                  <View style={styles.row}>
+                  <View style={[styles.row, { marginBottom: card < 110 ? 14 : 0 }]}>
                     {slugs.map((slug) => (
                       <Art key={slug} slug={slug} size={card * 0.3} />
                     ))}
                   </View>
-                  <AppText style={styles.cardTitle}>{t(`scene.${s.id}`)}</AppText>
+                  <AppText style={[styles.cardTitle, { width: card - 10, fontSize: card < 110 ? 12 : 16 }]} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.8}>{t(`scene.${s.id}`)}</AppText>
                   {!open ? (
                     <View style={styles.lock}>
                       <LockIcon size={22} />
@@ -157,6 +161,7 @@ const styles = StyleSheet.create({
   hero: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 4 },
   bubble: { maxWidth: '86%', backgroundColor: TONE.white, borderRadius: 32, paddingVertical: 18, paddingHorizontal: 28, boxShadow: SHADOW.lifted },
   bubbleText: { fontSize: 30, lineHeight: 38, fontWeight: '800', textAlign: 'center', color: TONE.ink },
+  bubbleTextSmall: { fontSize: 22, lineHeight: 28 },
   bubbleTail: { position: 'absolute', alignSelf: 'center', bottom: -10, width: 24, height: 24, backgroundColor: TONE.white, transform: [{ rotate: '45deg' }], borderRadius: 5 },
   playWrap: { marginTop: 2, alignItems: 'center', justifyContent: 'center', width: 140, height: 120 },
   ring: { position: 'absolute', width: 104, height: 104, borderRadius: 52, borderWidth: 5, borderColor: TONE.sun },
@@ -170,6 +175,6 @@ const styles = StyleSheet.create({
   card: { borderRadius: RADIUS.card, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', boxShadow: SHADOW.soft, borderWidth: 3, borderColor: 'rgba(255,255,255,0.85)' },
   hill: { position: 'absolute', left: -20, right: -20, bottom: -40, height: '55%', borderRadius: 200 },
   row: { flexDirection: 'row' },
-  cardTitle: { position: 'absolute', bottom: 8, fontSize: 16, fontWeight: '700', color: TONE.ink },
+  cardTitle: { position: 'absolute', bottom: 6, textAlign: 'center', fontSize: 16, fontWeight: '700', color: TONE.ink },
   pressed: { transform: [{ scale: 0.96 }] },
 });
