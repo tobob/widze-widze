@@ -19,6 +19,26 @@ export function useEdyta(): EdytaState {
   return useMemo(() => ({ mouth, hop, tilt, lookX, lookY }), [mouth, hop, tilt, lookX, lookY]);
 }
 
+/** Edyta alone (for narrow screens, where the bubble gets its own row). */
+export function EdytaFace({ state, size, onPress, label }: { state: EdytaState; size: number; onPress?: () => void; label: string }) {
+  return (
+    <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={label}>
+      <Edyta size={size} mouth={state.mouth} hop={state.hop} tilt={state.tilt} look={{ x: state.lookX, y: state.lookY }} />
+    </Pressable>
+  );
+}
+
+/** A full-width speech bubble of a fixed height (so the board below never moves when the text changes). */
+export function SpeechBubble({ text, lines, onPress }: { text: string; lines: number; onPress?: () => void }) {
+  return (
+    <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={text} style={[styles.bubble, { height: lines * 28 + 28, justifyContent: 'center', width: '100%', flex: 0 }]}>
+      <AppText style={[styles.text, { textAlign: 'center' }]} numberOfLines={lines} adjustsFontSizeToFit minimumFontScale={0.75}>
+        {text}
+      </AppText>
+    </Pressable>
+  );
+}
+
 export function EdytaBubble({ text, state, size = 88, onPress, label, lines }: { text: string; state: EdytaState; size?: number; onPress?: () => void; label?: string; lines?: number }) {
   return (
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={label ?? text} style={styles.row}>

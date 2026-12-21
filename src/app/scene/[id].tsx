@@ -11,7 +11,7 @@ import { Backdrop } from '@/components/backdrop';
 import { Cover, OUTDOOR_COVERS, ROOM_COVERS, type CoverKind } from '@/components/covers';
 import { MIST_COVER_MS, RainbowMist } from '@/components/rainbow-sweep';
 import { DEPTH, tiltShift, useTilt } from '@/hooks/use-tilt';
-import { EdytaBubble, useEdyta } from '@/components/bubble';
+import { EdytaBubble, EdytaFace, SpeechBubble, useEdyta } from '@/components/bubble';
 import { EyeIcon, GridIcon, HomeIcon, ReplayIcon } from '@/components/icons';
 import { ModeButton } from '@/components/mode-button';
 import { BigNumber, NumberBadge, type CountShow } from '@/components/count-number';
@@ -59,6 +59,8 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   const { freeMode } = useSettings();
   useMusic('play_loop_calm');
   const { width } = useWindowDimensions();
+  // small phones: the bubble gets its own full-width row under Edyta instead of a ~100 pt sliver
+  const narrow = width < 430;
   const edyta = useEdyta();
   const { tilt, sensor } = useTilt();
   const boardShift = useAnimatedStyle(() => {
@@ -307,12 +309,23 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
             <HomeIcon />
           </RoundButton>
           <View style={styles.bubbleWrap}>
-            <EdytaBubble text={bubbleText || t('ui.freeMode')} state={edyta} size={width > 700 ? 110 : 84} lines={width > 700 ? 2 : 3} onPress={repeat} />
+            {narrow ? (
+              <View style={styles.faceOnly}>
+                <EdytaFace state={edyta} size={72} label={bubbleText || t('ui.freeMode')} onPress={repeat} />
+              </View>
+            ) : (
+              <EdytaBubble text={bubbleText || t('ui.freeMode')} state={edyta} size={width > 700 ? 110 : 84} lines={width > 700 ? 2 : 3} onPress={repeat} />
+            )}
           </View>
           <RoundButton label={t('ui.freeMode')} onPress={() => updateSettings({ freeMode: !freeMode })} size={60} tint={freeMode ? TONE.sunSoft : TONE.white}>
             <EyeIcon off={freeMode} />
           </RoundButton>
         </View>
+        {narrow ? (
+          <View style={styles.narrowBubble}>
+            <SpeechBubble text={bubbleText || t('ui.freeMode')} lines={3} onPress={repeat} />
+          </View>
+        ) : null}
         <View style={styles.boardArea} onLayout={(e) => setBoard({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}>
           {bw > 0 ? (
             <Animated.View style={[{ width: bw, height: bh }, boardShift]}>
@@ -375,6 +388,8 @@ const styles = StyleSheet.create({
   fill: { flex: 1 },
   top: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 12, paddingTop: 4 },
   bubbleWrap: { flex: 1 },
+  faceOnly: { alignItems: 'center' },
+  narrowBubble: { paddingHorizontal: 16, paddingTop: 6 },
   boardArea: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   shadow: { position: 'absolute', backgroundColor: 'rgba(54,80,66,0.16)' },
   modes: { flexDirection: 'row', justifyContent: 'center', gap: 8, paddingBottom: 10, paddingTop: 14 },
