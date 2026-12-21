@@ -8,6 +8,17 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 <!-- Plan 1.0.1 (a task, not a change; no entry until it is done): improve the quality of Edyta's recordings, including the 5 clips flagged "extra words" by the verifier (pl: butterfly, bicycle; en: hay, jelen, kometa). -->
 
+## [1.0.1] - 2026-12-21
+
+### Added
+- Soft haptic feedback on taps (a calm tick on a correct answer).
+- A new first-launch guide: Edyta greets you big, her eyes follow the apple, and she gently asks again if nothing is touched.
+
+### Fixed
+- Small phones and large system fonts: the start screen, speech bubble and scene names no longer overlap or get cut off.
+- "A walk": the list of things to spot scrolls, so every item can be reached on small screens.
+- Faster, lighter backgrounds on older tablets; a calm Home screen instead of an error screen if something goes wrong; a locked link now opens Home instead of a blank screen.
+
 ## [1.0.0] - 2026-12-21
 
 ### Added
