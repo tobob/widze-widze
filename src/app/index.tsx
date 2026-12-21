@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Animated, { Easing, FadeInDown, ReduceMotion, useAnimatedStyle, useSharedValue, withRepeat, withTiming, ZoomIn } from 'react-native-reanimated';
 import Svg, { Path } from 'react-native-svg';
@@ -62,8 +62,12 @@ export default function Start() {
   // short screens (small phones): shrink Edyta, the bubble text and the play button so nothing is pushed off or overlaps
   const compact = height < 760;
   const card = Math.min(150, (width - 24 * 4) / 3);
-  const fixed = 64 + (compact ? 124 : 120) + (compact ? 80 : 120) + (compact ? 110 : 130) + card + 28;
-  const edytaSize = Math.max(80, Math.min(landscape ? height * 0.5 : width * 0.78, landscape ? 520 : height - fixed, 520));
+  // measured: Edyta gets what is left of the hero after the bubble and the play button (so nothing overlaps at any font size)
+  const [heroH, setHeroH] = useState(0);
+  const [bubH, setBubH] = useState(0);
+  const playH = compact ? 84 : 120;
+  const roomLeft = heroH > 0 && bubH > 0 ? heroH - bubH - playH - 16 : 9999;
+  const edytaSize = Math.max(56, Math.min(landscape ? height * 0.5 : width * 0.78, roomLeft, 520));
   const playScale = compact ? 0.7 : 1;
   // the scene to play now: the first one not yet finished that is open, else the first
   const next = SCENES.find((s) => isOpen(s.id, done, unlockAll) && !done.includes(s.id)) ?? SCENES[0];
@@ -81,8 +85,8 @@ export default function Start() {
             <LockIcon />
           </RoundButton>
         </View>
-        <View style={styles.hero}>
-          <Animated.View entering={ZoomIn.delay(200).springify().damping(14)} style={styles.bubble}>
+        <View style={styles.hero} onLayout={(e) => setHeroH(e.nativeEvent.layout.height)}>
+          <Animated.View entering={ZoomIn.delay(200).springify().damping(14)} style={styles.bubble} onLayout={(e) => setBubH(e.nativeEvent.layout.height)}>
             <AppText style={[styles.bubbleText, compact && styles.bubbleTextSmall]} numberOfLines={compact ? 3 : undefined} adjustsFontSizeToFit={compact} minimumFontScale={0.7}>{t('guide.hello')}</AppText>
             <View style={styles.bubbleTail} />
           </Animated.View>
