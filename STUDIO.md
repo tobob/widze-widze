@@ -39,8 +39,8 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 
 ## Sklepy
 
-- **iOS:** 1.0.0 (build 1) w review od 2026-12-21 (po odpowiedzi Kids 1.3, Waiting for Review); ASC app id 6850113472; Marketing URL tymczasowo strona główna pastelki.club (strona aplikacji po premierze, skill app-launch)
-- **Android:** test zamknięty alpha, 1.0.0 (versionCode 4), Changes in review od 2026-12-21; link „Join on the web” po zatwierdzeniu
+- **iOS:** 1.0.0 (build 1) Waiting for Review (sprawdzone 2026-12-22); ASC app id 6850113472; 1.0.3 (build 4) w Transporterze, Deliver klika Bob; Marketing URL tymczasowo strona główna pastelki.club (strona aplikacji po premierze, skill app-launch)
+- **Android:** test zamknięty alpha, 1.0.3 (versionCode 7) completed od 2026-12-22; tester link https://play.google.com/apps/testing/com.tobob.widzewidze
 
 ## Historia
 - 2026-12-20: scaffold (etap 1 z `docs/DESIGN.md`): Start, przewodnik Edyty, panel rodzica z bramką, scena „Podwórko” grywalna (5 zagadek, swobodne dotykanie, podpowiedź po 3 pudłach, spokojny koniec), sceny „Pokój zabaw” i „Ogród” jako szkielety danych (`ready: false`), 17 języków dymków, warstwa głosu pl/en bez nagrań. **Dalej (etapy 2-5 w `docs/DESIGN.md`):** tryby, 24 sceny, nagrania, zabawy poza scenami, e2e Argent, wydanie. Nic nie wydane, `studio link` nie wykonane.
@@ -55,4 +55,5 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 - 2026-12-21 18:21 — 2026-12-21: 1.0.1 zbudowane lokalnie. Android AAB (versionCode 5) wgrany przez bin/play do alpha i wysłany do review (Changes in review). iOS 1.0.1 build 2 (.ipa na Pulpicie, Widzewidze-1.0.1-b2.ipa) otwarty w Transporterze, Deliver klika Bob; w ASC nie ma jeszcze rekordu wersji 1.0.1 (wystarczy do TestFlight). Pułapki: prebuild ios nie widzi pod (alias), trzeba /opt/homebrew/bin/pod install; xcodebuild czasem kończy błędem skanowania modułów Expo, ponowić archiwum; bin/play upload wymaga socket timeout 1200.
 - 2026-12-21 21:04 — 2026-12-21: 1.0.2 (iOS build 3, Android code 6): badge lupa/tik, nazwa dotknietej rzeczy, 15 nowych zadan W pokoju, Spacer: losowanie + lista zapisana na urzadzeniu, poprawka podlogi, wegierski. Android: alpha, Changes in review. iOS: .ipa w Transporterze (Deliver = Bob). 1.0.1 na Play: dostepne dla testerow.
 
-- 2026-12-22: tryb lite (Auto / Włączony, strażnik klatek < 40 fps, pamięć < 3,4 GB, Android < 9), głos do 15 zadań W pokoju (pl, en), usta w rytm głosu, pierścienie po znalezieniu, rozgrzanie shaderów. Jeszcze nie wydane.
+- 2026-12-22: tryb lite (Auto / Włączony, strażnik klatek < 40 fps, pamięć < 3,4 GB, Android < 9), głos do 15 zadań W pokoju (pl, en), usta w rytm głosu, pierścienie po znalezieniu, rozgrzanie shaderów. Wydane w 1.0.3.
+- 2026-12-22 12:40 — 2026-12-22: 1.0.3 zbudowane lokalnie. Android (versionCode 7) na alpha (completed), dymny test release na emulatorze Pixel_9. iOS (build 4): ~/Desktop/Widzewidze-1.0.3-b4.ipa w Transporterze, Deliver klika Bob. Testy na Galaxy Tab wstrzymane do zielonego światła od Boba.
