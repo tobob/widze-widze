@@ -1,9 +1,9 @@
 {
   "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
   "unreleased": {
-    "pl": "",
-    "en-US": "",
-    "en-GB": ""
+    "pl": "Edyta spaceruje teraz po swoim dymku. Gra mówi w języku telefonu, a przy dużej czcionce nic się już nie nakłada.",
+    "en-US": "Edyta now strolls along her speech bubble. The game follows your phone's language, and screens stay tidy with large text.",
+    "en-GB": "Edyta now strolls along her speech bubble. The game follows your phone's language, and screens stay tidy with large text."
   },
   "versions": {
     "1.0.3": {
