@@ -18,6 +18,8 @@ import { useT } from '@/i18n';
 
 /** Widest the content gets (tablets): the phone layout, centred, instead of stretching across an iPad. */
 export const MODE_WIDTH = 640;
+/** Free height above a mode screen's first bubble (the Home row, right of the button). */
+export const HEADROOM = 72;
 
 export function ModeScreen({ scene = 0, music = 'play_loop_calm', children, overlay }: { scene?: number; music?: 'play_loop_calm' | 'menu_loop'; children: ReactNode; overlay?: ReactNode }) {
   const { t } = useT();

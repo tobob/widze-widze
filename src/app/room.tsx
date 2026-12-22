@@ -2,18 +2,19 @@
  * "Find it in your room": Edyta asks for something of one colour, the phone waits (no camera, no photos, no timer),
  * and a grown-up taps "We found it!". Put the phone down and look around together.
  */
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Svg, { Circle, G, Path, Rect } from "react-native-svg";
-import { Pressable, StyleSheet, View } from "react-native";
+import { Pressable, ScrollView, StyleSheet, View, type ScrollViewInstance } from "react-native";
 import Animated, { FadeIn, ZoomIn } from "react-native-reanimated";
 
 import { playSfx } from "@/audio/sound";
 import { Art } from "@/art/art";
 import { AppText } from "@/components/app-text";
 import { EdytaBubble, useEdyta } from "@/components/bubble";
-import { ModeScreen } from "@/components/mode-screen";
+import { HEADROOM, ModeScreen } from "@/components/mode-screen";
 import { SHADOW, TONE } from "@/constants/ui";
 import { ITEMS } from "@/game/items";
+import { PICTURE, PICTURE_GAP, PICTURE_PAD, pictureSize } from "@/game/room-layout";
 import type { ColourId } from "@/game/types";
 import { useEdytaMoves } from "@/game/use-edyta-moves";
 import { sayChain, stopVoice } from "@/voice";
@@ -122,6 +123,13 @@ export default function Room() {
   }, []);
   const ch = order[i % order.length];
   const moves = useEdytaMoves(edyta);
+  // large system text: the picture shrinks first, then the middle scrolls; nothing is ever drawn over the texts
+  const [area, setArea] = useState(0);
+  const [hint, setHint] = useState(0);
+  const size = pictureSize(area, hint);
+  const round = { width: size, height: size, borderRadius: size / 2 };
+  const scroll = useRef<ScrollViewInstance>(null);
+  useEffect(() => scroll.current?.scrollTo({ y: 0, animated: false }), [i]);
   // Edyta asks aloud for the new thing (after the praise, so neither cuts the other off)
   const [praise, setPraise] = useState<string | null>(null);
   useEffect(() => {
@@ -143,20 +151,27 @@ export default function Room() {
           text={ch.kind === "colour" ? t("room.ask").replace("{x}", t(`colour.${ch.id}`)) : t(`room.q.${ch.id}`)}
           state={edyta}
           size={96}
+          headroom={HEADROOM}
         />
       </View>
-      <View style={styles.centre}>
+      <ScrollView
+        ref={scroll}
+        style={styles.middle}
+        contentContainerStyle={styles.centre}
+        alwaysBounceVertical={false}
+        onLayout={(e) => setArea(e.nativeEvent.layout.height)}
+      >
         {ch.kind === "colour" ? (
-          <Animated.View key={`c-${ch.id}-${i}`} entering={ZoomIn.duration(600)} style={[styles.swatch, { backgroundColor: COLOUR_HEX[ch.id] }]} />
+          <Animated.View key={`c-${ch.id}-${i}`} entering={ZoomIn.duration(600)} style={[styles.swatch, round, { backgroundColor: COLOUR_HEX[ch.id] }]} />
         ) : (
-          <Animated.View key={`o-${ch.id}-${i}`} entering={ZoomIn.duration(600)} style={styles.glyphCard}>
-            <Glyph id={ch.id} size={170} />
+          <Animated.View key={`o-${ch.id}-${i}`} entering={ZoomIn.duration(600)} style={[styles.glyphCard, round]}>
+            <Glyph id={ch.id} size={Math.round((size * 170) / PICTURE)} />
           </Animated.View>
         )}
-        <Animated.View entering={FadeIn.delay(600)}>
+        <Animated.View entering={FadeIn.delay(600)} onLayout={(e) => setHint(e.nativeEvent.layout.height)}>
           <AppText style={styles.hint}>{t("room.hint")}</AppText>
         </Animated.View>
-      </View>
+      </ScrollView>
       <View style={styles.bottom}>
         <Pressable
           onPress={next}
@@ -176,29 +191,27 @@ const styles = StyleSheet.create({
   fill: { flex: 1 },
   top: { paddingHorizontal: 16, paddingTop: 4 },
   bubble: { paddingHorizontal: 16, paddingTop: 8 },
-  centre: { flex: 1, alignItems: "center", justifyContent: "center", gap: 28 },
+  middle: { flex: 1 },
+  centre: { flexGrow: 1, alignItems: "center", justifyContent: "center", gap: PICTURE_GAP, paddingVertical: PICTURE_PAD },
   swatch: {
-    width: 230,
-    height: 230,
-    borderRadius: 115,
     borderWidth: 8,
     borderColor: TONE.ink,
     boxShadow: SHADOW.lifted,
   },
-  glyphCard: { width: 230, height: 230, borderRadius: 115, backgroundColor: "rgba(255,255,255,0.95)", alignItems: "center", justifyContent: "center", boxShadow: SHADOW.lifted },
+  glyphCard: { backgroundColor: "rgba(255,255,255,0.95)", alignItems: "center", justifyContent: "center", boxShadow: SHADOW.lifted },
   hint: {
     fontSize: 24,
     fontWeight: "700",
     color: TONE.ink,
     textAlign: "center",
-    marginHorizontal: 40,
+    marginHorizontal: 24,
     paddingVertical: 12,
     paddingHorizontal: 22,
     borderRadius: 26,
     overflow: "hidden",
     backgroundColor: "rgba(255,255,255,0.9)",
   },
-  bottom: { alignItems: "center", paddingBottom: 36 },
+  bottom: { alignItems: "center", paddingTop: 8, paddingBottom: 28 },
   btn: {
     minWidth: 280,
     minHeight: 84,

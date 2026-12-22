@@ -8,7 +8,7 @@ import { ScrollView, StyleSheet, View } from "react-native";
 import { namesOf } from "@/art/art";
 import { AppText } from "@/components/app-text";
 import { EdytaBubble, useEdyta } from "@/components/bubble";
-import { ModeScreen } from "@/components/mode-screen";
+import { HEADROOM, ModeScreen } from "@/components/mode-screen";
 import { ItemView } from "@/components/item-view";
 import { SHADOW, TONE } from "@/constants/ui";
 import { ITEMS } from "@/game/items";
@@ -26,12 +26,12 @@ export default function Album() {
     <ModeScreen scene={0} music="menu_loop">
       {ids.length === 0 ? (
         <View style={styles.bubble}>
-          <EdytaBubble text={t("album.empty")} state={edyta} size={110} />
+          <EdytaBubble text={t("album.empty")} state={edyta} size={110} headroom={HEADROOM} />
         </View>
       ) : (
         <ScrollView contentContainerStyle={styles.grid}>
             <View style={styles.head}>
-              <EdytaBubble text={t('mode.album')} state={edyta} size={84} />
+              <EdytaBubble text={t('mode.album')} state={edyta} size={84} headroom={0} />
             </View>
           {ids.map((id) => {
             const item = ITEMS[id];

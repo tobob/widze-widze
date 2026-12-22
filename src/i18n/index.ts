@@ -1,12 +1,14 @@
 /**
- * Language layer. The language is taken from the device at the first launch (anything unsupported = English), saved,
- * and changeable in the grown-ups' area. Texts: strings.json (built by `npm run build-i18n`), flat keys.
+ * Language layer. The language follows the device (anything unsupported = English) until a grown-up picks one in the
+ * grown-ups' area; only that pick is saved. Texts: strings.json (built by `npm run build-i18n`), flat keys.
  * Children never need to read: texts are for the riddle bubble (read by the parent) and the grown-ups' area.
  */
 import { getLocales } from 'expo-localization';
 import { useSyncExternalStore } from 'react';
+import { AppState } from 'react-native';
 
 import { settingsStore, updateSettings } from '@/storage/store';
+import { resolveLang } from './resolve';
 import STRINGS from './strings.json';
 
 export const LANGS = ['pl', 'en', 'de', 'fr', 'it', 'es', 'pt', 'nl', 'sv', 'tr', 'ja', 'zh', 'uk', 'cs', 'sk', 'ro', 'hu'] as const;
@@ -15,38 +17,38 @@ export type Lang = (typeof LANGS)[number];
 export const VOICE_LANGS: readonly Lang[] = ['pl', 'en'];
 
 const table = STRINGS as Record<string, Record<string, string>>;
-const isLang = (x: string | null | undefined): x is Lang => !!x && (LANGS as readonly string[]).includes(x);
-
-function detect(): Lang {
+function detect(picked: string | null): Lang {
+  let device: (string | null)[] = [];
   try {
-    for (const l of getLocales()) {
-      const code = l.languageCode?.toLowerCase();
-      if (isLang(code)) return code;
-    }
+    device = getLocales().map((l) => l.languageCode);
   } catch {
     // fall back to English
   }
-  return 'en';
+  return resolveLang(LANGS, picked, device);
 }
 
-let current: Lang = (() => {
-  const saved = settingsStore.get().lang;
-  if (isLang(saved)) return saved;
-  const lang = detect();
-  updateSettings({ lang });
-  return lang;
-})();
+// only a language picked in the app is saved; otherwise the game follows the phone (also after it changes)
+let current: Lang = detect(settingsStore.get().langPick);
 
 const listeners = new Set<() => void>();
 export const getLang = (): Lang => current;
 export const hasVoice = (lang: Lang = current) => VOICE_LANGS.includes(lang);
 
 export function setLanguage(lang: Lang) {
+  updateSettings({ langPick: lang });
+  show(lang);
+}
+
+function show(lang: Lang) {
   if (lang === current) return;
   current = lang;
-  updateSettings({ lang });
   listeners.forEach((l) => l());
 }
+
+// Android keeps the app alive while the phone's language is changed
+AppState.addEventListener('change', (s) => {
+  if (s === 'active') show(detect(settingsStore.get().langPick));
+});
 
 export function useLang(): Lang {
   return useSyncExternalStore(

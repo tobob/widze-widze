@@ -23,11 +23,12 @@ export type Settings = {
   perfMode: 'auto' | 'lite';
   /** Set by the frame guard or a memory warning, remembered for the next starts. */
   autoLite: boolean;
-  lang: string | null;
+  /** Language picked by a grown-up in the app; null = follow the phone. (Replaces `lang`, which also held the detected one.) */
+  langPick: string | null;
 };
 
 const KEY = 'widzewidze.settings.v1';
-const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, mode: 'spy', unlockAll: false, done: [], found: [], walk: null, tutorialSeen: false, perfMode: 'auto', autoLite: false, lang: null };
+const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, mode: 'spy', unlockAll: false, done: [], found: [], walk: null, tutorialSeen: false, perfMode: 'auto', autoLite: false, langPick: null };
 
 let state: Settings | null = null;
 const listeners = new Set<() => void>();

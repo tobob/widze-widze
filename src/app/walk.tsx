@@ -11,7 +11,7 @@ import { playSfx } from "@/audio/sound";
 import { Art, namesOf } from "@/art/art";
 import { AppText } from "@/components/app-text";
 import { EdytaBubble, useEdyta } from "@/components/bubble";
-import { ModeScreen } from "@/components/mode-screen";
+import { HEADROOM, ModeScreen } from "@/components/mode-screen";
 import { SHADOW, TONE } from "@/constants/ui";
 import { ITEMS } from "@/game/items";
 import { settingsStore, updateSettings } from "@/storage/store";
@@ -106,6 +106,7 @@ export default function Walk() {
           text={praise !== null ? t(`praise.${praise}`) : t("walk.hint")}
           state={edyta}
           size={96}
+          headroom={HEADROOM}
         />
       </View>
       <ScrollView style={styles.listScroll} contentContainerStyle={styles.list} showsVerticalScrollIndicator={false}>
@@ -126,7 +127,10 @@ export default function Walk() {
                 style={[styles.card, on && styles.cardOn]}
               >
                 <Art slug={item.slug} size={92} />
-                <AppText style={styles.name}>{name}</AppText>
+                {/* one word shrinks to fit instead of breaking in the middle */}
+                <AppText style={styles.name} numberOfLines={name.includes(" ") ? 2 : 1} adjustsFontSizeToFit minimumFontScale={0.6}>
+                  {name}
+                </AppText>
                 <View style={[styles.tick, on && styles.tickOn]}>
                   {on ? <AppText style={styles.tickText}>✓</AppText> : null}
                 </View>
