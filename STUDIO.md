@@ -60,3 +60,4 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 - 2026-12-22: 1.0.4: Android `alpha` (versionCode 8, completed), iOS build 5 otwarty w Transporterze. Poprawka trybu lite sprawdzona na iPhonie 17 Pro (tryb oszczędny się nie włącza).
 - 2026-12-22 20:18 — wersja 1.0.4 → 1.0.5 (każdy upload do sklepu = nowa wersja): Edyta now strolls along her speech bubble. The game follows your phone's language, and screens stay tidy with large text.
 - 2026-12-22: 1.0.5 (język za telefonem, duży tekst, Edyta na dymku). Android `alpha` versionCode 9 (completed), BEZ testu na urządzeniu z Androidem (tablet zajęty, emulator nie wstał). iOS build 6: ~/Desktop/Widzewidze-1.0.5-b6.ipa w Transporterze, Deliver klika Bob.
+- 2026-12-22: Bob potwierdził wysłanie iOS 1.0.5 (6) przez Transporter; nic nie czeka na wysyłkę.
