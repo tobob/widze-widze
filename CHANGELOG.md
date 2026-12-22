@@ -6,6 +6,9 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+### Fixed
+- The game follows your phone's language until you pick another one in the grown-ups' area.
+
 ## [1.0.4] - 2026-12-22
 
 ### Fixed
