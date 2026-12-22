@@ -25,6 +25,8 @@
 - iPhone (Release): strażnik klatek wywracał aplikację po ok. 6 s (brak 'worklet'), naprawione; po poprawce start, W pokoju, Spacer działają. QA niedokończone.
 - Review: Apple 1.0.0 (build 1) Waiting for Review; Google alpha 1.0.3. Testy na Galaxy Tab wstrzymane do zielonego światła od Boba.
 
+- Po 1.0.3: poprawka trybu lite na Tab S6 Lite (3c9ca69, 12 -> 60 fps) w master, niewydana; raport docs/QA-1.0.3.md.
+
 ## Następny krok
 Po decyzji Boba: 1.0.1 z `app-polish` (docs/POLISH.md), `device-qa` (lock iPhone'a, QA-1.0.1.md), podbicie `ios.buildNumber`.
 Gdy Google zatwierdzi alpha: link „Join on the web” dla Bobowego Community Testing.
