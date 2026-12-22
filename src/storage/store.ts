@@ -19,11 +19,15 @@ export type Settings = {
   /** "A walk": the five things being looked for and which are ticked; kept until a grown-up taps "pick new things". */
   walk: { ids: string[]; seen: string[] } | null;
   tutorialSeen: boolean;
+  /** Grown-ups' "battery saver": `auto` lets the device decide, `lite` forces the simpler dressing. */
+  perfMode: 'auto' | 'lite';
+  /** Set by the frame guard or a memory warning, remembered for the next starts. */
+  autoLite: boolean;
   lang: string | null;
 };
 
 const KEY = 'widzewidze.settings.v1';
-const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, mode: 'spy', unlockAll: false, done: [], found: [], walk: null, tutorialSeen: false, lang: null };
+const DEFAULTS: Settings = { music: true, edytaReads: true, freeMode: false, mode: 'spy', unlockAll: false, done: [], found: [], walk: null, tutorialSeen: false, perfMode: 'auto', autoLite: false, lang: null };
 
 let state: Settings | null = null;
 const listeners = new Set<() => void>();

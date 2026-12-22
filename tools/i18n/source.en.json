@@ -169,5 +169,9 @@
  "room.q.sound": "Find something that makes a sound!",
  "room.q.warm": "Find something warm!",
  "room.q.buttons": "Find something with buttons!",
- "walk.shuffle": "Pick new things"
+ "walk.shuffle": "Pick new things",
+ "ui.liteMode": "Battery saver look",
+ "ui.liteModeDetail": "Simpler pictures for older phones and tablets. The game stays the same.",
+ "ui.liteAuto": "Auto",
+ "ui.liteOn": "On"
 }

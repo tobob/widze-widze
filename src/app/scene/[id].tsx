@@ -19,6 +19,7 @@ import { ModeButton } from '@/components/mode-button';
 import { BigNumber, NumberBadge, type CountShow } from '@/components/count-number';
 import { WorldLife } from '@/components/world-life';
 import { LIBRARY } from '@/art/library/svgs';
+import { FoundRing, type Ring } from '@/components/found-ring';
 import { ItemView } from '@/components/item-view';
 import { RoundButton } from '@/components/round-button';
 import { Sparkle, type Burst } from '@/components/sparkle';
@@ -82,6 +83,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
   const [override, setOverride] = useState<string | null>(null);
   const [reacts, setReacts] = useState<Record<string, number>>({});
   const [burst, setBurst] = useState<Burst | null>(null);
+  const [ring, setRing] = useState<Ring | null>(null);
   const [tag, setTag] = useState<{ k: number; text: string; x: number; y: number } | null>(null);
   const [board, setBoard] = useState({ w: 0, h: 0, y: 0 });
   const serial = useRef(0);
@@ -217,6 +219,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
     setReacts((r) => ({ ...r, [pl.item]: (r[pl.item] ?? 0) + 1 }));
     const celebrate = (text: string, voice?: string) => {
       busy.current = true;
+      setRing({ k: serial.current + 1, x: cx, y: cy, size: px });
       setPhase('found');
       serial.current += 1;
       setBurst({ k: serial.current, x: cx, y: cy });
@@ -239,6 +242,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
         setReacts((r) => ({ ...r, [pl.item]: (r[pl.item] ?? 0) + 1 }));
         serial.current += 1;
         setBurst({ k: serial.current, x: cx, y: cy });
+        setRing({ k: serial.current, x: cx, y: cy, size: px });
         playSfx('correct');
         moves.hop();
         const rightMs = Math.max(FOUND_PAUSE_MS, sayChain(['swap.right', `item.${item.slug}`]));
@@ -373,6 +377,7 @@ function Play({ sceneId, mode }: { sceneId: string; mode: Mode }) {
                   </AppText>
                 </Animated.View>
               ) : null}
+              <FoundRing ring={ring} />
               <Sparkle burst={burst} />
             </Animated.View>
           ) : null}

@@ -169,5 +169,9 @@
  "room.q.sound": "音がするものをさがしてね！",
  "room.q.warm": "あたたかいものをさがしてね！",
  "room.q.buttons": "ボタンがついているものをさがしてね！",
- "walk.shuffle": "つぎのものをえらぶ"
+ "walk.shuffle": "つぎのものをえらぶ",
+ "ui.liteMode": "かんたん表示",
+ "ui.liteModeDetail": "古いスマホやタブレット向けのシンプルな画面です。あそびは同じです。",
+ "ui.liteAuto": "自動",
+ "ui.liteOn": "オン"
 }

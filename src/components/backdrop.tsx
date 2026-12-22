@@ -27,6 +27,7 @@ import { Easing, ReduceMotion, useDerivedValue, useSharedValue, withRepeat, with
 import { DEPTH, TILT_MARGIN, tiltShift, type Depth, type Tilt } from '@/hooks/use-tilt';
 
 import { isDark, isGrey } from '@/game/colour';
+import { useQuality } from '@/perf';
 import type { Scene } from '@/game/types';
 
 /** A smooth hill line across the width (sine-ish, cubic segments) closed down to the bottom. */
@@ -66,7 +67,7 @@ function Layer({ tilt, depth, children }: { tilt: SharedValue<Tilt>; depth: Dept
   return <Group transform={transform}>{children}</Group>;
 }
 
-const CLOUDS = Skia.RuntimeEffect.Make(`
+export const CLOUDS = Skia.RuntimeEffect.Make(`
 uniform float t;
 uniform float2 res;
 uniform float3 shade;
@@ -130,7 +131,7 @@ function CloudBank({ w, h }: { w: number; h: number; t?: SharedValue<number> }) 
   );
 }
 
-const CAUSTICS = Skia.RuntimeEffect.Make(`
+export const CAUSTICS = Skia.RuntimeEffect.Make(`
 uniform float t;
 uniform float2 res;
 half4 main(float2 p) {
@@ -270,7 +271,10 @@ export function Backdrop({ palette, tilt, ground }: { palette: Scene['palette'];
 function OutdoorBackdrop({ palette, tilt, ground }: { palette: Scene['palette']; tilt: SharedValue<Tilt>; ground?: GroundRect }) {
   const [{ w, h }, setSize] = useState({ w: 0, h: 0 });
   const drift = useSharedValue(0);
+  // lite: flat sky and hills only (no rays, clouds or water light)
+  const lite = useQuality() === 'lite';
   useEffect(() => {
+    if (lite) return;
     drift.set(
       withRepeat(
         withTiming(1, {
@@ -282,7 +286,7 @@ function OutdoorBackdrop({ palette, tilt, ground }: { palette: Scene['palette'];
         false,
       ),
     );
-  }, [drift]);
+  }, [drift, lite]);
 
   const gTop = ground?.top;
   const gH = ground?.height;
@@ -340,12 +344,12 @@ function OutdoorBackdrop({ palette, tilt, ground }: { palette: Scene['palette'];
               <RadialGradient c={vec(w * 0.82, h * 0.1)} r={w * 0.55} colors={['rgba(255,244,204,0.75)', 'rgba(255,244,204,0)']} />
             </Circle>
           </Layer>
-          {isGrey(palette.skyTop) || isDark(palette.skyTop) || palette.water ? null : (
+          {lite || isGrey(palette.skyTop) || isDark(palette.skyTop) || palette.water ? null : (
             <Layer tilt={tilt} depth={DEPTH.sky}>
               <SunRays w={w} h={h} t={drift} />
             </Layer>
           )}
-          {palette.water || isDark(palette.skyTop) ? null : (
+          {lite || palette.water || isDark(palette.skyTop) ? null : (
             <Layer tilt={tilt} depth={DEPTH.farClouds}>
               <CloudBank w={w} h={h} />
             </Layer>
@@ -375,7 +379,7 @@ function OutdoorBackdrop({ palette, tilt, ground }: { palette: Scene['palette'];
               </Group>
             ))}
           </Layer>
-          {palette.water ? <Caustics w={w} h={h} /> : null}
+          {palette.water && !lite ? <Caustics w={w} h={h} /> : null}
         </Canvas>
       ) : null}
     </View>

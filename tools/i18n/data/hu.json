@@ -169,5 +169,9 @@
  "room.q.sound": "Keress valamit, ami hangot ad!",
  "room.q.warm": "Keress valamit, ami meleg!",
  "room.q.buttons": "Keress valamit, aminek gombjai vannak!",
- "walk.shuffle": "Válassz újakat"
+ "walk.shuffle": "Válassz újakat",
+ "ui.liteMode": "Takarékos mód",
+ "ui.liteModeDetail": "Egyszerűbb látvány régebbi telefonokra és táblagépekre. A játék ugyanaz marad.",
+ "ui.liteAuto": "Automatikus",
+ "ui.liteOn": "Bekapcsolva"
 }

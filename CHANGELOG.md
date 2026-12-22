@@ -6,6 +6,15 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+### Added
+- "Battery saver look" for older phones and tablets: it switches on by itself when the device struggles, and grown-ups can turn it on in their area. The game stays the same.
+- Edyta asks aloud for the things in "Find it in your room" (Polish and English).
+- Soft rings around the thing you find.
+
+### Fixed
+- Edyta's mouth now moves with her voice.
+- The first scene starts more smoothly.
+
 <!-- Plan 1.0.1 (a task, not a change; no entry until it is done): improve the quality of Edyta's recordings, including the 5 clips flagged "extra words" by the verifier (pl: butterfly, bicycle; en: hay, jelen, kometa). -->
 
 ## [1.0.2] - 2026-12-21

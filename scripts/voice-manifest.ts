@@ -27,6 +27,7 @@ for (const lang of ['pl', 'en']) {
   // the alignment analyzer crashes on the one-word English clip "red"; two words render fine
   if (lang === 'en') out[lang]['colour.red'] = 'Red one.';
   for (const k of ['praise.0', 'praise.1', 'praise.2', 'guide.hello', 'guide.ask', 'guide.found', 'guide.parent', 'end.text']) out[lang][k] = t[k];
+  for (const k of Object.keys(t)) if (k.startsWith('room.q.')) out[lang][k] = t[k];
   const slugs = new Set(SCENES.flatMap((s) => s.items.map((p) => ITEMS[p.item].slug)));
   for (const slug of slugs) out[lang][`item.${slug}`] = lib[slug]?.names[lang] ?? slug;
 }

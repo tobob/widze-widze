@@ -169,5 +169,9 @@
  "room.q.sound": "Znajdź coś, co wydaje dźwięk!",
  "room.q.warm": "Znajdź coś ciepłego!",
  "room.q.buttons": "Znajdź coś z guzikami!",
- "walk.shuffle": "Losuj nowe rzeczy"
+ "walk.shuffle": "Losuj nowe rzeczy",
+ "ui.liteMode": "Tryb oszczędny",
+ "ui.liteModeDetail": "Prostsza oprawa dla starszych telefonów i tabletów. Zabawa zostaje ta sama.",
+ "ui.liteAuto": "Auto",
+ "ui.liteOn": "Włączony"
 }

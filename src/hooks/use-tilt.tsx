@@ -10,6 +10,8 @@ import { useEffect, useState } from 'react';
 import { AppState } from 'react-native';
 import { SensorType, makeMutable, useAnimatedSensor, useFrameCallback, useReducedMotion, useSharedValue, type SharedValue } from 'react-native-reanimated';
 
+import { useQuality } from '@/perf';
+
 export type Tilt = { x: number; y: number };
 /** points of travel at full tilt (negative = the other way) */
 export type Depth = { x: number; y: number };
@@ -99,7 +101,8 @@ export function useTilt(): { tilt: SharedValue<Tilt>; sensor: React.ReactElement
     const sub = AppState.addEventListener('change', (s) => setActive(s === 'active'));
     return () => sub.remove();
   }, []);
-  const on = !reduced && active;
+  const lite = useQuality() === 'lite';
+  const on = !reduced && active && !lite;
   useEffect(() => {
     if (!on) SHARED.set({ x: 0, y: 0 });
   }, [on]);

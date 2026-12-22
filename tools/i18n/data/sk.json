@@ -169,5 +169,9 @@
  "room.q.sound": "Nájdi niečo, čo vydáva zvuk!",
  "room.q.warm": "Nájdi niečo teplé!",
  "room.q.buttons": "Nájdi niečo s gombičkami!",
- "walk.shuffle": "Vyber nové veci"
+ "walk.shuffle": "Vyber nové veci",
+ "ui.liteMode": "Úsporný režim",
+ "ui.liteModeDetail": "Jednoduchší vzhľad pre staršie telefóny a tablety. Hra zostáva rovnaká.",
+ "ui.liteAuto": "Auto",
+ "ui.liteOn": "Zapnuté"
 }

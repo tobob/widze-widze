@@ -169,5 +169,9 @@
  "room.q.sound": "找一个会发出声音的东西！",
  "room.q.warm": "找一个暖和的东西！",
  "room.q.buttons": "找一个带扣子的东西！",
- "walk.shuffle": "换一些新东西"
+ "walk.shuffle": "换一些新东西",
+ "ui.liteMode": "省电模式",
+ "ui.liteModeDetail": "为较旧的手机和平板提供更简单的画面，玩法不变。",
+ "ui.liteAuto": "自动",
+ "ui.liteOn": "开启"
 }

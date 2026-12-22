@@ -169,5 +169,9 @@
  "room.q.sound": "Zoek iets wat een geluid maakt!",
  "room.q.warm": "Zoek iets warms!",
  "room.q.buttons": "Zoek iets met knopen!",
- "walk.shuffle": "Kies nieuwe dingen"
+ "walk.shuffle": "Kies nieuwe dingen",
+ "ui.liteMode": "Zuinige modus",
+ "ui.liteModeDetail": "Eenvoudiger beeld voor oudere telefoons en tablets. Het spel blijft hetzelfde.",
+ "ui.liteAuto": "Auto",
+ "ui.liteOn": "Aan"
 }

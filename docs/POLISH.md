@@ -43,4 +43,10 @@ Oceny 0-3 są wstępne; pełny audyt na iPhonie i Tab S6 Lite (device-qa, zrzuty
 ## Runda 2
 (po audycie na urządzeniu i wdrożeniu)
 
+### Wdrożone 2026-12-22 (do sprawdzenia na urządzeniu)
+- H2: `ShaderWarmup` rysuje oba shadery za splashem.
+- D1: pierścienie wokół znalezionej rzeczy (`found-ring.tsx`), wspólne dla trybów; osobne efekty na tryb po audycie, jeśli nadal potrzebne.
+- Usta Edyty idą za głośnością klipu (`assets/voice/envelopes.json`, `tools/voice/envelopes.py`).
+- Tryb `lite` (`src/perf/`): bez promieni, chmur, wody, parallaxu, przelotów i oddychania obrazków; 3 iskierki, 1 pierścień.
+
 ## Uwagi Boba

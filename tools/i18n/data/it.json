@@ -169,5 +169,9 @@
  "room.q.sound": "Trova qualcosa che fa rumore!",
  "room.q.warm": "Trova qualcosa di caldo!",
  "room.q.buttons": "Trova qualcosa con i bottoni!",
- "walk.shuffle": "Scegli nuove cose"
+ "walk.shuffle": "Scegli nuove cose",
+ "ui.liteMode": "Modalità leggera",
+ "ui.liteModeDetail": "Grafica più semplice per telefoni e tablet datati. Il gioco resta lo stesso.",
+ "ui.liteAuto": "Auto",
+ "ui.liteOn": "Attiva"
 }

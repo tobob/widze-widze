@@ -15,6 +15,7 @@ import Animated, { cancelAnimation, Easing, type SharedValue, FadeOutUp, ReduceM
 import { Art, PaddedSvg } from '@/art/art';
 import { partsOf } from '@/art/parted';
 import { playSfx } from '@/audio/sound';
+import { useQuality } from '@/perf';
 
 export type LifeKind = 'flowers' | 'star' | 'butterflies' | 'bees';
 export const LIFE_KINDS: LifeKind[] = ['flowers', 'star', 'butterflies', 'bees'];
@@ -151,6 +152,7 @@ function Sway({ i, children }: { i: number; children: React.ReactNode }) {
 
 export function WorldLife({ trigger, quiet }: { trigger: LifeTrigger; /** no ambient events (e.g. at the end of a round) */ quiet?: boolean }) {
   const reduced = useReducedMotion();
+  const lite = useQuality() === 'lite';
   const [events, setEvents] = useState<{ id: number; kind: LifeKind }[]>([]);
   const seq = useRef(0);
   const spawn = (kind: LifeKind) => {
@@ -165,7 +167,7 @@ export function WorldLife({ trigger, quiet }: { trigger: LifeTrigger; /** no amb
   }, [trigger?.k]);
   // something quiet drifts by every 25-45 s: a shooting star or butterflies
   useEffect(() => {
-    if (reduced || quiet) return;
+    if (reduced || quiet || lite) return;
     let t: ReturnType<typeof setTimeout>;
     const loop = () => {
       t = setTimeout(() => {
@@ -175,7 +177,7 @@ export function WorldLife({ trigger, quiet }: { trigger: LifeTrigger; /** no amb
     };
     loop();
     return () => clearTimeout(t);
-  }, [reduced, quiet]);
+  }, [reduced, quiet, lite]);
   return (
     <View style={StyleSheet.absoluteFill} pointerEvents="box-none">
       {events.map((e) => {

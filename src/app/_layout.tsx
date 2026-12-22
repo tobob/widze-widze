@@ -6,6 +6,8 @@ import { StyleSheet, View } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { initSound } from '@/audio/sound';
+import { ShaderWarmup } from '@/components/shader-warmup';
+import { QualityGuard, useQuality } from '@/perf';
 import { HomeIcon } from '@/components/icons';
 import { RoundButton } from '@/components/round-button';
 import { TONE } from '@/constants/ui';
@@ -32,9 +34,11 @@ export function ErrorBoundary({ retry }: ErrorBoundaryProps) {
 }
 
 export default function RootLayout() {
+  const lite = useQuality() === 'lite';
   useEffect(() => {
     initSound();
-    SplashScreen.hideAsync().catch(() => {});
+    // two frames: the warm-up canvas has drawn its shaders behind the splash
+    requestAnimationFrame(() => requestAnimationFrame(() => SplashScreen.hideAsync().catch(() => {})));
   }, []);
   return (
     <GestureHandlerRootView style={styles.root}>
@@ -43,6 +47,8 @@ export default function RootLayout() {
         <Stack.Screen name="scene/[id]" options={{ gestureEnabled: false }} />
         <Stack.Screen name="tutorial" options={{ gestureEnabled: false }} />
       </Stack>
+      {lite ? null : <ShaderWarmup />}
+      <QualityGuard />
     </GestureHandlerRootView>
   );
 }

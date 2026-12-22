@@ -2,7 +2,7 @@
  * "Find it in your room": Edyta asks for something of one colour, the phone waits (no camera, no photos, no timer),
  * and a grown-up taps "We found it!". Put the phone down and look around together.
  */
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Svg, { Circle, G, Path, Rect } from "react-native-svg";
 import { Pressable, StyleSheet, View } from "react-native";
 import Animated, { FadeIn, ZoomIn } from "react-native-reanimated";
@@ -16,7 +16,7 @@ import { SHADOW, TONE } from "@/constants/ui";
 import { ITEMS } from "@/game/items";
 import type { ColourId } from "@/game/types";
 import { useEdytaMoves } from "@/game/use-edyta-moves";
-import { say } from "@/voice";
+import { sayChain, stopVoice } from "@/voice";
 import { useT } from "@/i18n";
 
 export const COLOUR_HEX: Record<ColourId, string> = {
@@ -122,9 +122,17 @@ export default function Room() {
   }, []);
   const ch = order[i % order.length];
   const moves = useEdytaMoves(edyta);
+  // Edyta asks aloud for the new thing (after the praise, so neither cuts the other off)
+  const [praise, setPraise] = useState<string | null>(null);
+  useEffect(() => {
+    const ids = [...(praise ? [praise] : []), ...(ch.kind === "other" ? [`room.q.${ch.id}`] : [])];
+    const tm = setTimeout(() => sayChain(ids), praise ? 0 : 500);
+    return () => clearTimeout(tm);
+  }, [i, ch, praise]);
+  useEffect(() => stopVoice, []);
   const next = () => {
     playSfx("correct");
-    say(`praise.${i % 3}`);
+    setPraise(`praise.${i % 3}`);
     moves.hop();
     setI((n) => n + 1);
   };

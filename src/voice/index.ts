@@ -8,6 +8,7 @@
 import { createAudioPlayer, type AudioPlayer } from 'expo-audio';
 
 import DURATIONS from '../../assets/voice/durations.json';
+import ENVELOPES from '../../assets/voice/envelopes.json';
 import { VOICE_CLIPS } from './files';
 
 import { out } from '@/audio/sound';
@@ -22,6 +23,23 @@ export const VOICE_FILES: Partial<Record<'pl' | 'en', Clips>> = VOICE_CLIPS;
 
 let player: AudioPlayer | null = null;
 let timer: ReturnType<typeof setTimeout> | undefined;
+
+/** Edyta's mouth listens here: the loudness of the clip that starts now (100 ms steps, digits 0-9), '' = silence. */
+type MouthListener = (envelope: string) => void;
+const mouths = new Set<MouthListener>();
+let talkingUntil = 0;
+export function onVoice(l: MouthListener) {
+  mouths.add(l);
+  return () => {
+    mouths.delete(l);
+  };
+}
+/** True while a clip is being heard (the silent mouth mime must not overwrite the real one). */
+export const speaking = () => Date.now() < talkingUntil;
+function mouth(envelope: string) {
+  talkingUntil = envelope ? Date.now() + envelope.length * 100 : 0;
+  mouths.forEach((l) => l(envelope));
+}
 /** Pause after the opening clip before the trait clip: the real length of the opening clip plus a breath. */
 function gapAfter(id: string): number {
   const ms = (DURATIONS as Record<string, Record<string, number>>)[getLang()]?.[id];
@@ -46,6 +64,7 @@ function playClip(id: string) {
     player = createAudioPlayer(src);
     player.volume = out(1);
     player.play();
+    mouth((ENVELOPES as Record<string, Record<string, string>>)[lang]?.[id] ?? '');
   } catch {
     // voice must never crash play
   }
@@ -53,6 +72,7 @@ function playClip(id: string) {
 
 export function stopVoice() {
   if (timer) clearTimeout(timer);
+  if (speaking()) mouth('');
   try {
     player?.pause();
     player?.remove();

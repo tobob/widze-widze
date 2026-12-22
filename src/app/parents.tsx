@@ -39,6 +39,7 @@ function Pill({ label, onPress }: { label: string; onPress: () => void }) {
 export default function Parents() {
   const { lang, t } = useT();
   const [passed, setPassed] = useState(false);
+  const { perfMode } = useSettings();
   const [leave, setLeave] = useState<string | null>(null);
   useMusic(null);
   const version = Constants.expoConfig?.version ?? '1.0.0';
@@ -62,6 +63,24 @@ export default function Parents() {
               {hasVoice(lang) ? <Row label={t('ui.edytaReads')} detail={t('ui.edytaReadsDetail')} k="edytaReads" /> : null}
               <Row label={t('ui.freeMode')} detail={t('ui.freeModeDetail')} k="freeMode" />
               <Row label={t('ui.music')} k="music" />
+              <View style={styles.rowText}>
+                <AppText style={styles.rowLabel}>{t('ui.liteMode')}</AppText>
+                <AppText style={styles.rowDetail}>{t('ui.liteModeDetail')}</AppText>
+              </View>
+              <View style={styles.langs}>
+                {(['auto', 'lite'] as const).map((m) => (
+                  <Pressable
+                    key={m}
+                    // back to Auto forgets what was measured before, so the next start looks again
+                    onPress={() => updateSettings(m === 'auto' && perfMode === 'lite' ? { perfMode: m, autoLite: false } : { perfMode: m })}
+                    accessibilityRole="button"
+                    accessibilityState={{ selected: m === perfMode }}
+                    style={[styles.lang, m === perfMode && styles.langOn]}
+                  >
+                    <AppText style={[styles.langText, m === perfMode && styles.langTextOn]}>{t(m === 'auto' ? 'ui.liteAuto' : 'ui.liteOn')}</AppText>
+                  </Pressable>
+                ))}
+              </View>
               <Row label={t('ui.unlockAll')} detail={t('ui.unlockAllDetail')} k="unlockAll" />
               <Pill label={t('ui.clearAlbum')} onPress={() => updateSettings({ found: [] })} />
               <Pill

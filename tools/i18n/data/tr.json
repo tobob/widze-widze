@@ -169,5 +169,9 @@
  "room.q.sound": "Ses çıkaran bir şey bul!",
  "room.q.warm": "Sıcak bir şey bul!",
  "room.q.buttons": "Düğmesi olan bir şey bul!",
- "walk.shuffle": "Yeni şeyler seç"
+ "walk.shuffle": "Yeni şeyler seç",
+ "ui.liteMode": "Tasarruf modu",
+ "ui.liteModeDetail": "Eski telefon ve tabletler için daha sade görünüm. Oyun aynı kalır.",
+ "ui.liteAuto": "Otomatik",
+ "ui.liteOn": "Açık"
 }

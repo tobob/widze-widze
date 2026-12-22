@@ -1,13 +1,14 @@
 /** Edyta with her speech bubble. Tap = say the riddle again. The bubble is always visible, in every language. */
-import { useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
 import Animated, { Keyframe } from 'react-native-reanimated';
 import { Pressable, StyleSheet, View } from 'react-native';
-import { useSharedValue, type SharedValue } from 'react-native-reanimated';
+import { useSharedValue, withSequence, withTiming, type SharedValue } from 'react-native-reanimated';
 
 import { AppText } from '@/components/app-text';
 import { StatusBadge, type Badge } from '@/components/status-badge';
 import { Edyta } from '@/components/tutorial/edyta';
 import { SHADOW, TONE } from '@/constants/ui';
+import { onVoice } from '@/voice';
 
 /** A new line of text settles in (never an empty bubble in between). */
 const SETTLE = new Keyframe({ 0: { opacity: 0.35, transform: [{ scale: 0.97 }] }, 100: { opacity: 1, transform: [{ scale: 1 }] } }).duration(240);
@@ -20,6 +21,15 @@ export function useEdyta(): EdytaState {
   const tilt = useSharedValue(0);
   const lookX = useSharedValue(0);
   const lookY = useSharedValue(0);
+  // the mouth follows the loudness of the clip being heard
+  useEffect(
+    () =>
+      onVoice((env) => {
+        const steps = Array.from(env, (d) => withTiming((Number(d) / 9) * 0.85, { duration: 100 }));
+        mouth.set(steps.length ? withSequence(...steps, withTiming(0, { duration: 120 })) : withTiming(0, { duration: 120 }));
+      }),
+    [mouth],
+  );
   // one stable object: effects that list it as a dependency must not re-run on every render
   return useMemo(() => ({ mouth, hop, tilt, lookX, lookY }), [mouth, hop, tilt, lookX, lookY]);
 }

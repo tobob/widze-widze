@@ -15,6 +15,7 @@ import { LivePuppet } from '@/art/puppet/puppet';
 import { BreathingArt } from '@/components/breathing-art';
 import { Glow } from '@/components/glow';
 import { MOTION } from '@/constants/ui';
+import { useQuality } from '@/perf';
 import type { ReactionId } from '@/game/types';
 
 const E = Easing.inOut(Easing.sin);
@@ -27,11 +28,13 @@ export function ItemView({ slug, size, reaction, react, hint, onTap, label, awak
   const sc = useSharedValue(1);
   const breath = useSharedValue(0);
   const sway = useSharedValue(0);
-  const layers = partsOf(slug);
-
+  // lite: still pictures (only the awake one and the touched one move)
+  const lite = useQuality() === 'lite';
+  const layers = lite ? null : partsOf(slug);
 
   // every picture breathes very slowly (one cycle ~6 s), each out of step with the others
   useEffect(() => {
+    if (lite) return;
     // every picture has its own start and its own tempo (hash of the name): no two breathe in step
     let h = 7;
     for (let i = 0; i < slug.length; i++) h = (h * 31 + slug.charCodeAt(i)) % 100003;
@@ -39,7 +42,7 @@ export function ItemView({ slug, size, reaction, react, hint, onTap, label, awak
     const tempo = 2600 + (h % 1500);
     breath.set(withDelay(delay, withRepeat(withTiming(1, { duration: tempo, easing: E, reduceMotion: ReduceMotion.System }), -1, true)));
     sway.set(withDelay((delay * 7) % 3000, withRepeat(withTiming(1, { duration: 1900 + (h % 900), easing: E, reduceMotion: ReduceMotion.System }), -1, true)));
-  }, [slug, breath, sway]);
+  }, [slug, lite, breath, sway]);
 
   useEffect(() => {
     if (!react) return;

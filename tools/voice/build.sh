@@ -44,3 +44,4 @@ scp -qr "$GPU_HOST:$R/assets/voice/pl" "$GPU_HOST:$R/assets/voice/en" "$GPU_HOST
 scp -q "$GPU_HOST:$R/src/voice/files.ts" src/voice/files.ts
 ssh "$GPU_HOST" "tail -15 ~/$R/work/verify.log"
 echo "clips: $(find assets/voice -name '*.m4a' | wc -l | tr -d ' ')"
+python3 tools/voice/envelopes.py

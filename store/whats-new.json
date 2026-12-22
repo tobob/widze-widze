@@ -1,9 +1,9 @@
 {
   "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
   "unreleased": {
-    "pl": "Drobne ulepszenia i poprawki.",
-    "en-US": "Small improvements and fixes.",
-    "en-GB": "Small improvements and fixes."
+    "pl": "Edyta czyta zadania w pokoju i rusza buzią w rytm głosu. Nowy tryb oszczędny dla starszych urządzeń i miękkie kręgi wokół znalezionej rzeczy.",
+    "en-US": "Edyta now reads the room tasks aloud and her mouth follows her voice. New battery saver look for older devices, and soft rings around what you find.",
+    "en-GB": "Edyta now reads the room tasks aloud and her mouth follows her voice. New battery saver look for older devices, and soft rings around what you find."
   },
   "versions": {}
 }
