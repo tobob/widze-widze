@@ -6,6 +6,8 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+## [1.0.3] - 2026-12-22
+
 ### Added
 - "Battery saver look" for older phones and tablets: it switches on by itself when the device struggles, and grown-ups can turn it on in their area. The game stays the same.
 - Edyta asks aloud for the things in "Find it in your room" (Polish and English).
