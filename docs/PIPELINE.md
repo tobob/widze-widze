@@ -20,6 +20,11 @@
 ## Otwarte decyzje Boba
 - [ ] Czy robić iOS 1.0.1 od razu z poprawkami (dymek na małych telefonach, tryby poza karuzelą, reakcje Edyty)?
 
+## Stan 2026-12-22
+- W master, niewydane: tryb lite, głos do 15 zadań W pokoju, usta w rytm głosu, pierścienie, rozgrzanie shaderów.
+- iPhone (Release): strażnik klatek wywracał aplikację po ok. 6 s (brak 'worklet'), naprawione; po poprawce start, W pokoju, Spacer działają. QA niedokończone.
+- Review: Apple 1.0.0 (build 1) Waiting for Review; Google alpha 1.0.2 aktywny.
+
 ## Następny krok
 Po decyzji Boba: 1.0.1 z `app-polish` (docs/POLISH.md), `device-qa` (lock iPhone'a, QA-1.0.1.md), podbicie `ios.buildNumber`.
 Gdy Google zatwierdzi alpha: link „Join on the web” dla Bobowego Community Testing.

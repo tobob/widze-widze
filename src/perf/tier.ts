@@ -15,6 +15,8 @@ export function hardwareIsWeak(d: { totalMemory: number | null; androidApi: numb
 }
 
 export function framesAreSlow(frames: number, ms: number): boolean {
+  // runs on the UI thread inside the frame callback: without this directive the release build aborts
+  'worklet';
   return ms >= 1000 && (frames * 1000) / ms < MIN_FPS;
 }
 
