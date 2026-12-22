@@ -28,7 +28,7 @@ export function ItemView({ slug, size, reaction, react, hint, onTap, label, awak
   const sc = useSharedValue(1);
   const breath = useSharedValue(0);
   const sway = useSharedValue(0);
-  // lite: still pictures (only the awake one and the touched one move)
+  // lite: still pictures; the touched one still does its reaction (a transform, no redraw of the drawing)
   const lite = useQuality() === 'lite';
   const layers = lite ? null : partsOf(slug);
 
@@ -86,7 +86,7 @@ export function ItemView({ slug, size, reaction, react, hint, onTap, label, awak
       <Animated.View accessibilityRole="button" accessibilityLabel={label} style={[styles.box, { width: size, height: size, left: 0, top: 0 }, style]} collapsable={false}>
         {hint ? <Glow size={size} /> : null}
         <View pointerEvents="none">
-          {awake && (LIBRARY as Record<string, { svg: string }>)[slug] ? (
+          {awake && !lite && (LIBRARY as Record<string, { svg: string }>)[slug] ? (
             <LivePuppet xml={(LIBRARY as Record<string, { svg: string }>)[slug].svg} size={size} poke={poke ?? 0} />
           ) : layers ? (
             <BreathingArt layers={layers} size={size} breath={breath} sway={sway} />

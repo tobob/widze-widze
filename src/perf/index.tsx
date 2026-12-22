@@ -4,6 +4,7 @@
  * a memory warning; and the grown-ups' "battery saver" switch.
  */
 import * as Device from 'expo-device';
+import { usePathname } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { AppState, Platform } from 'react-native';
 import { useFrameCallback, useSharedValue } from 'react-native-reanimated';
@@ -24,7 +25,7 @@ export function useQuality(): Quality {
   return qualityFor(perfMode, autoLite, WEAK);
 }
 
-/** Counts UI-thread frames for a few seconds after start, once per launch. */
+/** Counts UI-thread frames for a few seconds in the first scene of a launch (the heaviest screen), once per launch. */
 function FrameSample({ onDone }: { onDone: (slow: boolean) => void }) {
   const frames = useSharedValue(0);
   const from = useSharedValue(0);
@@ -49,6 +50,8 @@ function FrameSample({ onDone }: { onDone: (slow: boolean) => void }) {
 /** Mount once, at the root. */
 export function QualityGuard() {
   const quality = useQuality();
+  // the start screen and the guide are light: a slow device only shows itself in a scene
+  const inScene = usePathname().startsWith('/scene/');
   const [sampled, setSampled] = useState(false);
   const [active, setActive] = useState(AppState.currentState === 'active');
   useEffect(() => {
@@ -59,7 +62,7 @@ export function QualityGuard() {
       memory.remove();
     };
   }, []);
-  if (!MEASURABLE || sampled || !active || quality === 'lite') return null;
+  if (!MEASURABLE || sampled || !active || !inScene || quality === 'lite') return null;
   return (
     <FrameSample
       onDone={(slow) => {
