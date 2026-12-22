@@ -39,7 +39,7 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 
 ## Sklepy
 
-- **iOS:** 1.0.0 (build 1) Waiting for Review (sprawdzone 2026-12-22); ASC app id 6850113472; 1.0.3 (build 4) w Transporterze, Deliver klika Bob; Marketing URL tymczasowo strona główna pastelki.club (strona aplikacji po premierze, skill app-launch)
+- **iOS:** 1.0.0 (build 1) Waiting for Review (sprawdzone 2026-12-22); ASC app id 6850113472; 1.0.3 (build 4) dostarczone, w TestFlight od 2026-12-22; Marketing URL tymczasowo strona główna pastelki.club (strona aplikacji po premierze, skill app-launch)
 - **Android:** test zamknięty alpha, 1.0.3 (versionCode 7) completed od 2026-12-22; tester link https://play.google.com/apps/testing/com.tobob.widzewidze
 
 ## Historia
