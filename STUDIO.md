@@ -40,7 +40,7 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 ## Sklepy
 
 - **iOS:** 1.0.0 (build 1) Waiting for Review (sprawdzone 2026-12-22); ASC app id 6850113472; 1.0.3 (build 4) dostarczone, w TestFlight od 2026-12-22; Marketing URL tymczasowo strona główna pastelki.club (strona aplikacji po premierze, skill app-launch)
-- **Android:** test zamknięty alpha, 1.0.3 (versionCode 7) completed od 2026-12-22; tester link https://play.google.com/apps/testing/com.tobob.widzewidze
+- **Android:** test zamknięty alpha, 1.0.5 (versionCode 9) completed od 2026-12-22; tester link https://play.google.com/apps/testing/com.tobob.widzewidze
 
 ## Historia
 - 2026-12-20: scaffold (etap 1 z `docs/DESIGN.md`): Start, przewodnik Edyty, panel rodzica z bramką, scena „Podwórko” grywalna (5 zagadek, swobodne dotykanie, podpowiedź po 3 pudłach, spokojny koniec), sceny „Pokój zabaw” i „Ogród” jako szkielety danych (`ready: false`), 17 języków dymków, warstwa głosu pl/en bez nagrań. **Dalej (etapy 2-5 w `docs/DESIGN.md`):** tryby, 24 sceny, nagrania, zabawy poza scenami, e2e Argent, wydanie. Nic nie wydane, `studio link` nie wykonane.
@@ -59,3 +59,4 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 - 2026-12-22 12:40 — 2026-12-22: 1.0.3 zbudowane lokalnie. Android (versionCode 7) na alpha (completed), dymny test release na emulatorze Pixel_9. iOS (build 4): ~/Desktop/Widzewidze-1.0.3-b4.ipa w Transporterze, Deliver klika Bob. Testy na Galaxy Tab wstrzymane do zielonego światła od Boba.
 - 2026-12-22: 1.0.4: Android `alpha` (versionCode 8, completed), iOS build 5 otwarty w Transporterze. Poprawka trybu lite sprawdzona na iPhonie 17 Pro (tryb oszczędny się nie włącza).
 - 2026-12-22 20:18 — wersja 1.0.4 → 1.0.5 (każdy upload do sklepu = nowa wersja): Edyta now strolls along her speech bubble. The game follows your phone's language, and screens stay tidy with large text.
+- 2026-12-22: 1.0.5 (język za telefonem, duży tekst, Edyta na dymku). Android `alpha` versionCode 9 (completed), BEZ testu na urządzeniu z Androidem (tablet zajęty, emulator nie wstał). iOS build 6: ~/Desktop/Widzewidze-1.0.5-b6.ipa w Transporterze, Deliver klika Bob.

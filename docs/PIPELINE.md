@@ -1,6 +1,6 @@
 # PIPELINE: Widzę, widzę z Edytą (widze-widze)
 
-**Etap teraz:** 7 Wydanie (1.0.0 w review Apple; 1.0.4 w alpha; iOS 1.0.4 (5) w Transporterze)  |  **Wersja:** 1.0.4  |  **Ostatnia zmiana:** 2026-12-22
+**Etap teraz:** 7 Wydanie (1.0.0 w review Apple; 1.0.5 w alpha; iOS 1.0.5 (6) w Transporterze)  |  **Wersja:** 1.0.5  |  **Ostatnia zmiana:** 2026-12-22
 **Metro:** port 8082 (`studio dev widze-widze`)  |  **Urządzenia testowe:** iPhone Boba, Galaxy Tab S6 Lite
 
 ## Bramki
@@ -28,7 +28,7 @@
 - Po 1.0.3: poprawka trybu lite na Tab S6 Lite (3c9ca69, 12 -> 60 fps) w master, niewydana; raport docs/QA-1.0.3.md.
 
 ## Następny krok
-TODO #37: czeka na „Deliver” Boba dla iOS 1.0.4 (5) i potwierdzenie od Apple. Potem TODO #18 (po akceptacji Apple) i luki bramek 4-5.
+„Deliver” Boba dla iOS 1.0.5 (6) w Transporterze (zastępuje 1.0.4 (5)); test 1.0.5 na Androidzie (tablet). Potem TODO #18 (po akceptacji Apple) i luki bramek 4-5.
 
 ## Blokery / pułapki
 - Wersja w review nie zawiera poprawek z commitów 11314ca, 801ff93, 7009e0d (nie sprawdzone wizualnie na urządzeniu).
