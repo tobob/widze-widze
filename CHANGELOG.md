@@ -6,6 +6,9 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+### Added
+- On phones Edyta stands on top of her speech bubble and strolls along it.
+
 ### Fixed
 - The game follows your phone's language until you pick another one in the grown-ups' area.
 - Large system text: nothing overlaps in “In your room”, and long words on “A walk” stay whole.
