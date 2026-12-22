@@ -6,6 +6,8 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+## [1.0.4] - 2026-12-22
+
 ### Fixed
 - Slower tablets now switch to the battery saver look on their own in the first game, and it runs much more smoothly there.
 
