@@ -8,6 +8,7 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ### Fixed
 - The game follows your phone's language until you pick another one in the grown-ups' area.
+- Large system text: nothing overlaps in “In your room”, and long words on “A walk” stay whole.
 
 ## [1.0.4] - 2026-12-22
 
