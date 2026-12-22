@@ -57,3 +57,4 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 
 - 2026-12-22: tryb lite (Auto / Włączony, strażnik klatek < 40 fps, pamięć < 3,4 GB, Android < 9), głos do 15 zadań W pokoju (pl, en), usta w rytm głosu, pierścienie po znalezieniu, rozgrzanie shaderów. Wydane w 1.0.3.
 - 2026-12-22 12:40 — 2026-12-22: 1.0.3 zbudowane lokalnie. Android (versionCode 7) na alpha (completed), dymny test release na emulatorze Pixel_9. iOS (build 4): ~/Desktop/Widzewidze-1.0.3-b4.ipa w Transporterze, Deliver klika Bob. Testy na Galaxy Tab wstrzymane do zielonego światła od Boba.
+- 2026-12-22: 1.0.4: Android `alpha` (versionCode 8, completed), iOS build 5 otwarty w Transporterze. Poprawka trybu lite sprawdzona na iPhonie 17 Pro (tryb oszczędny się nie włącza).

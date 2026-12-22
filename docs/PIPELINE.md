@@ -1,6 +1,6 @@
 # PIPELINE: Widzę, widzę z Edytą (widze-widze)
 
-**Etap teraz:** 7 Wydanie (1.0.0 w review Apple; 1.0.3 w alpha i TestFlight)  |  **Wersja:** 1.0.3  |  **Ostatnia zmiana:** 2026-12-22
+**Etap teraz:** 7 Wydanie (1.0.0 w review Apple; 1.0.4 w alpha; iOS 1.0.4 (5) w Transporterze)  |  **Wersja:** 1.0.4  |  **Ostatnia zmiana:** 2026-12-22
 **Metro:** port 8082 (`studio dev widze-widze`)  |  **Urządzenia testowe:** iPhone Boba, Galaxy Tab S6 Lite
 
 ## Bramki
@@ -18,7 +18,7 @@
 | 9 Po starcie | - | | |
 
 ## Otwarte decyzje Boba
-- [ ] Czy wydać 1.0.4 (TODO #37)?
+- [x] 1.0.4 wydana (Bob, 2026-12-22).
 
 ## Stan 2026-12-22
 - Wydane 1.0.3 (Android alpha; iOS build 4 w TestFlight): tryb lite, głos do 15 zadań W pokoju, usta w rytm głosu, pierścienie, rozgrzanie shaderów.
@@ -28,7 +28,7 @@
 - Po 1.0.3: poprawka trybu lite na Tab S6 Lite (3c9ca69, 12 -> 60 fps) w master, niewydana; raport docs/QA-1.0.3.md.
 
 ## Następny krok
-TODO #37: 1.0.4 z poprawką trybu lite (3c9ca69) po sprawdzeniu na iPhonie. Potem TODO #18 (po akceptacji Apple) i luki bramek 4-5.
+TODO #37: czeka na „Deliver” Boba dla iOS 1.0.4 (5) i potwierdzenie od Apple. Potem TODO #18 (po akceptacji Apple) i luki bramek 4-5.
 
 ## Blokery / pułapki
 - Wersja w review nie zawiera poprawek z commitów 11314ca, 801ff93, 7009e0d (nie sprawdzone wizualnie na urządzeniu).
