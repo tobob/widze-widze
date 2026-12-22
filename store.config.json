@@ -83,7 +83,8 @@
             "store/screenshots/pl/ipad13_5room.png",
             "store/screenshots/pl/ipad13_6christmas.png"
           ]
-        }
+        },
+        "releaseNotes": "Edyta spaceruje teraz po swoim dymku. Gra mówi w języku telefonu, a przy dużej czcionce nic się już nie nakłada."
       },
       "en-US": {
         "title": "I Spy with Edyta",
@@ -124,7 +125,8 @@
             "store/screenshots/en/ipad13_5room.png",
             "store/screenshots/en/ipad13_6christmas.png"
           ]
-        }
+        },
+        "releaseNotes": "Edyta now strolls along her speech bubble. The game follows your phone's language, and screens stay tidy with large text."
       },
       "en-GB": {
         "title": "I Spy with Edyta",
@@ -165,7 +167,8 @@
             "store/screenshots/en/ipad13_5room.png",
             "store/screenshots/en/ipad13_6christmas.png"
           ]
-        }
+        },
+        "releaseNotes": "Edyta now strolls along her speech bubble. The game follows your phone's language, and screens stay tidy with large text."
       }
     }
   }

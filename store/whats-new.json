@@ -1,10 +1,6 @@
 {
   "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
-  "unreleased": {
-    "pl": "Edyta spaceruje teraz po swoim dymku. Gra mówi w języku telefonu, a przy dużej czcionce nic się już nie nakłada.",
-    "en-US": "Edyta now strolls along her speech bubble. The game follows your phone's language, and screens stay tidy with large text.",
-    "en-GB": "Edyta now strolls along her speech bubble. The game follows your phone's language, and screens stay tidy with large text."
-  },
+  "unreleased": {},
   "versions": {
     "1.0.3": {
       "pl": "Edyta czyta zadania w pokoju i rusza buzią w rytm głosu. Nowy tryb oszczędny dla starszych urządzeń i miękkie kręgi wokół znalezionej rzeczy.",
@@ -15,6 +11,11 @@
       "pl": "Płynniejsza zabawa na słabszych tabletach: tryb oszczędny włącza się sam już w pierwszej grze.",
       "en-US": "Smoother play on slower tablets: the battery saver look now switches on by itself in the first game.",
       "en-GB": "Smoother play on slower tablets: the battery saver look now switches on by itself in the first game."
+    },
+    "1.0.5": {
+      "pl": "Edyta spaceruje teraz po swoim dymku. Gra mówi w języku telefonu, a przy dużej czcionce nic się już nie nakłada.",
+      "en-US": "Edyta now strolls along her speech bubble. The game follows your phone's language, and screens stay tidy with large text.",
+      "en-GB": "Edyta now strolls along her speech bubble. The game follows your phone's language, and screens stay tidy with large text."
     }
   }
 }

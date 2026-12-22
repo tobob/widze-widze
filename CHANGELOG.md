@@ -6,6 +6,8 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+## [1.0.5] - 2026-12-22
+
 ### Added
 - On phones Edyta stands on top of her speech bubble and strolls along it.
 
