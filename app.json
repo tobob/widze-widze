@@ -2,7 +2,7 @@
   "expo": {
     "name": "Widzę, widzę",
     "slug": "widze-widze",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "widze-widze",
@@ -10,7 +10,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.tobob.widzewidze",
-      "buildNumber": "6",
+      "buildNumber": "7",
       "icon": "./assets/images/icon.png",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
@@ -71,7 +71,7 @@
       }
     },
     "android": {
-      "versionCode": 9,
+      "versionCode": 10,
       "adaptiveIcon": {
         "backgroundColor": "#FFF8EC",
         "foregroundImage": "./assets/images/android-icon-foreground.png",

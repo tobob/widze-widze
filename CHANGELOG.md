@@ -6,6 +6,11 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+## [1.0.6] - 2026-12-24
+
+### Fixed
+- Swedish and Hungarian: corrected the names of two game modes.
+
 ## [1.0.5] - 2026-12-22
 
 ### Added

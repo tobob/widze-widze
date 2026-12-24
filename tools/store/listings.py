@@ -8,8 +8,7 @@ from source import PL, EN, EN_GB
 
 SLUG = 'widze-widze'
 # store locale -> (copy key, pastelki.club language). Same 21 locales as Kolorowanki (17 languages).
-# 1.0.0 ships pl + en only (Bob 2026-12-21); the other 18 are written and reviewed for 1.0.1: add them here.
-ACTIVE = {'pl', 'en-US', 'en-GB'}
+# 1.0.0 shipped pl + en only (Bob 2026-12-21); all 21 since 1.0.6.
 LOCALES = {
     'pl': ('pl', 'pl'), 'en-US': ('en', 'en'), 'en-GB': ('en-GB', 'en'), 'de-DE': ('de', 'de'), 'fr-FR': ('fr', 'fr'),
     'fr-CA': ('fr', 'fr'), 'es-ES': ('es', 'es'), 'es-MX': ('es', 'es'), 'it': ('it', 'it'), 'pt-BR': ('pt', 'pt'),
@@ -53,10 +52,11 @@ def main():
     notes = (H / 'review_notes.txt').read_text().strip()
     if len(notes.encode()) > 4000: raise SystemExit(f'review notes {len(notes.encode())}B')
     info = {}
+    version = json.loads((ROOT / 'app.json').read_text())['expo']['version']
+    whats_new = json.loads((ROOT / 'store/whats-new.json').read_text())['versions'].get(version, {})
     for loc, (key, site) in LOCALES.items():
-        if loc not in ACTIVE: continue
         e = entry(loc, key, site)
-        rn = old.get('apple', {}).get('info', {}).get(loc, {}).get('releaseNotes')
+        rn = whats_new.get(loc)
         if rn: e['releaseNotes'] = rn
         shots = {'pl': 'pl', 'en-US': 'en', 'en-GB': 'en'}.get(loc)  # other locales fall back to the primary language's screenshots in ASC
         if shots:
