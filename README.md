@@ -9,15 +9,21 @@
   <a href="https://pastelki.club">pastelki.club</a>
 </p>
 
-> Work in progress: stage 1 of [docs/DESIGN.md](docs/DESIGN.md) (navigation, Edyta's guide, grown-ups' area, one playable scene). Not released yet.
+<p align="center">
+  <a href="https://apps.apple.com/app/apple-store/id6850113472?pt=124114369&ct=github-readme&mt=8"><img src="https://pastelki.club/badges/app-store/en.svg" alt="Download on the App Store" height="48"></a>
+</p>
+
+<p align="center">
+  On the App Store for iPhone and iPad. About the app: <a href="https://pastelki.club/en/apps/widze-widze?utm_source=github&utm_medium=readme&utm_campaign=widze-widze">pastelki.club/en/apps/widze-widze</a>
+</p>
 
 ## What it is
 
-A colourful scene made of [Pastelki](https://pastelki.club) pictures. Edyta the sheep asks a riddle in a speech bubble ("I spy with my little eye something red"), the child points at the right picture, and something gently funny happens. A wrong tap is not a mistake: the picture just makes its own small move and Edyta says what it is. After three misses the right picture glows softly.
+A colourful scene made of [Pastelki](https://pastelki.club) pictures. Edyta the sheep asks a riddle in a speech bubble ("I spy with my little eye something red"), the child points at the right picture, and something gently funny happens. A wrong tap is not a mistake: the picture just makes its own small move and Edyta says what it is. After three misses the right picture glows softly. There are 36 scenes and five ways to play, plus "In your room", "A walk" and a sticker album.
 
 - **Calm by design:** no points, stars, timers, streaks or rewards. A round is 5 riddles and then the scene falls asleep. Nothing starts by itself.
 - **Together:** the riddle is always written in Edyta's bubble, so the grown-up can read it, or ask their own. The grown-ups' area has a "no riddles" mode for free looking and tapping.
-- **Voice:** Edyta reads the riddles aloud in Polish and English only (recordings are still to come, see [docs/VOICE-LINES.md](docs/VOICE-LINES.md)); in the other 15 languages there is only the bubble. Grown-ups can switch the voice off.
+- **Voice:** Edyta reads the riddles aloud in Polish and English only (recorded inside the app, see [docs/VOICE-LINES.md](docs/VOICE-LINES.md)); in the other 15 languages there is only the bubble. Grown-ups can switch the voice off.
 - **Made for kids:** fully offline, no network requests, no analytics, no accounts. Settings and all links sit behind a parental gate (hold for 3 seconds, then a multiplication written in words).
 - **17 languages** for the bubble and the grown-ups' text (like pastelki.club).
 
