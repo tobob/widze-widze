@@ -39,7 +39,7 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 
 ## Sklepy
 
-- **iOS:** 1.0.0 (build 1) Waiting for Review (sprawdzone 2026-12-22); ASC app id 6850113472; 1.0.3 (build 4) dostarczone, w TestFlight od 2026-12-22; Marketing URL tymczasowo strona główna pastelki.club (strona aplikacji po premierze, skill app-launch)
+- **iOS:** 1.0.0 w App Store od 2026-12-24 (https://apps.apple.com/app/id6850113472, ASC app id 6850113472); 1.0.5 (6) w TestFlight, bez wersji sklepowej. Strona aplikacji: https://pastelki.club/pl/apps/widze-widze (Marketing URL w ASC ustawić przy następnej wersji).
 - **Android:** test zamknięty alpha, 1.0.5 (versionCode 9) completed od 2026-12-22; tester link https://play.google.com/apps/testing/com.tobob.widzewidze
 
 ## Historia
@@ -61,3 +61,4 @@ Brak uprawnień. Natywne moduły: Skia, Reanimated, Gesture Handler (v3: `useTap
 - 2026-12-22 20:18 — wersja 1.0.4 → 1.0.5 (każdy upload do sklepu = nowa wersja): Edyta now strolls along her speech bubble. The game follows your phone's language, and screens stay tidy with large text.
 - 2026-12-22: 1.0.5 (język za telefonem, duży tekst, Edyta na dymku). Android `alpha` versionCode 9 (completed), BEZ testu na urządzeniu z Androidem (tablet zajęty, emulator nie wstał). iOS build 6: ~/Desktop/Widzewidze-1.0.5-b6.ipa w Transporterze, Deliver klika Bob.
 - 2026-12-22: Bob potwierdził wysłanie iOS 1.0.5 (6) przez Transporter; nic nie czeka na wysyłkę.
+- 2026-12-24: 1.0.0 live w App Store. Launch: strona /apps/widze-widze na pastelki.club (17 języków), karta na głównej i /apps, menu, stopka, mapa, llms.txt, news, linki w README. Android nadal w teście zamkniętym (strona o nim nie mówi).
