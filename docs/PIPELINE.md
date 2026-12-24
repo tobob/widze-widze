@@ -1,6 +1,6 @@
 # PIPELINE: Widzę, widzę z Edytą (widze-widze)
 
-**Etap teraz:** 7 Wydanie (1.0.0 w review Apple; 1.0.5 w alpha; iOS 1.0.5 (6) wysłane)  |  **Wersja:** 1.0.5  |  **Ostatnia zmiana:** 2026-12-22
+**Etap teraz:** 8 Launch (1.0.0 live; 1.0.6 (7) w review Apple; alpha 1.0.6)  |  **Wersja:** 1.0.6  |  **Ostatnia zmiana:** 2026-12-24
 **Metro:** port 8082 (`studio dev widze-widze`)  |  **Urządzenia testowe:** iPhone Boba, Galaxy Tab S6 Lite
 
 ## Bramki
@@ -13,8 +13,8 @@
 | 4 Wow pass | częściowo | 2026-12-22 | docs/POLISH.md runda 1 z kodu; brak pełnej oceny rubryką na urządzeniu |
 | 5 Bramki jakości | częściowo | 2026-12-22 | docs/QA-1.0.3.md, 202 testy; brak: odsłuch, duże czcionki, TalkBack/VoiceOver, pamięć po 10 min, critique, guardian; start 4,5-4,9 s na tablecie (cel < 2 s) |
 | 6 Zestaw sklepowy | ok | 2026-12 | docs/STORE.md, store/play/*, strony na pastelki.club |
-| 7 Wydanie | w toku | 2026-12-21 | iOS: Waiting for Review (po odpowiedzi Kids 1.3, zgłoszenie e53f7405); Android: alpha versionCode 4, Changes in review |
-| 8 Launch | - | | |
+| 7 Wydanie | ok | 2026-12-24 | iOS 1.0.0 live, 1.0.6 (7) Waiting for Review; Android alpha versionCode 10 |
+| 8 Launch | częściowo | 2026-12-24 | strona, news, AlternativeTo; brak: nominacja Featuring, link alpha w Community Testing (niepotwierdzony) |
 | 9 Po starcie | - | | |
 
 ## Otwarte decyzje Boba
@@ -28,7 +28,7 @@
 - Po 1.0.3: poprawka trybu lite na Tab S6 Lite (3c9ca69, 12 -> 60 fps) w master, niewydana; raport docs/QA-1.0.3.md.
 
 ## Następny krok
-iOS 1.0.5 (6) wysłane przez Boba (2026-12-22). Zostaje: test 1.0.5 na Androidzie (tablet). Potem TODO #18 (po akceptacji Apple) i luki bramek 4-5.
+Poczekać na review 1.0.6. Potem test 1.0.6 na Androidzie (tablet), punkty z etapu 8 i luki bramek 4-5.
 
 ## Blokery / pułapki
 - Wersja w review nie zawiera poprawek z commitów 11314ca, 801ff93, 7009e0d (nie sprawdzone wizualnie na urządzeniu).
